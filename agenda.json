@@ -1210,6 +1210,35 @@
       ]
     },
     {
+      "id": "2026-11-30-0600-reel-garimpando-oferta",
+      "quando": "2026-11-30 06:00",
+      "tipo": "reel",
+      "redes": [
+        "instagram",
+        "facebook"
+      ],
+      "titulo": "Você passa horas garimpando oferta?",
+      "legenda": "Você passa horas garimpando oferta antes de conseguir postar?\n\nAbre uma loja, procura, copia o link, e quando termina a oferta já acabou.\n\nO sistema busca as ofertas sozinho, gera o seu link de afiliado e confere se o produto ainda está na loja antes de postar nos seus grupos.\n\nQuantas horas do seu dia vão só para achar oferta? Conta aqui 👇\n\n🔗 Teste 7 dias grátis: faça seu cadastro pelo link da bio\n💬 Ou mande QUERO no Direct que eu te explico\n\n#afiliado #afiliadoshopee #marketingdeafiliados #rendaextra #achadinhos",
+      "midias": [
+        "posts/2026-11-30/reel_1130.mp4"
+      ],
+      "capa": "posts/2026-11-30/capa_1130.jpg"
+    },
+    {
+      "id": "2026-11-30-0605-story",
+      "quando": "2026-11-30 06:05",
+      "tipo": "story",
+      "redes": [
+        "instagram",
+        "facebook"
+      ],
+      "titulo": "Story do post das 6h",
+      "legenda": "",
+      "midias": [
+        "posts/2026-11-30/story_1130.jpg"
+      ]
+    },
+    {
       "id": "2026-12-05-1200-reel-tirinha-madrugada",
       "quando": "2026-12-05 12:00",
       "tipo": "reel",

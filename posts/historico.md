@@ -62,3 +62,4 @@
 2026-11-27 | carrossel 6 telas | Você posta só uma oferta por dia na mão? (fila nova 16: volume travado pelo manual; 6h + story 6h05; teste 7 dias no link da bio)
 2026-11-28 | reel 14s (fila nova 17: você escreve cada legenda na mão; pergunta: quantas legendas escreve por dia; música TOM 2 / VARIAÇÃO 5; 6h + story 6h05; teste 7 dias no link da bio)
 - 2026-11-29 | carrossel com prints (domingo) | Você sabe quanto ganhou este mês? (fila nova 18: não saber a comissão; prints ilustrativos com 228 cliques, 10 vendas, R$ 41,60 estimada; 6h + story 6h05; teste 7 dias no link da bio)
+2026-11-30 | reel 14,5s (fila nova 19: passa horas garimpando oferta; o sistema busca e confere o produto; música TOM -1 / VARIAÇÃO 3; 6h + story 6h05; teste 7 dias no link da bio)
