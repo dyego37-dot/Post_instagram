@@ -64,3 +64,4 @@
 - 2026-11-29 | carrossel com prints (domingo) | Você sabe quanto ganhou este mês? (fila nova 18: não saber a comissão; prints ilustrativos com 228 cliques, 10 vendas, R$ 41,60 estimada; 6h + story 6h05; teste 7 dias no link da bio)
 2026-11-30 | reel 14,5s (fila nova 19: passa horas garimpando oferta; o sistema busca e confere o produto; música TOM -1 / VARIAÇÃO 3; 6h + story 6h05; teste 7 dias no link da bio)
 2026-12-01 | carrossel 6 telas | Você só posta quando sobra tempo no dia? (fila nova 20: posta só quando sobra tempo; o sistema posta 24h; 6h + story 6h05; teste 7 dias no link da bio)
+- 2026-12-02 | reel 14,5s | Você sabe quantas ofertas postou hoje? (fila nova 21: postar no escuro, repete oferta e não sabe o que já saiu; o painel mostra cada publicação; música TOM 1 / VARIAÇÃO 7; 6h + story 6h05; teste 7 dias no link da bio)
