@@ -20,5 +20,10 @@ Escolher a que combina com o clima do post. Volume de fundo baixo (cerca de -18 
 | ikoliks_aj-upbeat-upbeat-music-638488.mp3 | 2:56 | animada, pop | Reels mais longos |
 | blesksound-fashion-upbeat-634256.mp3 | 3:33 | moda, estilosa | AutoZap beleza (salão, manicure) |
 | viacheslavstarostin-upbeat-upbeat-music-627648.mp3 | 3:40 | animada, positiva | VSL, Reels longos |
+| mixkit-silent-descent-614.mp3 | 2:40 | triste, ambiente | começo triste das tirinhas |
+| mixkit-piano-reflections-22.mp3 | 3:19 | calma, piano reflexivo | começo das tirinhas; AutoZap saúde (psicóloga, nutricionista) |
+| mixkit-skyline-601.mp3 | 3:26 | tranquila, leve | AutoZap clínicas e consultórios, posts calmos |
+
+(Mixkit, licença livre, adicionadas em 02/12/2026.) Com VIRADA > 0, o musica_reels.py alterna entre as 3 tristes/calmas conforme a VARIACAO.
 
 Regra: não repetir a mesma música em dois Reels seguidos da mesma conta.

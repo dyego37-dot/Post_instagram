@@ -28,7 +28,9 @@ ANIMADAS = [
     "viacheslavstarostin-upbeat-upbeat-music-627648.mp3",
     "alex-morgan-upbeat-591314.mp3",
 ]
-TRISTE = "nastelbom-emotional-piano-598096.mp3"
+TRISTES = ["nastelbom-emotional-piano-598096.mp3", "mixkit-silent-descent-614.mp3", "mixkit-piano-reflections-22.mp3"]
+# calmas: para posts tranquilos (AutoZap clínica, nutricionista, psicóloga) — use com MUSICA=...
+CALMAS = ["mixkit-skyline-601.mp3", "mixkit-piano-reflections-22.mp3"]
 
 D = float(sys.argv[1]); TURN = float(sys.argv[2]); VAR = int(sys.argv[4]); OUT = sys.argv[5]
 anim = os.environ.get("MUSICA") or ANIMADAS[VAR % len(ANIMADAS)]
@@ -36,6 +38,7 @@ a = os.path.join(PASTA, anim)
 fim = max(0.5, D - 1.2)
 
 if TURN > 0:
+    TRISTE = TRISTES[VAR % len(TRISTES)]
     t = os.path.join(PASTA, TRISTE)
     # piano até a virada, troca suave (1,2 s) para a animada, fade no fim
     filtro = (f"[0:a]atrim=0:{TURN + 1.2},asetpts=PTS-STARTPTS,volume=0.9[a0];"
@@ -47,4 +50,4 @@ else:
     cmd = ["ffmpeg", "-y", "-loglevel", "error", "-ss", "3", "-t", str(D), "-i", a,
            "-af", f"afade=t=in:d=0.3,afade=t=out:st={fim}:d=1.2,volume=0.8", "-ar", "44100", "-ac", "2", OUT]
 subprocess.run(cmd, check=True)
-print("musica:", anim if TURN <= 0 else TRISTE + " -> " + anim)
+print("musica:", anim if TURN <= 0 else TRISTES[VAR % len(TRISTES)] + " -> " + anim)
