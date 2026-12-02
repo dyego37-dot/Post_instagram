@@ -1301,6 +1301,39 @@
       ]
     },
     {
+      "id": "2026-12-03-0600-rotina-manual",
+      "quando": "2026-12-03 06:00",
+      "tipo": "carrossel",
+      "redes": [
+        "instagram",
+        "facebook"
+      ],
+      "titulo": "Você cansa de postar a mesma coisa todo dia?",
+      "legenda": "Você cansa de postar a mesma coisa todo dia?\n\nCopiar o link, escrever a mensagem, colar em cada grupo… e no dia seguinte, tudo de novo. O sistema faz essa rotina sozinho, no horário que você escolher.\n\nQuantas vezes você copia e cola por dia? Conta aqui nos comentários 👇\n\n🔗 Teste 7 dias grátis: faça seu cadastro pelo link da bio\n💬 Ou mande QUERO no Direct que eu te explico\n\n#afiliado #afiliadoshopee #marketingdeafiliados #rendaextra #achadinhos",
+      "midias": [
+        "posts/2026-12-03/01.jpg",
+        "posts/2026-12-03/02.jpg",
+        "posts/2026-12-03/03.jpg",
+        "posts/2026-12-03/04.jpg",
+        "posts/2026-12-03/05.jpg",
+        "posts/2026-12-03/06.jpg"
+      ]
+    },
+    {
+      "id": "2026-12-03-0605-story",
+      "quando": "2026-12-03 06:05",
+      "tipo": "story",
+      "redes": [
+        "instagram",
+        "facebook"
+      ],
+      "titulo": "Story do post das 6h",
+      "legenda": "",
+      "midias": [
+        "posts/2026-12-03/story_1203.jpg"
+      ]
+    },
+    {
       "id": "2026-12-03-1900-carrossel-memes-afiliado",
       "quando": "2026-12-03 19:00",
       "tipo": "carrossel",
