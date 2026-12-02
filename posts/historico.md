@@ -65,3 +65,4 @@
 2026-11-30 | reel 14,5s (fila nova 19: passa horas garimpando oferta; o sistema busca e confere o produto; música TOM -1 / VARIAÇÃO 3; 6h + story 6h05; teste 7 dias no link da bio)
 2026-12-01 | carrossel 6 telas | Você só posta quando sobra tempo no dia? (fila nova 20: posta só quando sobra tempo; o sistema posta 24h; 6h + story 6h05; teste 7 dias no link da bio)
 - 2026-12-02 | reel 14,5s | Você sabe quantas ofertas postou hoje? (fila nova 21: postar no escuro, repete oferta e não sabe o que já saiu; o painel mostra cada publicação; música TOM 1 / VARIAÇÃO 7; 6h + story 6h05; teste 7 dias no link da bio)
+- 2026-12-02 | troca de música | Reels agendados de 04/12 a 10/12 refeitos com as músicas da pasta musicas/ (Pixabay, escolhidas pelo Dyego): meme 04/12 poradovskyi-funk; tirinhas 05 lnplus-funky, 06 atlasaudio-upbeat, 07 sub_clair, 08 blesksound-fashion, 09 the_mountain-576592, 10 ikoliks-628248
