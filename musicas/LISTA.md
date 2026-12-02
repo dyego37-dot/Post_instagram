@@ -1,6 +1,6 @@
 # Músicas dos Reels (Pixabay, licença livre — pode usar no Instagram sem créditos)
 
-Escolhidas pelo Dyego em 02/12/2026. Usar estas no lugar da música gerada por programa (musica_reels.py ficou só como reserva).
+Escolhidas pelo Dyego em 02/12/2026. O script musica_reels.py (mesmo comando de antes) agora monta o áudio com estas músicas: VARIACAO escolhe a animada; com VIRADA > 0 começa no piano emocional e troca para a animada. Para forçar uma música: MUSICA=arquivo.mp3 python3 musica_reels.py ... A música gerada por programa ficou em musica_reels_antigo.py e não deve mais ser usada.
 Escolher a que combina com o clima do post. Volume de fundo baixo (cerca de -18 dB) quando houver narração.
 
 | Arquivo | Duração | Clima | Bom para |
