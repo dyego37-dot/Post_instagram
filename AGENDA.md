@@ -26,6 +26,8 @@ Substitui o Metricool (o plano grátis só publica 20 por mês).
 }
 ```
 
+- `conta`: para qual conta publicar. Sem o campo (ou `"sistema"`) = @sistemaafiliados + página Sistema de Afiliados;
+  `"autozap"` = @autozapatendimento + página AutoZap Atendimento (Agendador de Posts 1.1.0 ou mais novo).
 - `id`: único e nunca reaproveitado (o plugin usa para não publicar duas vezes).
 - `quando`: hora de Brasília (`AAAA-MM-DD HH:MM`).
 - `tipo`: `imagem`, `carrossel`, `reel` ou `story` (story sem legenda; imagem ou vídeo).

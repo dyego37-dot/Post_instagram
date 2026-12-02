@@ -1444,6 +1444,26 @@
         "instagram",
         "facebook"
       ]
+    },
+    {
+      "id": "2026-12-02-1230-autozap-carrossel-faltas",
+      "conta": "autozap",
+      "quando": "2026-12-02 12:30",
+      "tipo": "carrossel",
+      "redes": [
+        "instagram",
+        "facebook"
+      ],
+      "titulo": "AutoZap: cada falta é dinheiro perdido",
+      "legenda": "Cada horário vago na agenda é dinheiro que não volta. 💸\n\nEsquecimento, imprevisto, vergonha de desmarcar... e quem paga é você.\n\nCom o AutoZap Atendimento o cliente marca sozinho pelo link, recebe lembrete no WhatsApp 1 dia antes e 2 horas antes, e se alguém desmarcar, a fila de espera chama o próximo. Você só se preocupa em atender.\n\n👉 Teste 7 dias grátis: link na bio.\n\n#agendamentoonline #clinica #salaodebeleza #whatsappbusiness #autozap",
+      "midias": [
+        "posts/2026-12-02-autozap-faltas/01.jpg",
+        "posts/2026-12-02-autozap-faltas/02.jpg",
+        "posts/2026-12-02-autozap-faltas/03.jpg",
+        "posts/2026-12-02-autozap-faltas/04.jpg",
+        "posts/2026-12-02-autozap-faltas/05.jpg",
+        "posts/2026-12-02-autozap-faltas/06.jpg"
+      ]
     }
   ]
 }
