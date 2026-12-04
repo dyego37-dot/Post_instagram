@@ -1517,6 +1517,68 @@
         "posts/2026-12-04-autozap-horario/05.jpg",
         "posts/2026-12-04-autozap-horario/06.jpg"
       ]
+    },
+    {
+      "id": "2026-12-04-0600-reel-grupo-mudo",
+      "quando": "2026-12-04 06:00",
+      "tipo": "reel",
+      "redes": [
+        "instagram",
+        "facebook"
+      ],
+      "titulo": "Seu grupo fica mudo no fim de semana?",
+      "legenda": "Seu grupo fica mudo no fim de semana?\n\nSexta à noite a oferta sai, sábado ninguém posta, e no domingo o grupo esfria. Quem para de postar no fim de semana deixa venda na mesa.\n\nO Sistema de Afiliados busca, confere se o produto ainda está na loja, gera o seu link e posta nos seus grupos 24 horas, inclusive sábado e domingo.\n\nVocê posta no fim de semana? Conta aqui 👇\n\n🔗 Teste 7 dias grátis: faça seu cadastro pelo link da bio\n💬 Ou mande QUERO no Direct que eu te explico\n\n#afiliado #afiliadoshopee #marketingdeafiliados #rendaextra #achadinhos",
+      "midias": [
+        "posts/2026-12-04/reel_sistema_1204.mp4"
+      ],
+      "capa": "posts/2026-12-04/capa_1204.jpg"
+    },
+    {
+      "id": "2026-12-04-0605-story",
+      "quando": "2026-12-04 06:05",
+      "tipo": "story",
+      "redes": [
+        "instagram",
+        "facebook"
+      ],
+      "titulo": "Story do post das 6h",
+      "legenda": "",
+      "midias": [
+        "posts/2026-12-04/story_1204.jpg"
+      ]
+    },
+    {
+      "id": "2026-12-05-0600-carrossel-posta-demais",
+      "quando": "2026-12-05 06:00",
+      "tipo": "carrossel",
+      "redes": [
+        "instagram",
+        "facebook"
+      ],
+      "titulo": "Você posta demais e o grupo cansa?",
+      "legenda": "Você posta demais e o grupo cansa?\n\nSempre a mesma oferta, sem saber o que já saiu, e no fim o grupo para de responder. Não é falta de oferta, é falta de controle.\n\nO painel do Sistema de Afiliados mostra cada publicação, para você não repetir, e confere se o produto ainda está na loja antes de postar.\n\nQuantas vezes você repete a mesma oferta no grupo? Conta aqui 👇\n\n🔗 Teste 7 dias grátis: faça seu cadastro pelo link da bio\n💬 Ou mande QUERO no Direct que eu te explico\n\n#afiliado #afiliadoshopee #marketingdeafiliados #rendaextra #achadinhos",
+      "midias": [
+        "posts/2026-12-05/01.jpg",
+        "posts/2026-12-05/02.jpg",
+        "posts/2026-12-05/03.jpg",
+        "posts/2026-12-05/04.jpg",
+        "posts/2026-12-05/05.jpg",
+        "posts/2026-12-05/06.jpg"
+      ]
+    },
+    {
+      "id": "2026-12-05-0605-story",
+      "quando": "2026-12-05 06:05",
+      "tipo": "story",
+      "redes": [
+        "instagram",
+        "facebook"
+      ],
+      "titulo": "Story do post das 6h",
+      "legenda": "",
+      "midias": [
+        "posts/2026-12-05/story_1205.jpg"
+      ]
     }
   ]
 }
