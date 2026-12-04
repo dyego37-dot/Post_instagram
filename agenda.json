@@ -1595,6 +1595,67 @@
         "posts/2026-12-04-autozap-demo/reel_autozap_demo.mp4"
       ],
       "capa": "posts/2026-12-04-autozap-demo/capa_autozap_demo.jpg"
+    },
+    {
+      "id": "2026-12-04-0630-autozap-story-horario",
+      "conta": "autozap",
+      "quando": "2026-12-04 06:30",
+      "tipo": "story",
+      "redes": [
+        "instagram",
+        "facebook"
+      ],
+      "titulo": "Story do carrossel 'tem horário?' (AutoZap)",
+      "legenda": "",
+      "midias": [
+        "posts/2026-12-04-autozap-horario/story_autozap_1204.jpg"
+      ]
+    },
+    {
+      "id": "2026-12-04-1835-autozap-story-reel-demo",
+      "conta": "autozap",
+      "quando": "2026-12-04 18:35",
+      "tipo": "story",
+      "redes": [
+        "instagram",
+        "facebook"
+      ],
+      "titulo": "Story do Reel de demonstração (AutoZap)",
+      "legenda": "",
+      "midias": [
+        "posts/2026-12-04-autozap-demo/reel_autozap_demo.mp4"
+      ]
+    },
+    {
+      "id": "2026-12-05-1830-autozap-reel-personal",
+      "conta": "autozap",
+      "quando": "2026-12-05 18:30",
+      "tipo": "reel",
+      "redes": [
+        "instagram",
+        "facebook"
+      ],
+      "titulo": "AutoZap para personal trainer (Reel com voz)",
+      "legenda": "Personal, quantos alunos você já perdeu porque não deu tempo de responder o WhatsApp entre um treino e outro? 😩\n\nCom o AutoZap Atendimento:\n✅ O aluno manda mensagem e recebe na hora o link de agendamento\n✅ Escolhe o treino, o dia e o horário sozinho\n✅ O horário já cai na sua agenda\n✅ Lembrete automático 1 dia antes e 2 horas antes\n\nMenos aluno faltando, menos horário vazio e mais tempo para treinar quem está na sua frente. 💪\n\n🔗 Teste 7 dias grátis: faça seu cadastro pelo link da bio\n💬 Ou mande QUERO no Direct que eu te explico\n\n#personaltrainer #personal #agendamentoonline #whatsappbusiness #autozap",
+      "midias": [
+        "posts/2026-12-05-autozap-personal/reel_autozap_personal.mp4"
+      ],
+      "capa": "posts/2026-12-05-autozap-personal/capa_autozap_personal.jpg"
+    },
+    {
+      "id": "2026-12-05-1835-autozap-story-personal",
+      "conta": "autozap",
+      "quando": "2026-12-05 18:35",
+      "tipo": "story",
+      "redes": [
+        "instagram",
+        "facebook"
+      ],
+      "titulo": "Story do Reel do personal (AutoZap)",
+      "legenda": "",
+      "midias": [
+        "posts/2026-12-05-autozap-personal/reel_autozap_personal.mp4"
+      ]
     }
   ]
 }
