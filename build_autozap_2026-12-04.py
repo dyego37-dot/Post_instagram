@@ -1,77 +1,119 @@
 import base64
 from playwright.sync_api import sync_playwright
 
-LOGO = 'data:image/png;base64,' + base64.b64encode(open('logo_t.png','rb').read()).decode()
-
-WAVES = ''.join(
-    f'<path d="M0 {120+i*6} C 270 {40+i*9}, 540 {200-i*7}, 810 {110+i*4} S 1080 {60+i*8}, 1080 {90+i*5}" '
-    f'stroke="rgba(47,140,255,{0.10+i*0.012})" stroke-width="1.6" fill="none"/>' for i in range(16))
+OUT = 'posts/2026-12-04-autozap-horario'
+def img(name):
+    return 'data:image/png;base64,' + base64.b64encode(open(f'{OUT}/fotos/{name}','rb').read()).decode()
+DENT, HAIR, PSI = img('dentista.png'), img('cabeleireira.png'), img('psicologa.png')
 
 CSS = """
 *{margin:0;padding:0;box-sizing:border-box}
-body{width:1080px;height:1350px;font-family:'Poppins',sans-serif;color:#fff;background:#020409;position:relative;overflow:hidden;text-transform:uppercase}
-.glow{position:absolute;inset:0;background:radial-gradient(ellipse 70% 45% at 50% 42%,rgba(20,90,220,.35) 0%,rgba(5,20,60,.25) 45%,transparent 75%),radial-gradient(circle at 100% 0%,rgba(30,120,255,.35),transparent 30%),radial-gradient(circle at 0% 100%,rgba(30,120,255,.25),transparent 30%)}
-.waves{position:absolute;left:0;right:0;bottom:-20px;height:300px}
-.wrap{position:relative;height:100%;padding:60px 70px 70px;display:flex;flex-direction:column;align-items:center;text-align:center}
-.logo{width:380px;height:250px;background:url(LOGO) center/contain no-repeat;filter:drop-shadow(0 0 30px rgba(40,130,255,.5))}
-.kicker{font-weight:700;font-size:34px;letter-spacing:1px;margin-top:20px}
-.kicker b{color:#2f9bff}
-.w{background:linear-gradient(180deg,#ffffff 0%,#dfe6f0 55%,#9aa6b8 100%);-webkit-background-clip:text;color:transparent;filter:drop-shadow(0 4px 6px rgba(0,0,0,.6))}
-.b{background:linear-gradient(180deg,#5ec2ff 0%,#2b8cff 50%,#1560e8 100%);-webkit-background-clip:text;color:transparent;filter:drop-shadow(0 0 18px rgba(40,140,255,.55))}
-h1{font-weight:700;font-size:104px;line-height:1.02;letter-spacing:-1px;-webkit-text-stroke:1.5px transparent}
-h2{font-weight:700;font-size:78px;line-height:1.06;letter-spacing:-1px}
-.mid{margin:auto 0;padding-top:40px;width:100%}
-.list{margin-top:46px;display:flex;flex-direction:column;gap:22px;width:100%}
-.item{display:flex;align-items:center;gap:26px;padding:22px 34px;border-radius:22px;background:linear-gradient(90deg,rgba(25,80,190,.35),rgba(10,25,60,.25));border:2px solid rgba(60,150,255,.55);font-weight:700;font-size:40px;text-align:left;box-shadow:0 0 25px rgba(40,130,255,.15)}
-.item i{font-style:normal;flex:none;width:62px;height:62px;border-radius:50%;background:#1f7bff;display:flex;align-items:center;justify-content:center;font-size:32px;box-shadow:0 0 18px rgba(40,140,255,.7)}
-.item.x i{background:#c62f3f;box-shadow:0 0 18px rgba(230,60,80,.6)}
-.sub{font-size:36px;font-weight:500;color:#c3d3ee;margin-top:36px;text-transform:none}
-.stores{display:flex;flex-wrap:wrap;justify-content:center;gap:20px;margin-top:50px}
-.store{padding:24px 38px;border-radius:20px;font-size:40px;font-weight:700;background:rgba(20,70,180,.3);border:2px solid #2f8cff;box-shadow:0 0 22px rgba(40,140,255,.3)}
-.cta{margin-top:50px;padding:38px 60px;border-radius:26px;background:linear-gradient(180deg,#3aa0ff,#1560e8);font-size:56px;font-weight:700;box-shadow:0 0 40px rgba(40,140,255,.6)}
-.foot{width:100%;display:flex;justify-content:space-between;align-items:center;font-size:28px;font-weight:600;color:#7f97c4;margin-top:20px}
-.arrow{color:#fff;background:rgba(47,140,255,.25);border:2px solid #2f8cff;padding:14px 30px;border-radius:40px}
-""".replace('LOGO', LOGO)
+body{width:1080px;height:1350px;position:relative;overflow:hidden;color:#fff;font-family:'Poppins',sans-serif;background:#0d1714}
+.bg{position:absolute;inset:0;background-size:cover;background-position:center;filter:blur(14px) brightness(.42) saturate(.9);transform:scale(1.08)}
+.bg.sharp{filter:brightness(.55) saturate(1.05)}
+.shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(6,14,12,.25),rgba(6,14,12,.55) 55%,rgba(6,14,12,.85))}
+.green{position:absolute;inset:0;background:linear-gradient(170deg,#4fd4a4 0%,#17a58e 55%,#0d7f7e 100%)}
+.wrap{position:absolute;inset:0;padding:70px 80px 60px;display:flex;flex-direction:column}
+.num{font-family:'Roboto',sans-serif;font-stretch:75%;font-weight:700;font-size:34px;letter-spacing:4px;color:#3ddc97}
+.h{font-family:'Roboto',sans-serif;font-stretch:75%;font-weight:900;text-transform:uppercase;line-height:.98;font-size:112px;letter-spacing:-1px;margin-top:22px}
+.h2{font-size:104px}
+.g{color:#3ddc97}
+.w{color:#fff}
+.dark{color:#0d1714}
+.pill{display:inline-block;align-self:flex-start;background:#3ddc97;color:#0d1714;font-weight:700;font-size:34px;padding:14px 30px;border-radius:40px}
+.sub{font-size:38px;font-weight:500;color:#d6e6df;margin-top:30px;line-height:1.3}
+.checks{margin-top:50px;display:flex;flex-direction:column;gap:24px}
+.ck{display:flex;align-items:center;gap:26px;font-size:40px;font-weight:500;line-height:1.25;color:#f2f7f5}
+.ck i{flex:none;width:52px;height:52px;border-radius:50%;background:#3ddc97;color:#0d1714;font-style:normal;font-weight:800;font-size:30px;display:flex;align-items:center;justify-content:center}
+.lst{margin-top:48px;display:flex;flex-direction:column;gap:22px}
+.ln{display:flex;align-items:center;gap:24px;font-size:38px;font-weight:500;line-height:1.25;color:#f2f7f5}
+.ln b{flex:none;width:58px;height:58px;border-radius:50%;background:#3ddc97;color:#0d1714;font-size:30px;font-weight:800;display:flex;align-items:center;justify-content:center}
+.card{margin-top:50px;border:2px solid rgba(61,220,151,.45);background:rgba(10,30,26,.55);border-radius:26px;padding:40px 44px}
+.card .lab{font-size:32px;color:#c3d8d0}
+.card .big{font-family:'Roboto',sans-serif;font-stretch:75%;font-weight:900;font-size:124px;color:#3ddc97;line-height:1;margin-top:14px}
+.card .small{font-size:34px;color:#d6e6df;margin-top:12px}
+.two{margin-top:46px;display:flex;flex-direction:column;gap:26px}
+.box{border-radius:24px;padding:34px 40px;background:rgba(10,30,26,.6);border:2px solid rgba(255,255,255,.12)}
+.box.ok{border-color:rgba(61,220,151,.7)}
+.box h3{font-family:'Roboto',sans-serif;font-stretch:75%;font-weight:800;font-size:36px;letter-spacing:2px}
+.box .bad{color:#ff6b6b}.box .good{color:#3ddc97}
+.box p{display:flex;gap:20px;align-items:center;font-size:36px;margin-top:16px;line-height:1.25;color:#f2f7f5}
+.box p i{flex:none;font-style:normal;font-weight:800;font-size:34px;width:46px;height:46px;border-radius:50%;display:flex;align-items:center;justify-content:center}
+.bx{background:#ff6b6b;color:#0d1714}.gk{background:#3ddc97;color:#0d1714}
+.cta{margin-top:auto;align-self:flex-start;background:#0d1714;color:#fff;font-weight:700;font-size:44px;padding:28px 52px;border-radius:50px}
+.foot{position:absolute;left:80px;right:80px;bottom:56px;display:flex;justify-content:space-between;align-items:center;font-size:28px;font-weight:600;color:#c9d9d2}
+.foot.dk{color:#0d1714}
+.brand{display:flex;align-items:center;gap:16px}
+.brand .t{font-weight:700;font-size:40px;color:#fff;line-height:1}
+.brand .t small{display:block;font-size:20px;font-weight:600;letter-spacing:4px;color:#c9d9d2;margin-top:6px}
+.dk .t{color:#0d1714}.dk small{color:#0d1714 !important}
+.arrow{font-weight:700;color:#3ddc97;font-size:30px}
+"""
 
-def page(inner, n, total=6, last=False):
-    foot = f'<div class="foot"><span>{n}/{total}</span>' + ('<span></span>' if last else '<span class="arrow">ARRASTE ➜</span>') + '</div>'
-    return (f'<html><head><style>{CSS}</style></head><body><div class="glow"></div>'
-            f'<svg class="waves" viewBox="0 0 1080 300" preserveAspectRatio="none">{WAVES}</svg>'
-            f'<div class="wrap"><div style="margin-top:70px;font-size:76px;font-weight:700;letter-spacing:2px"><span class="w">AUTO</span><span class="b">ZAP</span></div><div style="font-size:28px;font-weight:600;color:#7f97c4;letter-spacing:6px;margin-top:6px">ATENDIMENTO</div>{inner}{foot}</div></body></html>')
+LOGO = """<div class="brand"><svg width="70" height="70" viewBox="0 0 70 70"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3ddc97"/><stop offset="1" stop-color="#0d7f7e"/></linearGradient></defs><rect width="70" height="70" rx="18" fill="url(#g)"/><path d="M35 14c-11 0-20 7.5-20 17 0 4.5 2 8.6 5.4 11.6L17 53l9.6-4.6c2.7.9 5.6 1.4 8.4 1.4 11 0 20-7.5 20-17S46 14 35 14z" fill="#fff"/><rect x="26" y="26" width="18" height="15" rx="3" fill="#0d7f7e"/><path d="M30 34l3.5 3.5L41 30" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round"/></svg><div class="t">AutoZap<small>ATENDIMENTO</small></div></div>"""
 
-slides = [
- page('<div class="mid"><div class="kicker">AGENDA, <b>PRESTA ATENÇÃO</b></div>'
-      '<h1 style="margin-top:40px"><span class="w">VOCÊ PASSA O DIA</span><br><span class="w">RESPONDENDO</span><br><span class="b">“TEM HORÁRIO?”</span></h1>'
-      '<div class="sub">E enquanto você responde, a cliente já foi para outro lugar…</div></div>', 1),
- page('<div class="mid"><h2><span class="w">A ROTINA NO</span><br><span class="b">WHATSAPP</span></h2><div class="list">'
-      '<div class="item"><i>1</i>Cliente pergunta o horário</div>'
-      '<div class="item"><i>2</i>Você confere a agenda na mão</div>'
-      '<div class="item"><i>3</i>Marca, anota e confirma</div>'
-      '<div class="item"><i>4</i>Cliente esquece e não aparece</div>'
-      '<div class="item"><i>5</i>Recomeça tudo de novo</div></div></div>', 2),
- page('<div class="mid"><h2><span class="w">E NO DIA QUE</span><br><span class="b">A AGENDA FALHA…</span></h2><div class="list">'
-      '<div class="item x"><i>✕</i>Dois clientes pedem o mesmo horário</div>'
-      '<div class="item x"><i>✕</i>Uma vaga abre e ninguém sabe</div>'
-      '<div class="item x"><i>✕</i>A mensagem à noite fica sem resposta</div></div>'
-      '<div class="sub">Horário vago é dinheiro que não volta.</div></div>', 3),
- page('<div class="mid"><h2><span class="w">O AUTOZAP QUE</span><br><span class="b">MARCA SOZINHO</span></h2><div class="list">'
-      '<div class="item"><i>✓</i>Cliente marca pelo link, a qualquer hora</div>'
-      '<div class="item"><i>✓</i>Lembrete no WhatsApp 1 dia antes</div>'
-      '<div class="item"><i>✓</i>E mais um 2 horas antes</div>'
-      '<div class="item"><i>✓</i>Fila de espera chama quem pode ocupar a vaga</div></div></div>', 4),
- page('<div class="mid"><div class="kicker">FEITO PARA QUEM <b>ATENDE</b></div><h2 style="margin-top:20px"><span class="w">CLÍNICAS, SALÕES</span><br><span class="b">E CONSULTÓRIOS</span></h2>'
-      '<div class="stores"><div class="store">CLÍNICAS</div><div class="store">SALÕES</div><div class="store">MANICURE</div><div class="store">PSICÓLOGOS</div><div class="store">NUTRICIONISTAS</div></div>'
-      '<div class="sub">Você atende. A agenda se cuida sozinha.</div></div>', 5),
- page('<div class="mid"><div class="kicker">MENOS <b>MENSAGEM NO CELULAR</b></div><h2 style="margin-top:30px"><span class="w">DEIXE O CLIENTE</span><br><span class="b">MARCAR SOZINHO</span></h2>'
-      '<div class="cta">TESTE 7 DIAS GRÁTIS</div>'
-      '<div class="sub">Link na bio, e configure uma vez só.</div></div>', 6, last=True),
-]
+def foot(n, dark=False, arrow=True):
+    right = '<span class="arrow">Arraste para o lado →</span>' if arrow else ''
+    return f'<div class="foot {"dk" if dark else ""}"><span>@autozapatendimento</span>{LOGO}</div>'
+
+def page(bg_html, inner, n, total=6, dark=False, arrow=False):
+    return (f'<html><head><meta charset="utf-8"><style>{CSS}</style></head><body>{bg_html}'
+            f'<div class="wrap">{inner}</div>{foot(n, dark)}</body></html>')
+
+def num(n): return f'<div class="num">{n:02d}/06</div>'
+
+slides = []
+# 1 cover (sharp salon photo)
+slides.append(page(f'<div class="bg sharp" style="background-image:url({HAIR})"></div><div class="shade"></div>',
+  '<div class="pill">Clínicas e salões</div>'
+  '<div class="sub" style="margin-top:36px;font-size:40px">Horário vago não volta para a agenda</div>'
+  '<div class="h" style="margin-top:20px"><span class="w">VOCÊ PASSA O DIA</span><br><span class="w">RESPONDENDO</span><br><span class="g">“TEM HORÁRIO?”</span></div>'
+  '<div style="margin-top:auto;margin-bottom:120px" class="arrow">Arraste para o lado →</div>', 1))
+# 2
+slides.append(page(f'<div class="bg" style="background-image:url({DENT})"></div><div class="shade"></div>',
+  num(2) + '<div class="h h2"><span class="w">POR QUE A</span><br><span class="g">MENSAGEM NÃO</span><br><span class="w">VIRA HORÁRIO</span></div>'
+  '<div class="checks">'
+  '<div class="ck"><i>✓</i>Pergunta o horário às 22h e ninguém responde</div>'
+  '<div class="ck"><i>✓</i>Você confere a agenda na mão</div>'
+  '<div class="ck"><i>✓</i>Marca, anota e torce para lembrar</div>'
+  '<div class="ck"><i>✓</i>O cliente esquece e não avisa</div>'
+  '<div class="ck"><i>✓</i>Recomeça tudo no dia seguinte</div></div>', 2))
+# 3
+slides.append(page(f'<div class="bg" style="background-image:url({PSI})"></div><div class="shade"></div>',
+  num(3) + '<div class="h h2"><span class="w">QUANTO TEMPO</span><br><span class="g">ISSO TOMA?</span></div>'
+  '<div class="sub" style="font-size:40px">Conta de exemplo, só para visualizar:</div>'
+  '<div class="card"><div class="lab">10 perguntas de horário por dia × 5 min cada</div>'
+  '<div class="big">50 MIN</div><div class="small">por dia, respondendo horário em vez de atender</div></div>', 3))
+# 4
+slides.append(page(f'<div class="bg" style="background-image:url({HAIR})"></div><div class="shade"></div>',
+  num(4) + '<div class="h h2"><span class="w">O QUE O AUTOZAP</span><br><span class="g">FAZ POR VOCÊ</span></div>'
+  '<div class="lst">'
+  '<div class="ln"><b>1</b>Link para o cliente marcar sozinho, 24 horas</div>'
+  '<div class="ln"><b>2</b>Lembrete no WhatsApp 1 dia antes</div>'
+  '<div class="ln"><b>3</b>Outro lembrete 2 horas antes</div>'
+  '<div class="ln"><b>4</b>Fila de espera que chama o próximo quando alguém desmarca</div>'
+  '<div class="ln"><b>5</b>Mostra só os horários livres</div></div>', 4))
+# 5
+slides.append(page(f'<div class="bg" style="background-image:url({DENT})"></div><div class="shade"></div>',
+  num(5) + '<div class="h h2"><span class="w">ANTES E</span><br><span class="g">DEPOIS</span></div>'
+  '<div class="two">'
+  '<div class="box"><h3 class="bad">ANTES</h3>'
+  '<p><i class="bx">✕</i>Você responde um por um no WhatsApp</p>'
+  '<p><i class="bx">✕</i>Esquece de lembrar e o horário fica vago</p></div>'
+  '<div class="box ok"><h3 class="good">COM O AUTOZAP</h3>'
+  '<p><i class="gk">✓</i>O cliente marca e confirma sozinho</p>'
+  '<p><i class="gk">✓</i>Você só se preocupa em atender</p></div></div>', 5))
+# 6 green
+slides.append(page('<div class="green"></div>',
+  '<div class="num" style="color:#0d1714">06/06</div>' + '<div class="h h2 dark" style="font-size:100px"><span class="w" style="color:#0d1714">PARE DE RESPONDER</span><br><span style="color:#0d1714">HORÁRIO.</span><br><span style="color:#fff">AGENDE NO AUTOMÁTICO.</span></div>'
+  '<div class="sub" style="color:#0d1714;font-size:38px">Teste o <b>AutoZap Atendimento</b> por <b>7 dias grátis</b>. O link está na bio.</div>'
+  '<div class="cta">Link na bio ↗</div>', 6, dark=True))
 
 with sync_playwright() as p:
     b = p.chromium.launch()
     pg = b.new_page(viewport={'width':1080,'height':1350})
     for i, html in enumerate(slides, 1):
-        pg.set_content(html); pg.wait_for_timeout(300)
-        pg.screenshot(path=f'posts/2026-12-04-autozap-horario/{i:02d}.jpg', type='jpeg', quality=88)
+        pg.set_content(html); pg.wait_for_timeout(400)
+        pg.screenshot(path=f'{OUT}/{i:02d}.jpg', type='jpeg', quality=90)
     b.close()
 print('ok')
