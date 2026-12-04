@@ -1636,7 +1636,7 @@
         "facebook"
       ],
       "titulo": "AutoZap para personal trainer (Reel com voz)",
-      "legenda": "Personal, quantos alunos você já perdeu porque não deu tempo de responder o WhatsApp entre um treino e outro? 😩\n\nCom o AutoZap Atendimento:\n✅ O aluno manda mensagem e recebe na hora o link de agendamento\n✅ Escolhe o treino, o dia e o horário sozinho\n✅ O horário já cai na sua agenda\n✅ Lembrete automático 1 dia antes e 2 horas antes\n\nMenos aluno faltando, menos horário vazio e mais tempo para treinar quem está na sua frente. 💪\n\n🔗 Teste 7 dias grátis: faça seu cadastro pelo link da bio\n💬 Ou mande QUERO no Direct que eu te explico\n\n#personaltrainer #personal #agendamentoonline #whatsappbusiness #autozap",
+      "legenda": "Personal, quantos alunos você já perdeu porque não deu tempo de responder o WhatsApp entre um treino e outro? 😩\n\nCom o AutoZap Atendimento:\n✅ O aluno manda mensagem e recebe na hora o link de agendamento\n✅ Escolhe o treino, o dia e o horário sozinho\n✅ O horário já cai na sua agenda\n✅ Lembrete automático 1 dia antes e 2 horas antes\n\nMenos aluno faltando, menos horário vazio e mais tempo para treinar quem está na sua frente. 💪\n\n🔗 Teste 7 dias grátis: faça seu cadastro pelo link da bio\n💬 Ou mande QUERO no Direct que eu te explico\n\n#personaltrainer #personal #treinofuncional #academia #treino",
       "midias": [
         "posts/2026-12-05-autozap-personal/reel_autozap_personal_v2.mp4"
       ],
@@ -1655,6 +1655,37 @@
       "legenda": "",
       "midias": [
         "posts/2026-12-05-autozap-personal/reel_autozap_personal_v2.mp4"
+      ]
+    },
+    {
+      "id": "2026-12-06-1830-autozap-reel-nutri",
+      "conta": "autozap",
+      "quando": "2026-12-06 18:30",
+      "tipo": "reel",
+      "redes": [
+        "instagram",
+        "facebook"
+      ],
+      "titulo": "AutoZap para nutricionista (Reel com voz)",
+      "legenda": "Nutri, enquanto você atende, o WhatsApp não para de tocar? 📳\n\nE quem fica sem resposta… marca com outra nutricionista.\n\nCom o AutoZap Atendimento:\n✅ O paciente recebe na hora o link de agendamento\n✅ Escolhe a consulta, o dia e o horário sozinho\n✅ Lembrete automático 1 dia antes e 2 horas antes\n✅ Depois da consulta, o pedido de avaliação ⭐\n\nMais paciente no consultório, menos tempo no celular. 🍎\n\n🔗 Teste 7 dias grátis: faça seu cadastro pelo link da bio\n💬 Ou mande QUERO no Direct que eu te explico\n\n#nutricionista #nutri #nutricao #consultorionutricional #alimentacaosaudavel",
+      "midias": [
+        "posts/2026-12-06-autozap-nutri/reel_autozap_nutri.mp4"
+      ],
+      "capa": "posts/2026-12-06-autozap-nutri/capa_autozap_nutri.jpg"
+    },
+    {
+      "id": "2026-12-06-1835-autozap-story-nutri",
+      "conta": "autozap",
+      "quando": "2026-12-06 18:35",
+      "tipo": "story",
+      "redes": [
+        "instagram",
+        "facebook"
+      ],
+      "titulo": "Story do Reel da nutricionista (AutoZap)",
+      "legenda": "",
+      "midias": [
+        "posts/2026-12-06-autozap-nutri/reel_autozap_nutri.mp4"
       ]
     }
   ]
