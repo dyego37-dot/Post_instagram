@@ -70,3 +70,4 @@
 2026-12-04 | reel 12s (música atlasaudio-upbeat-electronic) | Seu grupo fica mudo no fim de semana? (fila nova 23: sábado e domingo sem post; o sistema posta 24h; 6h + story 6h05; teste 7 dias no link da bio)
 2026-12-05 | carrossel 6 telas | Você posta demais e o grupo cansa? (fila nova 24: mesma oferta repetida e ninguém sabe o que já saiu; o painel mostra cada publicação; 6h + story 6h05; teste 7 dias no link da bio)
 2026-12-05 | carrossel autozap + story | fisioterapeuta (foto gerada, prévia 160px) | remarcar consulta no WhatsApp (6h + story 6h05; teste 7 dias no link da bio)
+2026-12-06 | carrossel com prints (domingo) | Você já pensou em desistir do afiliado? (fila nova 25: desistir por cansaço e falta de resultado; prints ilustrativos com 196 cliques, 7 vendas, R$ 64,20 estimada; 6h + story 6h05; teste 7 dias no link da bio)
