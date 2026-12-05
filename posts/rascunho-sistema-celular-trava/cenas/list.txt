@@ -1,0 +1,8 @@
+file '/home/claude/post_instagram/posts/rascunho-sistema-celular-trava/cenas/k1.mp4'
+file '/home/claude/post_instagram/posts/rascunho-sistema-celular-trava/cenas/k2.mp4'
+file '/home/claude/post_instagram/posts/rascunho-sistema-celular-trava/cenas/k3.mp4'
+file '/home/claude/post_instagram/posts/rascunho-sistema-celular-trava/cenas/k4.mp4'
+file '/home/claude/post_instagram/posts/rascunho-sistema-celular-trava/cenas/k5.mp4'
+file '/home/claude/post_instagram/posts/rascunho-sistema-celular-trava/cenas/k6.mp4'
+file '/home/claude/post_instagram/posts/rascunho-sistema-celular-trava/cenas/k7.mp4'
+file '/home/claude/post_instagram/posts/rascunho-sistema-celular-trava/cenas/k8.mp4'
