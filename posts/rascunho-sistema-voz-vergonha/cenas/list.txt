@@ -1,0 +1,6 @@
+file '/home/claude/post_instagram/posts/rascunho-sistema-voz-vergonha/cenas/k1.mp4'
+file '/home/claude/post_instagram/posts/rascunho-sistema-voz-vergonha/cenas/k2.mp4'
+file '/home/claude/post_instagram/posts/rascunho-sistema-voz-vergonha/cenas/k3.mp4'
+file '/home/claude/post_instagram/posts/rascunho-sistema-voz-vergonha/cenas/k4.mp4'
+file '/home/claude/post_instagram/posts/rascunho-sistema-voz-vergonha/cenas/k5.mp4'
+file '/home/claude/post_instagram/posts/rascunho-sistema-voz-vergonha/cenas/k6.mp4'
