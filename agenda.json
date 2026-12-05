@@ -1770,6 +1770,41 @@
         "posts/rascunho-sistema-estilo-autozap/reel_sistema_estilo_autozap.mp4"
       ],
       "capa": "posts/rascunho-sistema-estilo-autozap/capa.jpg"
+    },
+    {
+      "id": "2027-01-05-0600-autozap-atendendo",
+      "conta": "autozap",
+      "quando": "2027-01-05 06:00",
+      "tipo": "carrossel",
+      "redes": [
+        "instagram",
+        "facebook"
+      ],
+      "titulo": "AutoZap: atender sem abrir o celular",
+      "legenda": "Você está com a mão no paciente e o celular não para de tocar?\n\nEnquanto suas mãos estão no atendimento, cada mensagem sem resposta vira um horário perdido. O cliente que não recebe retorno marca com outro profissional.\n\nCom o AutoZap Atendimento, o paciente marca e remarca sozinho pelo link, e o lembrete chega no WhatsApp sem você abrir o celular.\n\nQuantas mensagens você deixa sem resposta por dia? Conta nos comentários. 👇\n\n🔗 Teste 7 dias grátis: faça seu cadastro pelo link da bio\n💬 Ou mande QUERO no Direct que eu te explico\n\n#fisioterapia #fisioterapeuta #clinicadefisioterapia #reabilitacao #fisioterapiabrasil",
+      "midias": [
+        "posts/2027-01-05-autozap-atendendo/01.jpg",
+        "posts/2027-01-05-autozap-atendendo/02.jpg",
+        "posts/2027-01-05-autozap-atendendo/03.jpg",
+        "posts/2027-01-05-autozap-atendendo/04.jpg",
+        "posts/2027-01-05-autozap-atendendo/05.jpg",
+        "posts/2027-01-05-autozap-atendendo/06.jpg"
+      ]
+    },
+    {
+      "id": "2027-01-05-0605-autozap-story-atendendo",
+      "conta": "autozap",
+      "quando": "2027-01-05 06:05",
+      "tipo": "story",
+      "redes": [
+        "instagram",
+        "facebook"
+      ],
+      "titulo": "Story do carrossel 'atender' (AutoZap)",
+      "legenda": "",
+      "midias": [
+        "posts/2027-01-05-autozap-atendendo/story_autozap_20270105.jpg"
+      ]
     }
   ]
 }
