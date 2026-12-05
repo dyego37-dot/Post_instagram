@@ -69,3 +69,4 @@
 2026-12-03 | carrossel 6 telas | Você cansa de postar a mesma coisa todo dia? (fila nova 22: rotina repetitiva copiar, colar e escrever; o sistema monta a mensagem e posta 24h; 6h + story 6h05; teste 7 dias no link da bio)
 2026-12-04 | reel 12s (música atlasaudio-upbeat-electronic) | Seu grupo fica mudo no fim de semana? (fila nova 23: sábado e domingo sem post; o sistema posta 24h; 6h + story 6h05; teste 7 dias no link da bio)
 2026-12-05 | carrossel 6 telas | Você posta demais e o grupo cansa? (fila nova 24: mesma oferta repetida e ninguém sabe o que já saiu; o painel mostra cada publicação; 6h + story 6h05; teste 7 dias no link da bio)
+2026-12-05 | carrossel autozap + story | fisioterapeuta (foto gerada, prévia 160px) | remarcar consulta no WhatsApp (6h + story 6h05; teste 7 dias no link da bio)
