@@ -1903,6 +1903,35 @@
       "midias": [
         "posts/2026-12-05-autozap-remarcar/story_autozap_20261205.jpg"
       ]
+    },
+    {
+      "id": "2026-12-07-2000-reel-voz",
+      "quando": "2026-12-07 20:00",
+      "tipo": "reel",
+      "redes": [
+        "instagram",
+        "facebook"
+      ],
+      "titulo": "Quem pede seu link no Direct e some antes de você responder?",
+      "legenda": "Quem pede seu link no Direct e some antes de você responder?\n\nEnquanto você copia, cola e escreve a mensagem, o pedido esfria. A pessoa desiste e compra em outro lugar. O sistema de afiliados busca a oferta, gera o seu link e monta a mensagem pronta.\n\nQuantos pedidos você já deixou passar assim? Conta nos comentários.\n\n🔗 Teste 7 dias grátis: faça seu cadastro pelo link da bio\n💬 Ou mande QUERO no Direct que eu te explico\n\n#afiliado #afiliadoshopee #marketingdeafiliados #rendaextra #achadinhos",
+      "midias": [
+        "posts/2026-12-07-reel-voz/reel_final.mp4"
+      ],
+      "capa": "posts/2026-12-07-reel-voz/capa.jpg"
+    },
+    {
+      "id": "2026-12-07-2005-story-reel",
+      "quando": "2026-12-07 20:05",
+      "tipo": "story",
+      "redes": [
+        "instagram",
+        "facebook"
+      ],
+      "titulo": "Story do reel (Sistema)",
+      "legenda": "",
+      "midias": [
+        "posts/2026-12-07-reel-voz/story.jpg"
+      ]
     }
   ]
 }

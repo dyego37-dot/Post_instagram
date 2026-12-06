@@ -74,3 +74,4 @@
 2026-12-05 | (nota) carrossel 06:00 de 05/12 e story 06:05 ficaram sem sair pela data; ver agenda
 2027-01-05 | carrossel autozap + story | fisioterapeuta atendendo com paciente de bruços e celular tocando (atender sem abrir o celular) | 6h + story 6h05; teste 7 dias no link da bio
 2026-12-06 | reagendado: carrossel autozap remarcar (06:00) + story (06:05), ids mantidos; o horário de 05/12 não estava no topo da agenda
+2026-12-07 | reel com voz (20h) + story (20h05) | Quem pede seu link no Direct e some antes de responder (quem pede link no Direct e desiste; narração Piper, 22s; teste 7 dias no link da bio) | música VARIAÇÃO 11
