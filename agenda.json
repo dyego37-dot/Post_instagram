@@ -1706,7 +1706,8 @@
         "posts/2026-12-05-autozap-remarcar/04.jpg",
         "posts/2026-12-05-autozap-remarcar/05.jpg",
         "posts/2026-12-05-autozap-remarcar/06.jpg"
-      ]
+      ],
+      "cancelado": true
     },
     {
       "id": "2026-12-05-0605-autozap-story-remarcar",
@@ -1721,7 +1722,8 @@
       "legenda": "",
       "midias": [
         "posts/2026-12-05-autozap-remarcar/story_autozap_20261205.jpg"
-      ]
+      ],
+      "cancelado": true
     },
     {
       "id": "2026-12-06-0600-carrossel-prints-desistir",
@@ -1865,6 +1867,41 @@
       "titulo": "Story do Reel 'como funciona' (AutoZap)",
       "midias": [
         "posts/2026-12-07-autozap-como-funciona/reel_autozap_como_funciona.mp4"
+      ]
+    },
+    {
+      "id": "2026-12-06-0640-autozap-remarcar-novo",
+      "conta": "autozap",
+      "quando": "2026-12-06 06:40",
+      "tipo": "carrossel",
+      "redes": [
+        "instagram",
+        "facebook"
+      ],
+      "titulo": "AutoZap: remarcar consulta no WhatsApp",
+      "legenda": "Quantas vezes por semana você troca mensagem só para remarcar uma consulta?\n\nCada remarcação vira uma conversa longa no WhatsApp. Enquanto isso, o horário que sobrou fica vazio e quem estava na fila nem fica sabendo.\n\nCom o AutoZap Atendimento, o paciente remarca sozinho pelo link, e a fila de espera chama quem pode ocupar a vaga.\n\nQuantas horas por semana você perde nisso? Conta nos comentários. 👇\n\n🔗 Teste 7 dias grátis: faça seu cadastro pelo link da bio\n💬 Ou mande QUERO no Direct que eu te explico\n\n#fisioterapia #fisioterapeuta #clinicadefisioterapia #reabilitacao #fisioterapiabrasil",
+      "midias": [
+        "posts/2026-12-05-autozap-remarcar/01.jpg",
+        "posts/2026-12-05-autozap-remarcar/02.jpg",
+        "posts/2026-12-05-autozap-remarcar/03.jpg",
+        "posts/2026-12-05-autozap-remarcar/04.jpg",
+        "posts/2026-12-05-autozap-remarcar/05.jpg",
+        "posts/2026-12-05-autozap-remarcar/06.jpg"
+      ]
+    },
+    {
+      "id": "2026-12-06-0645-autozap-story-remarcar-novo",
+      "conta": "autozap",
+      "quando": "2026-12-06 06:45",
+      "tipo": "story",
+      "redes": [
+        "instagram",
+        "facebook"
+      ],
+      "titulo": "Story do carrossel 'remarcar' (AutoZap)",
+      "legenda": "",
+      "midias": [
+        "posts/2026-12-05-autozap-remarcar/story_autozap_20261205.jpg"
       ]
     }
   ]
