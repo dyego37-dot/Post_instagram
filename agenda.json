@@ -1836,6 +1836,36 @@
         "posts/2026-12-10-autozap-banho-tosa/reel_banho_tosa.mp4"
       ],
       "capa": "posts/2026-12-10-autozap-banho-tosa/capa.jpg"
+    },
+    {
+      "id": "2026-12-07-1830-autozap-reel-como-funciona",
+      "conta": "autozap",
+      "quando": "2026-12-07 18:30",
+      "tipo": "reel",
+      "redes": [
+        "instagram",
+        "facebook"
+      ],
+      "titulo": "AutoZap: como funciona em 4 passos (Reel com voz)",
+      "legenda": "Ainda agenda tudo no WhatsApp, respondendo um por um? 📲😩\n\nVeja como fica fácil com o AutoZap Atendimento:\n\n1️⃣ Crie sua conta grátis e cadastre serviços e equipe\n2️⃣ Leia o QR Code: o robô responde na hora, 24h por dia\n3️⃣ Lembrete automático e fila de espera\n4️⃣ Faturamento e comissão prontos no relatório\n\nO cliente escolhe o serviço, a profissional e o horário sozinho ✅\n\nTeste grátis por 7 dias, sem cartão. Link na bio 👆\n\n#agendamentoonline #sistemadeagendamento #whatsappbusiness #atendimentoautomatico #agendaonline",
+      "midias": [
+        "posts/2026-12-07-autozap-como-funciona/reel_autozap_como_funciona.mp4"
+      ],
+      "capa": "posts/2026-12-07-autozap-como-funciona/capa.jpg"
+    },
+    {
+      "id": "2026-12-07-1835-autozap-story-como-funciona",
+      "conta": "autozap",
+      "quando": "2026-12-07 18:35",
+      "tipo": "story",
+      "redes": [
+        "instagram",
+        "facebook"
+      ],
+      "titulo": "Story do Reel 'como funciona' (AutoZap)",
+      "midias": [
+        "posts/2026-12-07-autozap-como-funciona/reel_autozap_como_funciona.mp4"
+      ]
     }
   ]
 }
