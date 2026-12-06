@@ -1932,6 +1932,37 @@
       "midias": [
         "posts/2026-12-07-reel-voz/story.jpg"
       ]
+    },
+    {
+      "id": "2026-12-08-1830-autozap-reel-confirmacao",
+      "conta": "autozap",
+      "quando": "2026-12-08 18:30",
+      "tipo": "reel",
+      "redes": [
+        "instagram",
+        "facebook"
+      ],
+      "titulo": "Sua cliente marca a unha e some sem avisar?",
+      "legenda": "Sua cliente marca a unha e some sem avisar?\n\nVocê guarda a vaga, ela não aparece, e o dia fica com horário parado. O AutoZap confirma sozinho, no dia e de novo antes do horário. Quem não confirma libera a vaga para a fila de espera.\n\nVocê pergunta: quantas vagas por semana ficam paradas por falta de confirmação?\n\n🔗 Teste 7 dias grátis: faça seu cadastro pelo link da bio\n💬 Ou mande QUERO no Direct que eu te explico\n\n#manicure #unhas #nailart #esmalteria #salaodebeleza",
+      "midias": [
+        "posts/2026-12-08-autozap-reel-voz/reel_final.mp4"
+      ],
+      "capa": "posts/2026-12-08-autozap-reel-voz/capa.jpg"
+    },
+    {
+      "id": "2026-12-08-1835-autozap-story-confirmacao",
+      "conta": "autozap",
+      "quando": "2026-12-08 18:35",
+      "tipo": "story",
+      "redes": [
+        "instagram",
+        "facebook"
+      ],
+      "titulo": "Story do reel (AutoZap) confirmação",
+      "legenda": "",
+      "midias": [
+        "posts/2026-12-08-autozap-reel-voz/story.jpg"
+      ]
     }
   ]
 }
