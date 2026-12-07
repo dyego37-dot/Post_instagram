@@ -1,0 +1,7 @@
+file '/home/claude/post_instagram/posts/2026-12-08-reel-voz/cenas/k1.mp4'
+file '/home/claude/post_instagram/posts/2026-12-08-reel-voz/cenas/k2.mp4'
+file '/home/claude/post_instagram/posts/2026-12-08-reel-voz/cenas/k3.mp4'
+file '/home/claude/post_instagram/posts/2026-12-08-reel-voz/cenas/k4.mp4'
+file '/home/claude/post_instagram/posts/2026-12-08-reel-voz/cenas/k5.mp4'
+file '/home/claude/post_instagram/posts/2026-12-08-reel-voz/cenas/k6.mp4'
+file '/home/claude/post_instagram/posts/2026-12-08-reel-voz/cenas/k7.mp4'

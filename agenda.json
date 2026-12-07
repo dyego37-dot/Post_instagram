@@ -2033,6 +2033,35 @@
       "midias": [
         "posts/2026-12-07-autozap-esteticista/story_autozap_20261207.jpg"
       ]
+    },
+    {
+      "id": "2026-12-08-2000-reel-voz",
+      "quando": "2026-12-08 20:00",
+      "tipo": "reel",
+      "redes": [
+        "instagram",
+        "facebook"
+      ],
+      "titulo": "Você abre 3 lojas só pra achar uma oferta?",
+      "legenda": "Você abre 3 lojas só pra achar uma oferta?\n\nShopee, Mercado Livre, Magalu. Você copia o link, cola no grupo e escreve tudo de novo.\nO sistema de afiliados busca a oferta, gera o seu link e monta a mensagem pra você.\n\nQuantas lojas você abre por dia pra achar oferta? Responde nos comentários 👇\n\n🔗 Teste 7 dias grátis: faça seu cadastro pelo link da bio\n💬 Ou mande QUERO no Direct que eu te explico\n\n#afiliado #afiliadoshopee #marketingdeafiliados #rendaextra #achadinhos",
+      "midias": [
+        "posts/2026-12-08-reel-voz/reel_final.mp4"
+      ],
+      "capa": "posts/2026-12-08-reel-voz/capa.jpg"
+    },
+    {
+      "id": "2026-12-08-2005-story-reel",
+      "quando": "2026-12-08 20:05",
+      "tipo": "story",
+      "redes": [
+        "instagram",
+        "facebook"
+      ],
+      "titulo": "Story do reel (Sistema)",
+      "legenda": "",
+      "midias": [
+        "posts/2026-12-08-reel-voz/story.jpg"
+      ]
     }
   ]
 }
