@@ -77,3 +77,4 @@
 2026-12-07 | reel com voz (20h) + story (20h05) | Quem pede seu link no Direct e some antes de responder (quem pede link no Direct e desiste; narração Piper, 22s; teste 7 dias no link da bio) | música VARIAÇÃO 11
 - 2026-12-08 | reel autozap com voz (18h30) + story (18h35) | manicure: confirmação de horário (cliente marca e some; AutoZap confirma e libera vaga pra fila; narração Piper, 20s; teste 7 dias no link da bio) | música VARIAÇÃO 9
 2026-12-07 | carrossel 6 telas | Você comete esses 3 erros sem perceber? (fila nova 26: erros que travam a venda, postar quando lembra, postar no escuro e não conferir a loja; o sistema posta no horário, confere e mostra cliques; 6h + story 6h05; teste 7 dias no link da bio)
+2026-12-07 | carrossel autozap + story | estética (foto gerada, prévia 160px, na capa e no fundo) | cliente que pede horário de noite e some (06:00 + story 06:05; teste 7 dias no link da bio)
