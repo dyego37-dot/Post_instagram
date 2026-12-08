@@ -2170,6 +2170,37 @@
       "midias": [
         "posts/2026-12-09-reel-voz/story.jpg"
       ]
+    },
+    {
+      "id": "2026-12-09-1830-autozap-reel-voz",
+      "conta": "autozap",
+      "quando": "2026-12-09 18:30",
+      "tipo": "reel",
+      "redes": [
+        "instagram",
+        "facebook"
+      ],
+      "titulo": "A vacina do pet venceu e o tutor nem lembrou?",
+      "legenda": "A vacina do pet venceu e o tutor nem lembrou?\n\nO AutoZap manda o lembrete sozinho, no WhatsApp, antes da vacina. Se o tutor responde, a consulta fica confirmada. Quem não responde libera a vaga para a fila de espera.\n\nSua clínica já perdeu consulta porque o tutor esqueceu a vacina? Conta nos comentários.\n\n🔗 Teste 7 dias grátis: faça seu cadastro pelo link da bio\n💬 Ou mande QUERO no Direct que eu te explico\n\n#veterinario #veterinaria #clinicaveterinaria #vacinacaopet #atendimentoveterinario",
+      "midias": [
+        "posts/2026-12-09-autozap-reel-voz/reel_final.mp4"
+      ],
+      "capa": "posts/2026-12-09-autozap-reel-voz/capa.jpg"
+    },
+    {
+      "id": "2026-12-09-1835-autozap-story-reel-voz",
+      "conta": "autozap",
+      "quando": "2026-12-09 18:35",
+      "tipo": "story",
+      "redes": [
+        "instagram",
+        "facebook"
+      ],
+      "titulo": "Story do reel (AutoZap)",
+      "legenda": "",
+      "midias": [
+        "posts/2026-12-09-autozap-reel-voz/story.jpg"
+      ]
     }
   ]
 }

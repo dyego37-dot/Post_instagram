@@ -83,3 +83,4 @@
 2026-12-07 | story autozap das 12:35 de 10/12 (Reel banho e tosa, mídia = próprio vídeo) | faltou o story; carrossel de 08/12 06:00 NÃO criado: cota de geração de imagem esgotada
 2026-12-08 | carrossel autozap + story | oficina mecânica (foto gerada pela vidIQ, recorte 4:5) | você responde a mesma pergunta o dia todo (06:00 + story 06:05; teste 7 dias no link da bio)
 2026-12-09 | reel com voz (20h) + story (20h05) | Seu grupo recebe oferta com preço que já mudou? (copiar link na mão faz a oferta envelhecer; narração Piper, 22s; teste 7 dias no link da bio) | música VARIAÇÃO 0
+2026-12-09 | reel autozap com voz (18h30) + story (18h35) | veterinário: lembrete de vacina e consulta que some (lembrete no WhatsApp, confirmação, fila de espera; narração Piper, 22s; teste 7 dias no link da bio) | música VARIAÇÃO 12
