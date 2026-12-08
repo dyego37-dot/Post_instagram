@@ -2091,6 +2091,21 @@
       "midias": [
         "posts/2026-12-08-reel-voz/story.jpg"
       ]
+    },
+    {
+      "id": "2026-12-10-1235-autozap-story-banho-tosa",
+      "conta": "autozap",
+      "quando": "2026-12-10 12:35",
+      "tipo": "story",
+      "redes": [
+        "instagram",
+        "facebook"
+      ],
+      "titulo": "Story do Reel banho e tosa (AutoZap)",
+      "legenda": "",
+      "midias": [
+        "posts/2026-12-10-autozap-banho-tosa/reel_banho_tosa.mp4"
+      ]
     }
   ]
 }
