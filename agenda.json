@@ -2106,6 +2106,41 @@
       "midias": [
         "posts/2026-12-10-autozap-banho-tosa/reel_banho_tosa.mp4"
       ]
+    },
+    {
+      "id": "2026-12-08-0600-autozap-oficina-perguntas",
+      "conta": "autozap",
+      "quando": "2026-12-08 06:00",
+      "tipo": "carrossel",
+      "redes": [
+        "instagram",
+        "facebook"
+      ],
+      "titulo": "Você responde a mesma pergunta o dia todo?",
+      "legenda": "Você responde a mesma pergunta o dia todo?\n\nPreço, horário, endereço, vaga para amanhã. Cada resposta tira você do serviço e a conversa esfria.\n\nCom o AutoZap Atendimento, as perguntas de sempre ganham resposta pronta no WhatsApp e o cliente marca a revisão sozinho pelo link.\n\nQuantas vezes você já parou o serviço só pra responder mensagem? Conta nos comentários. 👇\n\n🔗 Teste 7 dias grátis: faça seu cadastro pelo link da bio\n💬 Ou mande QUERO no Direct que eu te explico\n\n#oficinamecanica #mecanica #mecanico #revisaoautomotiva #carro",
+      "midias": [
+        "posts/2026-12-08-autozap-oficina-perguntas/01.jpg",
+        "posts/2026-12-08-autozap-oficina-perguntas/02.jpg",
+        "posts/2026-12-08-autozap-oficina-perguntas/03.jpg",
+        "posts/2026-12-08-autozap-oficina-perguntas/04.jpg",
+        "posts/2026-12-08-autozap-oficina-perguntas/05.jpg",
+        "posts/2026-12-08-autozap-oficina-perguntas/06.jpg"
+      ]
+    },
+    {
+      "id": "2026-12-08-0605-autozap-story-oficina-perguntas",
+      "conta": "autozap",
+      "quando": "2026-12-08 06:05",
+      "tipo": "story",
+      "redes": [
+        "instagram",
+        "facebook"
+      ],
+      "titulo": "Story do carrossel (AutoZap)",
+      "legenda": "",
+      "midias": [
+        "posts/2026-12-08-autozap-oficina-perguntas/story_autozap_20261208.jpg"
+      ]
     }
   ]
 }

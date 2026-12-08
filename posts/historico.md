@@ -81,3 +81,4 @@
 2026-12-08 | reel com voz (20h) + story (20h05) | Você abre 3 lojas só pra achar uma oferta? (Shopee, Mercado Livre e Magalu; o sistema busca, gera o link e monta a mensagem; narração Piper, 23s; teste 7 dias no link da bio) | música VARIAÇÃO 4
 - 2026-12-08 | reel 14,5s (música alex-morgan-upbeat, TOM 0 / VARIAÇÃO 13) | Sua renda de afiliado vai e volta? (fila nova 27: renda que sobe e desce quando depende de lembrar de postar; o sistema posta 24h; 6h + story 6h05; teste 7 dias no link da bio) | música VARIAÇÃO 13
 2026-12-07 | story autozap das 12:35 de 10/12 (Reel banho e tosa, mídia = próprio vídeo) | faltou o story; carrossel de 08/12 06:00 NÃO criado: cota de geração de imagem esgotada
+2026-12-08 | carrossel autozap + story | oficina mecânica (foto gerada pela vidIQ, recorte 4:5) | você responde a mesma pergunta o dia todo (06:00 + story 06:05; teste 7 dias no link da bio)
