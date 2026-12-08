@@ -2141,6 +2141,35 @@
       "midias": [
         "posts/2026-12-08-autozap-oficina-perguntas/story_autozap_20261208.jpg"
       ]
+    },
+    {
+      "id": "2026-12-09-2000-reel-voz",
+      "quando": "2026-12-09 20:00",
+      "tipo": "reel",
+      "redes": [
+        "instagram",
+        "facebook"
+      ],
+      "titulo": "Seu grupo recebe oferta com preço que já mudou?",
+      "legenda": "Seu grupo recebe oferta com preço que já mudou?\n\nCopiar o link na mão faz a oferta envelhecer antes de sair. O sistema de afiliados busca a oferta na hora, gera o seu link e monta a mensagem. Depois posta nos grupos 24 horas e você confere tudo no painel.\n\nQuantas vezes isso já aconteceu com você? Conta nos comentários 👇\n\n🔗 Teste 7 dias grátis: faça seu cadastro pelo link da bio\n💬 Ou mande QUERO no Direct que eu te explico\n\n#afiliado #afiliadoshopee #marketingdeafiliados #rendaextra #achadinhos",
+      "midias": [
+        "posts/2026-12-09-reel-voz/reel_final.mp4"
+      ],
+      "capa": "posts/2026-12-09-reel-voz/capa.jpg"
+    },
+    {
+      "id": "2026-12-09-2005-story-reel",
+      "quando": "2026-12-09 20:05",
+      "tipo": "story",
+      "redes": [
+        "instagram",
+        "facebook"
+      ],
+      "titulo": "Story do reel (Sistema)",
+      "legenda": "",
+      "midias": [
+        "posts/2026-12-09-reel-voz/story.jpg"
+      ]
     }
   ]
 }
