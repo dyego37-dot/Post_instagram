@@ -1507,6 +1507,41 @@
       ]
     },
     {
+      "id": "2026-12-09-0600-carrossel-natal",
+      "quando": "2026-12-09 06:00",
+      "tipo": "carrossel",
+      "redes": [
+        "instagram",
+        "facebook"
+      ],
+      "titulo": "Você vai postar na mão até no Natal?",
+      "legenda": "Você vai postar na mão até no Natal?\n\nFim de ano é época de muita oferta e muita gente pedindo o link no grupo. Quem posta tudo à mão acaba sem tempo nem para descansar.\n\nO sistema posta nos horários que você escolheu, inclusive no feriado e no fim de semana, e confere se o produto ainda está na loja antes de sair. Você configura uma vez e acompanha pelo celular.\n\nQuais datas você já perdeu por falta de tempo? Conta aqui nos comentários 👇\n\n🔗 Teste 7 dias grátis: faça seu cadastro pelo link da bio\n💬 Ou mande QUERO no Direct que eu te explico\n\n#afiliado #afiliadoshopee #marketingdeafiliados #rendaextra #achadinhos",
+      "midias": [
+        "posts/2026-12-09/01.jpg",
+        "posts/2026-12-09/02.jpg",
+        "posts/2026-12-09/03.jpg",
+        "posts/2026-12-09/04.jpg",
+        "posts/2026-12-09/05.jpg",
+        "posts/2026-12-09/06.jpg"
+      ],
+      "cancelado": false
+    },
+    {
+      "id": "2026-12-09-0605-story",
+      "quando": "2026-12-09 06:05",
+      "tipo": "story",
+      "redes": [
+        "instagram",
+        "facebook"
+      ],
+      "titulo": "Story do post das 6h",
+      "legenda": "",
+      "midias": [
+        "posts/2026-12-09/story_1209.jpg"
+      ],
+      "cancelado": false
+    },
+    {
       "id": "2026-12-09-1200-reel-tirinha-mae-filha",
       "quando": "2026-12-09 12:00",
       "tipo": "reel",
