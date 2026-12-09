@@ -85,3 +85,4 @@
 2026-12-09 | reel com voz (20h) + story (20h05) | Seu grupo recebe oferta com preço que já mudou? (copiar link na mão faz a oferta envelhecer; narração Piper, 22s; teste 7 dias no link da bio) | música VARIAÇÃO 0
 2026-12-09 | reel autozap com voz (18h30) + story (18h35) | veterinário: lembrete de vacina e consulta que some (lembrete no WhatsApp, confirmação, fila de espera; narração Piper, 22s; teste 7 dias no link da bio) | música VARIAÇÃO 12
 2026-12-09 | carrossel 6 telas | Você vai postar na mão até no Natal? (fila nova 28: fim de ano e feriado sem parar o grupo; o sistema posta 24h inclusive no feriado; 6h + story 6h05; teste 7 dias no link da bio)
+- 2026-12-09 | carrossel autozap + story | contador (foto gerada pela vidIQ, 9:16 recortado 4:5; comprovante some no meio do WhatsApp) | 06:00 + story 06:05; teste 7 dias no link da bio

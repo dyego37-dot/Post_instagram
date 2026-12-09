@@ -2236,6 +2236,41 @@
       "midias": [
         "posts/2026-12-09-autozap-reel-voz/story.jpg"
       ]
+    },
+    {
+      "id": "2026-12-09-0600-autozap-contador-comprovante",
+      "conta": "autozap",
+      "quando": "2026-12-09 06:00",
+      "tipo": "carrossel",
+      "redes": [
+        "instagram",
+        "facebook"
+      ],
+      "titulo": "AutoZap: comprovante some no meio do WhatsApp (contador)",
+      "legenda": "Seu cliente manda o comprovante no WhatsApp e ele some no meio das mensagens?\n\nEle manda foto, áudio e pergunta tudo na mesma conversa. Quando você vai procurar, o arquivo já está lá no fim da fila.\n\nCom o AutoZap, o documento certo é pedido, o recebimento é confirmado e o prazo é lembrado sem você abrir o histórico.\n\nQual documento mais se perde na sua conversa: nota, extrato ou comprovante? Responde nos comentários.\n\n🔗 Teste 7 dias grátis: faça seu cadastro pelo link da bio\n💬 Ou mande QUERO no Direct que eu te explico\n\n#contador #contabilidade #escritoriocontabil #contabilidadeparaempresas #mei",
+      "midias": [
+        "posts/2026-12-09-autozap-contador/01.jpg",
+        "posts/2026-12-09-autozap-contador/02.jpg",
+        "posts/2026-12-09-autozap-contador/03.jpg",
+        "posts/2026-12-09-autozap-contador/04.jpg",
+        "posts/2026-12-09-autozap-contador/05.jpg",
+        "posts/2026-12-09-autozap-contador/06.jpg"
+      ]
+    },
+    {
+      "id": "2026-12-09-0605-autozap-story-contador",
+      "conta": "autozap",
+      "quando": "2026-12-09 06:05",
+      "tipo": "story",
+      "redes": [
+        "instagram",
+        "facebook"
+      ],
+      "titulo": "Story do carrossel (AutoZap)",
+      "legenda": "",
+      "midias": [
+        "posts/2026-12-09-autozap-contador/story_autozap_20261209.jpg"
+      ]
     }
   ]
 }
