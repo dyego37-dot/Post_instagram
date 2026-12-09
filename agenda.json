@@ -2271,6 +2271,35 @@
       "midias": [
         "posts/2026-12-09-autozap-contador/story_autozap_20261209.jpg"
       ]
+    },
+    {
+      "id": "2026-12-10-2000-reel-voz",
+      "quando": "2026-12-10 20:00",
+      "tipo": "reel",
+      "redes": [
+        "instagram",
+        "facebook"
+      ],
+      "titulo": "Você mandou o link errado no grupo?",
+      "legenda": "Você mandou o link errado no grupo?\n\nConferir tudo na mão toma o dia inteiro, e a oferta pode acabar antes de você postar. O sistema de afiliados busca a oferta, gera o seu link, monta a mensagem e confere se o produto ainda está disponível.\n\nQuantas vezes isso já aconteceu com você? Responde nos comentários.\n\n🔗 Teste 7 dias grátis: faça seu cadastro pelo link da bio\n💬 Ou mande QUERO no Direct que eu te explico\n\n#afiliado #afiliadoshopee #marketingdeafiliados #rendaextra #achadinhos",
+      "midias": [
+        "posts/2026-12-10-reel-voz/reel_final.mp4"
+      ],
+      "capa": "posts/2026-12-10-reel-voz/capa.jpg"
+    },
+    {
+      "id": "2026-12-10-2005-story-reel",
+      "quando": "2026-12-10 20:05",
+      "tipo": "story",
+      "redes": [
+        "instagram",
+        "facebook"
+      ],
+      "titulo": "Story do reel (Sistema)",
+      "legenda": "",
+      "midias": [
+        "posts/2026-12-10-reel-voz/story.jpg"
+      ]
     }
   ]
 }
