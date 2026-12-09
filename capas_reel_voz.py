@@ -1,7 +1,7 @@
 # Capas dos Reels com voz do @sistemaafiliados no MODELO PADRÃO (igual capa_0812):
 # logo grande no topo, título grande no meio (branco + azul), frase menor embaixo, brilho azul e ondas.
-# Uso: python3 capas_reel_voz.py   (refaz as capas listadas em CAPAS)
-import base64
+# Uso: acrescente o dia em CAPAS e rode: python3 capas_reel_voz.py AAAA-MM-DD  (só refaz esse dia)
+import base64, sys
 from playwright.sync_api import sync_playwright
 LOGO='data:image/png;base64,'+base64.b64encode(open('logo_t.png','rb').read()).decode()
 WAVES=''.join(f'<path d="M0 {120+i*6} C 270 {40+i*9}, 540 {200-i*7}, 810 {110+i*4} S 1080 {60+i*8}, 1080 {90+i*5}" stroke="rgba(47,140,255,{0.10+i*0.012})" stroke-width="1.6" fill="none"/>' for i in range(16))
@@ -24,6 +24,7 @@ CAPAS={
 with sync_playwright() as p:
     b=p.chromium.launch(); pg=b.new_page(viewport={'width':1080,'height':1920})
     for dia,(t,s) in CAPAS.items():
+        if len(sys.argv)>1 and dia not in sys.argv[1:]: continue
         pg.set_content(f'<html><head><meta charset="utf-8"><style>{CSS}</style></head><body><div class="glow"></div><svg class="waves" viewBox="0 0 1080 300" preserveAspectRatio="none">{WAVES}</svg><div class="wrap"><div class="logo"></div><div class="mid"><h1>{t}</h1><div class="sub">{s}</div></div></div></body></html>')
         pg.wait_for_timeout(400); pg.screenshot(path=f'posts/{dia}-reel-voz/capa.jpg',type='jpeg',quality=92); print('ok',dia)
     b.close()
