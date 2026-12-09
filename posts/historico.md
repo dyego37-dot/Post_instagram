@@ -88,3 +88,4 @@
 - 2026-12-09 | carrossel autozap + story | contador (foto gerada pela vidIQ, 9:16 recortado 4:5; comprovante some no meio do WhatsApp) | 06:00 + story 06:05; teste 7 dias no link da bio
 - 2026-12-09 | capas dos Reels com voz (07, 08 e 09/12) refeitas no modelo padrão (logo grande, título no meio) por capas_reel_voz.py; a de 08/12 tinha saído toda preta; vídeo de 09/12 20h sem a tela preta no início
 2026-12-10 | reel com voz (20h) + story (20h05) | Você mandou o link errado no grupo? (link errado e oferta que já acabou; conferir na mão toma o dia; narração Piper, 24s; teste 7 dias no link da bio) | música VARIAÇÃO 2
+2026-12-10 | reel autozap com voz (18h30) + story (18h35) | advogado: cliente manda mensagem à noite e só recebe resposta no dia seguinte (narração Piper, 24s; teste 7 dias no link da bio) | música VARIAÇÃO 6
