@@ -2273,6 +2273,35 @@
       ]
     },
     {
+      "id": "2026-12-10-0600-reel-instagram-parado",
+      "quando": "2026-12-10 06:00",
+      "tipo": "reel",
+      "redes": [
+        "instagram",
+        "facebook"
+      ],
+      "titulo": "Seu Instagram de oferta está parado?",
+      "legenda": "Seu Instagram de oferta está parado há semanas?\n\nQuando sobra tempo, você posta. Quando não sobra, o canal fica mudo e quem seguia esquece da sua oferta. O sistema posta no WhatsApp, Instagram e Telegram, cada um no formato certo. Você configura uma vez só, no computador, e depois mexe em tudo pelo celular.\n\nQuantos canais você atualizou hoje? Conta aqui 👇\n\n🔗 Teste 7 dias grátis: faça seu cadastro pelo link da bio\n💬 Ou mande QUERO no Direct que eu te explico\n\n#afiliado #afiliadoshopee #marketingdeafiliados #rendaextra #achadinhos",
+      "midias": [
+        "posts/2026-12-10/reel_1210.mp4"
+      ],
+      "capa": "posts/2026-12-10/capa_1210.jpg"
+    },
+    {
+      "id": "2026-12-10-0605-story",
+      "quando": "2026-12-10 06:05",
+      "tipo": "story",
+      "redes": [
+        "instagram",
+        "facebook"
+      ],
+      "titulo": "Story do post das 6h",
+      "legenda": "",
+      "midias": [
+        "posts/2026-12-10/story_1210.jpg"
+      ]
+    },
+    {
       "id": "2026-12-10-2000-reel-voz",
       "quando": "2026-12-10 20:00",
       "tipo": "reel",
