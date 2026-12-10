@@ -2329,6 +2329,41 @@
       "midias": [
         "posts/2026-12-10-reel-voz/story.jpg"
       ]
+    },
+    {
+      "id": "2026-12-10-0600-autozap-depilacao",
+      "conta": "autozap",
+      "quando": "2026-12-10 06:00",
+      "tipo": "carrossel",
+      "redes": [
+        "instagram",
+        "facebook"
+      ],
+      "titulo": "AutoZap: cliente de depilação some e ninguém chama de volta",
+      "legenda": "Sua cliente de depilação some e você nem lembra de chamar de volta?\n\nEla fez a sessão, disse que volta e o tempo passou. Sem lembrete, o retorno fica para nunca.\n\nO AutoZap manda o lembrete de retorno no WhatsApp e ela marca pelo link, 24 horas por dia.\n\nQuantas clientes você perdeu por não lembrar do retorno? Conta nos comentários 👇\n\n🔗 Teste 7 dias grátis: faça seu cadastro pelo link da bio\n💬 Ou mande QUERO no Direct que eu te explico\n\n#depilacao #depilacaofeminina #depilacaoperfeita #esteticadepilacao #salaodedepilacao",
+      "midias": [
+        "posts/2026-12-10-autozap-depilacao/01.jpg",
+        "posts/2026-12-10-autozap-depilacao/02.jpg",
+        "posts/2026-12-10-autozap-depilacao/03.jpg",
+        "posts/2026-12-10-autozap-depilacao/04.jpg",
+        "posts/2026-12-10-autozap-depilacao/05.jpg",
+        "posts/2026-12-10-autozap-depilacao/06.jpg"
+      ]
+    },
+    {
+      "id": "2026-12-10-0605-autozap-story-depilacao",
+      "conta": "autozap",
+      "quando": "2026-12-10 06:05",
+      "tipo": "story",
+      "redes": [
+        "instagram",
+        "facebook"
+      ],
+      "titulo": "Story do carrossel (AutoZap)",
+      "legenda": "",
+      "midias": [
+        "posts/2026-12-10-autozap-depilacao/story_autozap_20261210.jpg"
+      ]
     }
   ]
 }

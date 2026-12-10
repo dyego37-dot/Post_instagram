@@ -90,3 +90,4 @@
 2026-12-10 | reel com voz (20h) + story (20h05) | Você mandou o link errado no grupo? (link errado e oferta que já acabou; conferir na mão toma o dia; narração Piper, 24s; teste 7 dias no link da bio) | música VARIAÇÃO 2
 2026-12-10 | reel autozap com voz (18h30) + story (18h35) | advogado: cliente manda mensagem à noite e só recebe resposta no dia seguinte (narração Piper, 24s; teste 7 dias no link da bio) | música VARIAÇÃO 6
 2026-12-10 | reel 14,5s 06:00 + story 06:05 (música VARIAÇÃO 9 / TOM 3, Pixabay the_mountain-567445) | Seu Instagram de oferta está parado? (fila nova 29: canal parado por falta de tempo; WhatsApp, Instagram e Telegram; teste 7 dias no link da bio; build_reel_2026-12-10-0600.py)
+2026-12-10 | carrossel autozap + story | depilação (foto da estética de 07/12 reaproveitada: geração de imagem falhou) | cliente de depilação some e ninguém chama de volta (06:00 + story 06:05; teste 7 dias no link da bio)
