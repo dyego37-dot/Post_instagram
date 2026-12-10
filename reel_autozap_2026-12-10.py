@@ -22,7 +22,7 @@ h1{font-family:'Roboto',sans-serif;font-stretch:75%;font-weight:900;text-transfo
 h2{font-family:'Roboto',sans-serif;font-stretch:75%;font-weight:900;text-transform:uppercase;font-size:112px;line-height:1.0;letter-spacing:-1px;margin-top:60px}
 .g{color:#3ddc97;text-shadow:0 0 30px rgba(61,220,151,.45)}
 .w{color:#fff}
-.r{color:#ff6b6b}
+.r{color:#53BDEB;text-shadow:0 0 30px rgba(83,189,235,.45)}
 .chat{margin-top:60px;width:100%;display:flex;flex-direction:column;gap:26px;text-align:left}
 .bub{max-width:820px;padding:32px 40px;border-radius:30px;font-size:46px;font-weight:500;line-height:1.3;background:#1f3a33;border:2px solid rgba(61,220,151,.35)}
 .bub.me{align-self:flex-end;background:#3ddc97;color:#0d1714;font-weight:700;border:none}
@@ -30,7 +30,7 @@ h2{font-family:'Roboto',sans-serif;font-stretch:75%;font-weight:900;text-transfo
 .bub.me .who{color:#0d1714}
 .slots{margin-top:60px;width:100%;display:flex;flex-direction:column;gap:24px}
 .slot{display:flex;justify-content:space-between;align-items:center;padding:30px 44px;border-radius:26px;font-size:50px;font-weight:700;border:2px solid rgba(255,107,107,.7);background:rgba(120,30,30,.28)}
-.slot em{font-style:normal;color:#ff6b6b;font-size:40px;letter-spacing:2px}
+.slot em{font-style:normal;color:#53BDEB;text-shadow:0 0 20px rgba(83,189,235,.35);font-size:40px;letter-spacing:2px}
 .card{display:flex;align-items:center;gap:26px;padding:30px 40px;border-radius:26px;font-size:50px;font-weight:700;text-align:left;border:2px solid rgba(61,220,151,.6);background:linear-gradient(90deg,rgba(61,220,151,.20),rgba(13,40,34,.5));width:100%;margin-top:24px}
 .card .ic{flex:none;width:76px;height:76px;border-radius:50%;background:#3ddc97;color:#0d1714;display:flex;align-items:center;justify-content:center;font-size:44px;font-weight:900}
 .cta{margin-top:70px;padding:40px 60px;border-radius:34px;background:#3ddc97;color:#0d1714;font-size:70px;font-weight:900;font-family:'Roboto',sans-serif;font-stretch:75%;text-transform:uppercase;box-shadow:0 0 50px rgba(61,220,151,.5)}
