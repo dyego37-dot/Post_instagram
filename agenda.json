@@ -2395,6 +2395,35 @@
       "midias": [
         "posts/2026-12-11-autozap-reel-voz/story.jpg"
       ]
+    },
+    {
+      "id": "2026-12-11-2000-reel-voz",
+      "quando": "2026-12-11 20:00",
+      "tipo": "reel",
+      "redes": [
+        "instagram",
+        "facebook"
+      ],
+      "titulo": "Seu grupo para quando a bateria do celular acaba?",
+      "legenda": "Seu grupo para quando a bateria do celular acaba?\n\nVocê sai de casa, o celular descarrega e a oferta do dia passa batida. O sistema de afiliados busca a oferta, gera o seu link, monta a mensagem e posta nos grupos 24 horas por dia.\n\nQuantas vezes seu grupo ficou parado por causa do celular? Responde nos comentários.\n\n🔗 Teste 7 dias grátis: faça seu cadastro pelo link da bio\n💬 Ou mande QUERO no Direct que eu te explico\n\n#afiliado #afiliadoshopee #marketingdeafiliados #rendaextra #achadinhos",
+      "midias": [
+        "posts/2026-12-11-reel-voz/reel_final.mp4"
+      ],
+      "capa": "posts/2026-12-11-reel-voz/capa.jpg"
+    },
+    {
+      "id": "2026-12-11-2005-story-reel",
+      "quando": "2026-12-11 20:05",
+      "tipo": "story",
+      "redes": [
+        "instagram",
+        "facebook"
+      ],
+      "titulo": "Story do reel (Sistema)",
+      "legenda": "",
+      "midias": [
+        "posts/2026-12-11-reel-voz/story.jpg"
+      ]
     }
   ]
 }
