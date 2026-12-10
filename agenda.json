@@ -2364,6 +2364,37 @@
       "midias": [
         "posts/2026-12-10-autozap-depilacao/story_autozap_20261210.jpg"
       ]
+    },
+    {
+      "id": "2026-12-11-1830-autozap-reel-voz",
+      "conta": "autozap",
+      "quando": "2026-12-11 18:30",
+      "tipo": "reel",
+      "redes": [
+        "instagram",
+        "facebook"
+      ],
+      "titulo": "Você está com a mão na boca do paciente e o WhatsApp não para de tocar?",
+      "legenda": "Você está com a mão na boca do paciente e o WhatsApp não para de tocar?\n\nQuando alguém pede pra trocar o horário, a mensagem fica esperando até o fim do dia. O AutoZap responde na hora, no WhatsApp, e deixa o horário novo organizado para você ver depois. Você só cuida dos seus pacientes.\n\nQuantos pedidos de troca você deixa para responder só depois do atendimento? Conta nos comentários.\n\n🔗 Teste 7 dias grátis: faça seu cadastro pelo link da bio\n💬 Ou mande QUERO no Direct que eu te explico\n\n#dentista #odontologia #consultoriodentario #clinicaodontologica #atendimentoodontologico",
+      "midias": [
+        "posts/2026-12-11-autozap-reel-voz/reel_final.mp4"
+      ],
+      "capa": "posts/2026-12-11-autozap-reel-voz/capa.jpg"
+    },
+    {
+      "id": "2026-12-11-1835-autozap-story-reel-voz",
+      "conta": "autozap",
+      "quando": "2026-12-11 18:35",
+      "tipo": "story",
+      "redes": [
+        "instagram",
+        "facebook"
+      ],
+      "titulo": "Story do reel (AutoZap)",
+      "legenda": "",
+      "midias": [
+        "posts/2026-12-11-autozap-reel-voz/story.jpg"
+      ]
     }
   ]
 }
