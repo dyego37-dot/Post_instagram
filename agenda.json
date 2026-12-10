@@ -1873,6 +1873,39 @@
       "capa": "posts/rascunho-sistema-estilo-autozap/capa.jpg"
     },
     {
+      "id": "2026-12-11-0600-oferta-fora-do-nicho",
+      "quando": "2026-12-11 06:00",
+      "tipo": "carrossel",
+      "redes": [
+        "instagram",
+        "facebook"
+      ],
+      "titulo": "Você manda oferta de casa pro grupo de gamer?",
+      "legenda": "Você manda oferta de casa pro grupo de gamer?\n\nOferta boa no lugar errado não vende. O grupo vê, não clica, e a venda não vem.\n\nO sistema escolhe a oferta pelo nicho de cada grupo, gera o seu link de afiliado e confere se o produto ainda está na loja.\n\nQual nicho o seu grupo tem? Conta aqui nos comentários 👇\n\n🔗 Teste 7 dias grátis: faça seu cadastro pelo link da bio\n💬 Ou mande QUERO no Direct que eu te explico\n\n#afiliado #afiliadoshopee #marketingdeafiliados #rendaextra #achadinhos",
+      "midias": [
+        "posts/2026-12-11/01.jpg",
+        "posts/2026-12-11/02.jpg",
+        "posts/2026-12-11/03.jpg",
+        "posts/2026-12-11/04.jpg",
+        "posts/2026-12-11/05.jpg",
+        "posts/2026-12-11/06.jpg"
+      ]
+    },
+    {
+      "id": "2026-12-11-0605-story",
+      "quando": "2026-12-11 06:05",
+      "tipo": "story",
+      "redes": [
+        "instagram",
+        "facebook"
+      ],
+      "titulo": "Story do post das 6h",
+      "legenda": "",
+      "midias": [
+        "posts/2026-12-11/story_1211.jpg"
+      ]
+    },
+    {
       "id": "2027-01-05-0600-autozap-atendendo",
       "conta": "autozap",
       "quando": "2027-01-05 06:00",
