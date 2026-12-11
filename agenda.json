@@ -2521,6 +2521,37 @@
       "midias": [
         "posts/2026-12-12-reel-voz/story.jpg"
       ]
+    },
+    {
+      "id": "2026-12-12-1830-autozap-reel-voz",
+      "conta": "autozap",
+      "quando": "2026-12-12 18:30",
+      "tipo": "reel",
+      "redes": [
+        "instagram",
+        "facebook"
+      ],
+      "titulo": "Seu paciente com dor pede consulta urgente pelo WhatsApp?",
+      "legenda": "Seu paciente com dor pede consulta urgente pelo WhatsApp?\n\nVocê está atendendo, a mensagem fica esperando e o paciente pode desistir. O AutoZap responde na hora, no seu WhatsApp, e deixa o pedido organizado para você ver depois. Você cuida de quem está na sua frente.\n\nQuantos pedidos urgentes você deixa para responder só no fim do dia? Conta nos comentários.\n\n🔗 Teste 7 dias grátis: faça seu cadastro pelo link da bio\n💬 Ou mande QUERO no Direct que eu te explico\n\n#fisioterapia #fisioterapeuta #fisio #clinicafisioterapia #atendimentofisioterapia",
+      "midias": [
+        "posts/2026-12-12-autozap-reel-voz/reel_final.mp4"
+      ],
+      "capa": "posts/2026-12-12-autozap-reel-voz/capa.jpg"
+    },
+    {
+      "id": "2026-12-12-1835-autozap-story-reel-voz",
+      "conta": "autozap",
+      "quando": "2026-12-12 18:35",
+      "tipo": "story",
+      "redes": [
+        "instagram",
+        "facebook"
+      ],
+      "titulo": "Story do reel (AutoZap)",
+      "legenda": "",
+      "midias": [
+        "posts/2026-12-12-autozap-reel-voz/story.jpg"
+      ]
     }
   ]
 }
