@@ -97,3 +97,4 @@
 2026-12-11 | carrossel autozap + story | psicólogo (foto da psicóloga de 04/12 reaproveitada: geração de imagem falhou) | paciente cancela em cima da hora e a vaga some (fila de espera avisada no cancelamento; 06:00 + story 06:05; teste 7 dias no link da bio)
 2026-12-12 | reel com voz (20h) + story (20h05) | Você já postou uma oferta sem o seu link? (postou sem o link de afiliado; o sistema gera o link e monta a mensagem; narração Piper, 28s; teste 7 dias no link da bio) | música VARIAÇÃO 10
 2026-12-12 | reel autozap com voz (18h30) + story (18h35) | fisioterapeuta: paciente com dor pede consulta urgente pelo WhatsApp (narração Piper, 20s; teste 7 dias no link da bio) | música VARIAÇÃO 7
+2026-12-12 | reel 14,5s 06:00 + story 06:05 (música VARIAÇÃO 4 / TOM 0, atlasaudio-upbeat-613343) | Só posta oferta da Shopee? (fila nova 31: uma loja só limita o grupo e a comissão de outras lojas fica de fora; teste 7 dias no link da bio; build_reel_2026-12-12-0600.py)
