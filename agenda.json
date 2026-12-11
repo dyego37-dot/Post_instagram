@@ -2457,6 +2457,41 @@
       "midias": [
         "posts/2026-12-11-reel-voz/story.jpg"
       ]
+    },
+    {
+      "id": "2026-12-11-0600-autozap-psicologo-vaga",
+      "conta": "autozap",
+      "quando": "2026-12-11 06:00",
+      "tipo": "carrossel",
+      "redes": [
+        "instagram",
+        "facebook"
+      ],
+      "titulo": "Paciente cancela em cima da hora?",
+      "legenda": "Paciente cancela em cima da hora e a sua agenda fica com um buraco?\n\nA vaga some e ninguém avisa quem queria aquele horário. No fim do dia, o horário já passou.\n\nO AutoZap avisa a fila de espera no momento do cancelamento e oferece a vaga pelo WhatsApp. Quem aceita marca pelo link, 24 horas por dia.\n\nQuantas vagas você perdeu no último mês? Conta nos comentários 👇\n\n🔗 Teste 7 dias grátis: faça seu cadastro pelo link da bio\n💬 Ou mande QUERO no Direct que eu te explico\n\n#psicologo #psicologia #psicologoclinico #consultoriopsicologico #saudemental",
+      "midias": [
+        "posts/2026-12-11-autozap-psicologo/01.jpg",
+        "posts/2026-12-11-autozap-psicologo/02.jpg",
+        "posts/2026-12-11-autozap-psicologo/03.jpg",
+        "posts/2026-12-11-autozap-psicologo/04.jpg",
+        "posts/2026-12-11-autozap-psicologo/05.jpg",
+        "posts/2026-12-11-autozap-psicologo/06.jpg"
+      ]
+    },
+    {
+      "id": "2026-12-11-0605-autozap-story-psicologo",
+      "conta": "autozap",
+      "quando": "2026-12-11 06:05",
+      "tipo": "story",
+      "redes": [
+        "instagram",
+        "facebook"
+      ],
+      "titulo": "Story do carrossel (AutoZap)",
+      "legenda": "",
+      "midias": [
+        "posts/2026-12-11-autozap-psicologo/story_autozap_20261211.jpg"
+      ]
     }
   ]
 }
