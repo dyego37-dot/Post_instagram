@@ -2647,6 +2647,37 @@
       "midias": [
         "posts/2026-12-13-reel-voz/story.jpg"
       ]
+    },
+    {
+      "id": "2026-12-13-1830-autozap-reel-voz",
+      "conta": "autozap",
+      "quando": "2026-12-13 18:30",
+      "tipo": "reel",
+      "redes": [
+        "instagram",
+        "facebook"
+      ],
+      "titulo": "Quanto custa o corte?",
+      "legenda": "Seu cliente pergunta o preço do corte e a resposta só sai depois do último cliente?\n\nVocê está com a máquina na mão e a mensagem fica esperando. Enquanto isso, ele vai para outra barbearia. O AutoZap responde na hora, no WhatsApp, com os valores e os horários livres, e deixa o pedido organizado para você ver depois.\n\nQuantos clientes você já perdeu por demorar para responder? Conta nos comentários.\n\n🔗 Teste 7 dias grátis: faça seu cadastro pelo link da bio\n💬 Ou mande QUERO no Direct que eu te explico\n\n#barbearia #barbeiro #corte #cortemasculino #barbeariabrasil",
+      "midias": [
+        "posts/2026-12-13-autozap-reel-voz/reel_final.mp4"
+      ],
+      "capa": "posts/2026-12-13-autozap-reel-voz/capa.jpg"
+    },
+    {
+      "id": "2026-12-13-1835-autozap-story-reel",
+      "conta": "autozap",
+      "quando": "2026-12-13 18:35",
+      "tipo": "story",
+      "redes": [
+        "instagram",
+        "facebook"
+      ],
+      "titulo": "Story do reel (AutoZap)",
+      "legenda": "",
+      "midias": [
+        "posts/2026-12-13-autozap-reel-voz/story.jpg"
+      ]
     }
   ]
 }
