@@ -99,3 +99,4 @@
 2026-12-12 | reel autozap com voz (18h30) + story (18h35) | fisioterapeuta: paciente com dor pede consulta urgente pelo WhatsApp (narração Piper, 20s; teste 7 dias no link da bio) | música VARIAÇÃO 7
 2026-12-12 | reel 14,5s 06:00 + story 06:05 (música VARIAÇÃO 4 / TOM 0, atlasaudio-upbeat-613343) | Só posta oferta da Shopee? (fila nova 31: uma loja só limita o grupo e a comissão de outras lojas fica de fora; teste 7 dias no link da bio; build_reel_2026-12-12-0600.py)
 2026-12-12 | carrossel autozap + story | cabeleireiro (foto da cabeleireira de 04/12 reaproveitada: geração de imagem falhou; foto 160px) | cliente pede horário no meio do corte e a mensagem fica parada (06:00 + story 06:05; teste 7 dias no link da bio)
+2026-12-13 | reel com voz (20h) + story (20h05) | Precisa parar tudo pra postar uma oferta? (você larga o almoço, copia link no celular e a oferta já acabou; narração Piper, 24s; teste 7 dias no link da bio) | música VARIAÇÃO 1
