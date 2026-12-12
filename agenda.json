@@ -2583,6 +2583,41 @@
       "midias": [
         "posts/2026-12-12-autozap-reel-voz/story.jpg"
       ]
+    },
+    {
+      "id": "2026-12-12-0600-autozap-cabeleireiro-corte",
+      "conta": "autozap",
+      "quando": "2026-12-12 06:00",
+      "tipo": "carrossel",
+      "redes": [
+        "instagram",
+        "facebook"
+      ],
+      "titulo": "Cliente pede horário no meio do corte?",
+      "legenda": "Você está com a tesoura na mão e o WhatsApp não para de tocar?\n\nO pedido de horário espera o corte terminar. Quando você responde, a cliente já marcou em outro salão.\n\nO AutoZap responde na hora, mostra os horários livres e a cliente marca pelo link, 24 horas por dia.\n\nQuantas clientes você perdeu por demorar a responder? Conta nos comentários 👇\n\n🔗 Teste 7 dias grátis: faça seu cadastro pelo link da bio\n💬 Ou mande QUERO no Direct que eu te explico\n\n#cabeleireiro #cabeleireira #salaodebeleza #cabelos #penteado",
+      "midias": [
+        "posts/2026-12-12-autozap-cabeleireiro/01.jpg",
+        "posts/2026-12-12-autozap-cabeleireiro/02.jpg",
+        "posts/2026-12-12-autozap-cabeleireiro/03.jpg",
+        "posts/2026-12-12-autozap-cabeleireiro/04.jpg",
+        "posts/2026-12-12-autozap-cabeleireiro/05.jpg",
+        "posts/2026-12-12-autozap-cabeleireiro/06.jpg"
+      ]
+    },
+    {
+      "id": "2026-12-12-0605-autozap-story-cabeleireiro",
+      "conta": "autozap",
+      "quando": "2026-12-12 06:05",
+      "tipo": "story",
+      "redes": [
+        "instagram",
+        "facebook"
+      ],
+      "titulo": "Story do carrossel (AutoZap)",
+      "legenda": "",
+      "midias": [
+        "posts/2026-12-12-autozap-cabeleireiro/story_autozap_20261212.jpg"
+      ]
     }
   ]
 }
