@@ -2775,6 +2775,37 @@
       "midias": [
         "posts/2026-12-14-reel-voz/story.jpg"
       ]
+    },
+    {
+      "id": "2026-12-14-1830-autozap-reel-voz",
+      "conta": "autozap",
+      "quando": "2026-12-14 18:30",
+      "tipo": "reel",
+      "redes": [
+        "instagram",
+        "facebook"
+      ],
+      "titulo": "Sua cliente fez a extensão de cílios e nunca mais voltou?",
+      "legenda": "Sua cliente fez a extensão de cílios e nunca mais voltou?\n\nEla esquece da manutenção, e a sua agenda fica com buraco. O AutoZap manda o lembrete no WhatsApp, na data certa, e ela confirma sem você precisar chamar ninguém.\n\nQuantas clientes você já perdeu por esquecer a manutenção? Conta nos comentários.\n\n🔗 Teste 7 dias grátis: faça seu cadastro pelo link da bio\n💬 Ou mande QUERO no Direct que eu te explico\n\n#lashdesigner #extensaodecilios #cilios #beleza #lashbrasil",
+      "midias": [
+        "posts/2026-12-14-autozap-reel-voz/reel_final.mp4"
+      ],
+      "capa": "posts/2026-12-14-autozap-reel-voz/capa.jpg"
+    },
+    {
+      "id": "2026-12-14-1835-autozap-story-reel-voz",
+      "conta": "autozap",
+      "quando": "2026-12-14 18:35",
+      "tipo": "story",
+      "redes": [
+        "instagram",
+        "facebook"
+      ],
+      "titulo": "Story do reel (AutoZap)",
+      "legenda": "",
+      "midias": [
+        "posts/2026-12-14-autozap-reel-voz/story.jpg"
+      ]
     }
   ]
 }
