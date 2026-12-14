@@ -2835,6 +2835,41 @@
       "midias": [
         "posts/2026-12-14-autozap-reel-voz/story.jpg"
       ]
+    },
+    {
+      "id": "2026-12-14-0600-autozap-dentista-sabado",
+      "conta": "autozap",
+      "quando": "2026-12-14 06:00",
+      "tipo": "carrossel",
+      "redes": [
+        "instagram",
+        "facebook"
+      ],
+      "titulo": "Paciente pede horário no sábado e some?",
+      "legenda": "Seu paciente pede horário no sábado e você só vê na segunda?\n\nQuando a mensagem chega no fim de semana, ninguém responde. Na segunda, o paciente já marcou em outro consultório.\n\nCom o AutoZap Atendimento, o pedido é respondido na hora, mesmo no sábado, e o horário livre é oferecido sozinho.\n\n💬 Quantos pacientes você perdeu por causa de um fim de semana sem resposta? Conta aqui nos comentários.\n\n🔗 Teste 7 dias grátis: faça seu cadastro pelo link da bio\n💬 Ou mande QUERO no Direct que eu te explico\n\n#dentista #odontologia #consultorioodontologico #sorriso #dentistas",
+      "midias": [
+        "posts/2026-12-14-autozap-dentista/01.jpg",
+        "posts/2026-12-14-autozap-dentista/02.jpg",
+        "posts/2026-12-14-autozap-dentista/03.jpg",
+        "posts/2026-12-14-autozap-dentista/04.jpg",
+        "posts/2026-12-14-autozap-dentista/05.jpg",
+        "posts/2026-12-14-autozap-dentista/06.jpg"
+      ]
+    },
+    {
+      "id": "2026-12-14-0605-autozap-story-dentista-sabado",
+      "conta": "autozap",
+      "quando": "2026-12-14 06:05",
+      "tipo": "story",
+      "redes": [
+        "instagram",
+        "facebook"
+      ],
+      "titulo": "Story do carrossel (AutoZap)",
+      "legenda": "",
+      "midias": [
+        "posts/2026-12-14-autozap-dentista/story_autozap_20261214.jpg"
+      ]
     }
   ]
 }
