@@ -109,3 +109,5 @@
 2026-12-14 | carrossel autozap + story | dentista (foto da dentista de 04/12 reaproveitada: geração de imagem falhou) | pedido de horário no sábado que some até segunda (06:00 + story 06:05; teste 7 dias no link da bio)
 2026-12-15 | reel com voz (20h) + story (20h05) | Você acha que precisa de loja pra ser afiliado? (achar que precisa de loja, site ou estoque; narração Piper, 23s; teste 7 dias no link da bio) | música VARIAÇÃO 6
 2026-12-15 | reel autozap com voz (18h30) + story (18h35) | designer de sobrancelhas: encaixe pra hoje que some enquanto a designer atende (pedido de encaixe sem resposta, cliente marca com outra; narração Piper, 24s; teste 7 dias no link da bio) | música VARIAÇÃO 13
+2026-12-15 | carrossel 6 telas | Seu grupo tem gente, mas ninguém clica? (fila nova 33: gente no grupo sem clique; o sistema busca, gera o link, confere a oferta e posta 24h; teste 7 dias no link da bio; build_2026-12-15.py)
+2026-12-15 | story 06:05 | Seu grupo tem gente, mas ninguém clica? (POST NOVO NO PERFIL; teste 7 dias no link da bio)

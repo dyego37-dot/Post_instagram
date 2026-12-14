@@ -1966,6 +1966,39 @@
       ]
     },
     {
+      "id": "2026-12-15-0600-grupo-sem-clique",
+      "quando": "2026-12-15 06:00",
+      "tipo": "carrossel",
+      "redes": [
+        "instagram",
+        "facebook"
+      ],
+      "titulo": "Seu grupo tem gente, mas ninguém clica?",
+      "legenda": "Seu grupo tem gente, mas ninguém clica? 🤔\n\nMuitas vezes a oferta chega atrasada, o link sai errado ou ninguém posta no horário certo. O Sistema de Afiliados busca a oferta, gera o seu link de afiliado, confere se o produto ainda existe e posta nos seus grupos sozinho, 24h por dia.\n\nQuanto tempo você perde por semana só pra postar? Conta aqui nos comentários 👇\n\n🔗 Teste 7 dias grátis: faça seu cadastro pelo link da bio\n💬 Ou mande QUERO no Direct que eu te explico\n\n#afiliado #afiliadoshopee #marketingdeafiliados #rendaextra #achadinhos",
+      "midias": [
+        "posts/2026-12-15/01.jpg",
+        "posts/2026-12-15/02.jpg",
+        "posts/2026-12-15/03.jpg",
+        "posts/2026-12-15/04.jpg",
+        "posts/2026-12-15/05.jpg",
+        "posts/2026-12-15/06.jpg"
+      ]
+    },
+    {
+      "id": "2026-12-15-0605-story",
+      "quando": "2026-12-15 06:05",
+      "tipo": "story",
+      "redes": [
+        "instagram",
+        "facebook"
+      ],
+      "titulo": "Story do post das 6h",
+      "legenda": "",
+      "midias": [
+        "posts/2026-12-15/story_1215.jpg"
+      ]
+    },
+    {
       "id": "2027-01-05-0600-autozap-atendendo",
       "conta": "autozap",
       "quando": "2027-01-05 06:00",
