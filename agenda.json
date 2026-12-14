@@ -2871,7 +2871,7 @@
         "posts/2026-12-14-autozap-dentista/story_autozap_20261214.jpg"
       ]
     },
-{
+    {
       "id": "2026-12-15-2000-reel-voz",
       "quando": "2026-12-15 20:00",
       "tipo": "reel",
@@ -2886,7 +2886,7 @@
       ],
       "capa": "posts/2026-12-15-reel-voz/capa.jpg"
     },
-{
+    {
       "id": "2026-12-15-2005-story-reel",
       "quando": "2026-12-15 20:05",
       "tipo": "story",
@@ -2898,6 +2898,37 @@
       "legenda": "",
       "midias": [
         "posts/2026-12-15-reel-voz/story.jpg"
+      ]
+    },
+    {
+      "id": "2026-12-15-1830-autozap-reel-voz",
+      "conta": "autozap",
+      "quando": "2026-12-15 18:30",
+      "tipo": "reel",
+      "redes": [
+        "instagram",
+        "facebook"
+      ],
+      "titulo": "Encaixe pra hoje: você responde na hora?",
+      "legenda": "Ela pede um encaixe pra hoje e você só responde depois?\n\nEnquanto você termina outra sobrancelha, a cliente já marca com outra designer. O AutoZap responde na hora no WhatsApp, mostra os horários livres e reserva o que ela escolher.\n\nQuantos encaixes você já perdeu por demorar pra responder? Conta nos comentários.\n\n🔗 Teste 7 dias grátis: faça seu cadastro pelo link da bio\n💬 Ou mande QUERO no Direct que eu te explico\n\n#designerdesobrancelhas #sobrancelhas #designerdesobrancelhasbr #beleza #sobrancelhasperfeitas",
+      "midias": [
+        "posts/2026-12-15-autozap-reel-voz/reel_final.mp4"
+      ],
+      "capa": "posts/2026-12-15-autozap-reel-voz/capa.jpg"
+    },
+    {
+      "id": "2026-12-15-1835-autozap-story-reel-voz",
+      "conta": "autozap",
+      "quando": "2026-12-15 18:35",
+      "tipo": "story",
+      "redes": [
+        "instagram",
+        "facebook"
+      ],
+      "titulo": "Story do reel (AutoZap)",
+      "legenda": "",
+      "midias": [
+        "posts/2026-12-15-autozap-reel-voz/story.jpg"
       ]
     }
   ]
