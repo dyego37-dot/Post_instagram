@@ -2870,6 +2870,35 @@
       "midias": [
         "posts/2026-12-14-autozap-dentista/story_autozap_20261214.jpg"
       ]
+    },
+{
+      "id": "2026-12-15-2000-reel-voz",
+      "quando": "2026-12-15 20:00",
+      "tipo": "reel",
+      "redes": [
+        "instagram",
+        "facebook"
+      ],
+      "titulo": "Você acha que precisa de loja?",
+      "legenda": "Você acha que precisa de loja pra ser afiliado?\n\nNão precisa. Você só divulga o link. O sistema busca a oferta na Shopee, no Mercado Livre e na Magalu, gera o seu link e posta nos seus grupos 24 horas por dia.\n\nE você confere tudo no painel. Ainda acha que precisa de loja pra começar? Conta aqui 👇\n\n🔗 Teste 7 dias grátis: faça seu cadastro pelo link da bio\n💬 Ou mande QUERO no Direct que eu te explico\n\n#afiliado #afiliadoshopee #marketingdeafiliados #rendaextra #achadinhos",
+      "midias": [
+        "posts/2026-12-15-reel-voz/reel_final.mp4"
+      ],
+      "capa": "posts/2026-12-15-reel-voz/capa.jpg"
+    },
+{
+      "id": "2026-12-15-2005-story-reel",
+      "quando": "2026-12-15 20:05",
+      "tipo": "story",
+      "redes": [
+        "instagram",
+        "facebook"
+      ],
+      "titulo": "Story do reel (Sistema)",
+      "legenda": "",
+      "midias": [
+        "posts/2026-12-15-reel-voz/story.jpg"
+      ]
     }
   ]
 }
