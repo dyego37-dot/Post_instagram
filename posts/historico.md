@@ -113,3 +113,4 @@
 2026-12-15 | story 06:05 | Seu grupo tem gente, mas ninguém clica? (POST NOVO NO PERFIL; teste 7 dias no link da bio)
 2026-12-15 | carrossel autozap + story | fisioterapeuta (foto da fisioterapeuta de 05/12 reaproveitada: geração de imagem indisponível; tema novo: dúvida sobre convênio que fica sem resposta; 06:00 + story 06:05; teste 7 dias no link da bio)
 2026-12-16 | reel com voz (20h) + story (20h05) | Quantos grupos você consegue cuidar sozinho? (postar na mão em vários grupos; narração Piper, 25s; teste 7 dias no link da bio) | música VARIAÇÃO 0
+2026-12-16 | reel autozap com voz (18h30) + story (18h35) | podólogo: confirmação das consultas do dia feita por telefone (narração Piper, 22s; trilha calma mixkit-skyline-601 via MUSICA, pois todas as VARIAÇÃO 0 a 13 saíram nos últimos 7 dias; teste 7 dias no link da bio) | música MUSICA=mixkit-skyline-601.mp3

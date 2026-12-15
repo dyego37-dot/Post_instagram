@@ -3027,6 +3027,37 @@
       "midias": [
         "posts/2026-12-16-reel-voz/story.jpg"
       ]
+    },
+    {
+      "id": "2026-12-16-1830-autozap-reel-voz",
+      "conta": "autozap",
+      "quando": "2026-12-16 18:30",
+      "tipo": "reel",
+      "redes": [
+        "instagram",
+        "facebook"
+      ],
+      "titulo": "Você passa a manhã ligando pra confirmar consulta?",
+      "legenda": "Você passa a manhã ligando pra confirmar consulta?\n\nMuitos não atendem, e a vaga fica parada. O AutoZap manda a confirmação sozinho, no WhatsApp, e você vê na hora quem confirmou. Quem não confirma, a vaga vai pra fila de espera.\n\nQuantas ligações você faz por dia só pra confirmar? Conta nos comentários.\n\n🔗 Teste 7 dias grátis: faça seu cadastro pelo link da bio\n💬 Ou mande QUERO no Direct que eu te explico\n\n#podologo #podologia #cuidadoscomospes #unhaencravada #podologa",
+      "midias": [
+        "posts/2026-12-16-autozap-reel-voz/reel_final.mp4"
+      ],
+      "capa": "posts/2026-12-16-autozap-reel-voz/capa.jpg"
+    },
+    {
+      "id": "2026-12-16-1835-autozap-story-reel-voz",
+      "conta": "autozap",
+      "quando": "2026-12-16 18:35",
+      "tipo": "story",
+      "redes": [
+        "instagram",
+        "facebook"
+      ],
+      "titulo": "Story do reel (AutoZap)",
+      "legenda": "",
+      "midias": [
+        "posts/2026-12-16-autozap-reel-voz/story.jpg"
+      ]
     }
   ]
 }
