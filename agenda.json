@@ -2963,6 +2963,41 @@
       "midias": [
         "posts/2026-12-15-autozap-reel-voz/story.jpg"
       ]
+    },
+    {
+      "id": "2026-12-15-0600-autozap-convenio",
+      "conta": "autozap",
+      "quando": "2026-12-15 06:00",
+      "tipo": "carrossel",
+      "redes": [
+        "instagram",
+        "facebook"
+      ],
+      "titulo": "Paciente pergunta do convênio e some?",
+      "legenda": "Seu paciente pergunta do convênio e você só responde à noite?\n\nQuando a dúvida sobre o plano fica sem resposta, ele pesquisa em outra clínica e marca por lá.\n\nCom o AutoZap Atendimento, a pergunta é respondida na hora e o horário livre é oferecido sozinho.\n\n💬 Quantos pacientes você acha que perdeu por demorar a responder sobre o plano? Conta aqui nos comentários.\n\n🔗 Teste 7 dias grátis: faça seu cadastro pelo link da bio\n💬 Ou mande QUERO no Direct que eu te explico\n\n#fisioterapia #fisioterapeuta #fisio #reabilitacao #clinicadefisioterapia",
+      "midias": [
+        "posts/2026-12-15-autozap-convenio/01.jpg",
+        "posts/2026-12-15-autozap-convenio/02.jpg",
+        "posts/2026-12-15-autozap-convenio/03.jpg",
+        "posts/2026-12-15-autozap-convenio/04.jpg",
+        "posts/2026-12-15-autozap-convenio/05.jpg",
+        "posts/2026-12-15-autozap-convenio/06.jpg"
+      ]
+    },
+    {
+      "id": "2026-12-15-0605-autozap-story-convenio",
+      "conta": "autozap",
+      "quando": "2026-12-15 06:05",
+      "tipo": "story",
+      "redes": [
+        "instagram",
+        "facebook"
+      ],
+      "titulo": "Story do carrossel (AutoZap)",
+      "legenda": "",
+      "midias": [
+        "posts/2026-12-15-autozap-convenio/story_autozap_20261215.jpg"
+      ]
     }
   ]
 }
