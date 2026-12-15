@@ -2998,6 +2998,35 @@
       "midias": [
         "posts/2026-12-15-autozap-convenio/story_autozap_20261215.jpg"
       ]
+    },
+    {
+      "id": "2026-12-16-2000-reel-voz",
+      "quando": "2026-12-16 20:00",
+      "tipo": "reel",
+      "redes": [
+        "instagram",
+        "facebook"
+      ],
+      "titulo": "Quantos grupos você consegue cuidar sozinho?",
+      "legenda": "Quantos grupos você consegue cuidar sozinho?\n\nCada grupo pede uma oferta diferente, na hora certa.\nCopiar o link, escrever a mensagem e postar em cada grupo toma o dia inteiro.\nO sistema busca a oferta, gera o seu link e posta em cada grupo, 24 horas por dia.\n\nQuantos grupos você cuida hoje? Responde aqui nos comentários 👇\n\n🔗 Teste 7 dias grátis: faça seu cadastro pelo link da bio\n💬 Ou mande QUERO no Direct que eu te explico\n\n#afiliado #afiliadoshopee #marketingdeafiliados #rendaextra #achadinhos",
+      "midias": [
+        "posts/2026-12-16-reel-voz/reel_final.mp4"
+      ],
+      "capa": "posts/2026-12-16-reel-voz/capa.jpg"
+    },
+    {
+      "id": "2026-12-16-2005-story-reel",
+      "quando": "2026-12-16 20:05",
+      "tipo": "story",
+      "redes": [
+        "instagram",
+        "facebook"
+      ],
+      "titulo": "Story do reel (Sistema)",
+      "legenda": "",
+      "midias": [
+        "posts/2026-12-16-reel-voz/story.jpg"
+      ]
     }
   ]
 }

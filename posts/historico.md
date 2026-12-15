@@ -112,3 +112,4 @@
 2026-12-15 | carrossel 6 telas | Seu grupo tem gente, mas ninguém clica? (fila nova 33: gente no grupo sem clique; o sistema busca, gera o link, confere a oferta e posta 24h; teste 7 dias no link da bio; build_2026-12-15.py)
 2026-12-15 | story 06:05 | Seu grupo tem gente, mas ninguém clica? (POST NOVO NO PERFIL; teste 7 dias no link da bio)
 2026-12-15 | carrossel autozap + story | fisioterapeuta (foto da fisioterapeuta de 05/12 reaproveitada: geração de imagem indisponível; tema novo: dúvida sobre convênio que fica sem resposta; 06:00 + story 06:05; teste 7 dias no link da bio)
+2026-12-16 | reel com voz (20h) + story (20h05) | Quantos grupos você consegue cuidar sozinho? (postar na mão em vários grupos; narração Piper, 25s; teste 7 dias no link da bio) | música VARIAÇÃO 0
