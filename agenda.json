@@ -3089,6 +3089,41 @@
       "midias": [
         "posts/2027-01-05-autozap-atendendo/story_autozap_20270105.jpg"
       ]
+    },
+    {
+      "id": "2026-12-16-0600-autozap-fonoaudiologia",
+      "conta": "autozap",
+      "quando": "2026-12-16 06:00",
+      "tipo": "carrossel",
+      "redes": [
+        "instagram",
+        "facebook"
+      ],
+      "titulo": "AutoZap: pedido de horário da família (fonoaudiologia)",
+      "legenda": "Seu paciente pede horário para o filho e você só responde no fim do dia?\n\nQuando o pedido dos pais fica sem resposta, a família procura outra clínica e marca por lá.\n\nCom o AutoZap Atendimento, a mensagem é respondida na hora e o horário livre é oferecido sozinho.\n\n💬 Quantas famílias você acha que perdeu por demorar a responder um pedido de horário? Conta aqui nos comentários.\n\n🔗 Teste 7 dias grátis: faça seu cadastro pelo link da bio\n💬 Ou mande QUERO no Direct que eu te explico\n\n#fonoaudiologia #fonoaudiologo #fonoaudiologa #fonoterapia #clinicafonoaudiologica",
+      "midias": [
+        "posts/2026-12-16-autozap-fonoaudiologia/01.jpg",
+        "posts/2026-12-16-autozap-fonoaudiologia/02.jpg",
+        "posts/2026-12-16-autozap-fonoaudiologia/03.jpg",
+        "posts/2026-12-16-autozap-fonoaudiologia/04.jpg",
+        "posts/2026-12-16-autozap-fonoaudiologia/05.jpg",
+        "posts/2026-12-16-autozap-fonoaudiologia/06.jpg"
+      ]
+    },
+    {
+      "id": "2026-12-16-0605-autozap-story-fonoaudiologia",
+      "conta": "autozap",
+      "quando": "2026-12-16 06:05",
+      "tipo": "story",
+      "redes": [
+        "instagram",
+        "facebook"
+      ],
+      "titulo": "Story do carrossel (AutoZap)",
+      "legenda": "",
+      "midias": [
+        "posts/2026-12-16-autozap-fonoaudiologia/story_autozap_20261216.jpg"
+      ]
     }
   ]
 }
