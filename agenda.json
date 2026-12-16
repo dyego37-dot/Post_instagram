@@ -3124,6 +3124,35 @@
       "midias": [
         "posts/2026-12-16-autozap-fonoaudiologia/story_autozap_20261216.jpg"
       ]
+    },
+    {
+      "id": "2026-12-17-2000-reel-voz",
+      "quando": "2026-12-17 20:00",
+      "tipo": "reel",
+      "redes": [
+        "instagram",
+        "facebook"
+      ],
+      "titulo": "Seu grupo pede presente de última hora?",
+      "legenda": "Seu grupo pede presente de última hora e você corre atrás de oferta?\nCopiar o link, escrever a mensagem e, quando fica pronto, o presente já acabou.\nO sistema de afiliados busca a oferta, gera o seu link e monta a mensagem. Depois posta nos seus grupos 24 horas por dia.\nConta pra gente nos comentários qual presente o seu grupo mais pede.\n\n🔗 Teste 7 dias grátis: faça seu cadastro pelo link da bio\n💬 Ou mande QUERO no Direct que eu te explico\n\n#afiliado #afiliadoshopee #marketingdeafiliados #rendaextra #achadinhos",
+      "midias": [
+        "posts/2026-12-17-reel-voz/reel_final.mp4"
+      ],
+      "capa": "posts/2026-12-17-reel-voz/capa.jpg"
+    },
+    {
+      "id": "2026-12-17-2005-story-reel",
+      "quando": "2026-12-17 20:05",
+      "tipo": "story",
+      "redes": [
+        "instagram",
+        "facebook"
+      ],
+      "titulo": "Story do reel (Sistema)",
+      "legenda": "",
+      "midias": [
+        "posts/2026-12-17-reel-voz/story.jpg"
+      ]
     }
   ]
 }
