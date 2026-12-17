@@ -3252,6 +3252,35 @@
       "midias": [
         "posts/2026-12-17-autozap-avaliacao/story_autozap_20261217.jpg"
       ]
+    },
+    {
+      "id": "2026-12-18-2000-reel-voz",
+      "quando": "2026-12-18 20:00",
+      "tipo": "reel",
+      "redes": [
+        "instagram",
+        "facebook"
+      ],
+      "titulo": "Você posta a mesma oferta três vezes?",
+      "legenda": "Você posta a mesma oferta três vezes?\n\nNo WhatsApp, no Telegram e no Instagram, tudo à mão, copiando e colando.\nQuando termina, a oferta já acabou.\n\nO Sistema de Afiliados busca a oferta, gera o seu link e publica nos seus canais no mesmo horário.\n\nEm quantos canais você posta hoje? Conta aqui 👇\n\n🔗 Teste 7 dias grátis: faça seu cadastro pelo link da bio\n💬 Ou mande QUERO no Direct que eu te explico\n\n#afiliado #afiliadoshopee #marketingdeafiliados #rendaextra #achadinhos",
+      "midias": [
+        "posts/2026-12-18-reel-voz/reel_final.mp4"
+      ],
+      "capa": "posts/2026-12-18-reel-voz/capa.jpg"
+    },
+    {
+      "id": "2026-12-18-2005-story-reel",
+      "quando": "2026-12-18 20:05",
+      "tipo": "story",
+      "redes": [
+        "instagram",
+        "facebook"
+      ],
+      "titulo": "Story do reel (Sistema)",
+      "legenda": "",
+      "midias": [
+        "posts/2026-12-18-reel-voz/story.jpg"
+      ]
     }
   ]
 }
