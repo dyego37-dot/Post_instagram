@@ -3089,6 +3089,35 @@
       ]
     },
     {
+      "id": "2026-12-18-0600-quanto-hora",
+      "quando": "2026-12-18 06:00",
+      "tipo": "reel",
+      "redes": [
+        "instagram",
+        "facebook"
+      ],
+      "titulo": "Quanto você ganha por hora nos seus grupos?",
+      "legenda": "Quanto você ganha por hora nos seus grupos?\n\nVocê passa horas copiando link, garimpando oferta e escrevendo a mesma mensagem em cada grupo. E no fim do dia, sobra pouco tempo para o resto.\n\nO sistema busca as ofertas, gera o seu link de afiliado e monta a mensagem. Você configura uma vez e depois acompanha tudo pelo celular.\n\nQuanto você acha que ganha por hora nos seus grupos? Conta aqui 👇\n\n🔗 Teste 7 dias grátis: faça seu cadastro pelo link da bio\n💬 Ou mande QUERO no Direct que eu te explico\n\n#afiliado #afiliadoshopee #marketingdeafiliados #rendaextra #achadinhos",
+      "midias": [
+        "posts/2026-12-18/reel_1218.mp4"
+      ],
+      "capa": "posts/2026-12-18/capa_1218.jpg"
+    },
+    {
+      "id": "2026-12-18-0605-story",
+      "quando": "2026-12-18 06:05",
+      "tipo": "story",
+      "redes": [
+        "instagram",
+        "facebook"
+      ],
+      "titulo": "Story do post das 6h",
+      "legenda": "",
+      "midias": [
+        "posts/2026-12-18/story_1218.jpg"
+      ]
+    },
+    {
       "id": "2027-01-05-0600-autozap-atendendo",
       "conta": "autozap",
       "quando": "2027-01-05 06:00",
