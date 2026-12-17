@@ -3281,6 +3281,37 @@
       "midias": [
         "posts/2026-12-18-reel-voz/story.jpg"
       ]
+    },
+    {
+      "id": "2026-12-18-1830-autozap-reel-voz",
+      "conta": "autozap",
+      "quando": "2026-12-18 18:30",
+      "tipo": "reel",
+      "redes": [
+        "instagram",
+        "facebook"
+      ],
+      "titulo": "A cliente manda foto da unha e pede horário, e você demora pra responder?",
+      "legenda": "A cliente manda foto da unha e pede horário, e você demora pra responder?\n\nEnquanto você está com a mão na massa, ela já marcou com outra manicure. O AutoZap responde na hora, no WhatsApp, mostra os horários livres e reserva o que ela escolher.\n\nQuantas clientes você já perdeu por demorar a responder? Conta nos comentários.\n\n🔗 Teste 7 dias grátis: faça seu cadastro pelo link da bio\n💬 Ou mande QUERO no Direct que eu te explico\n\n#manicure #unhas #nailart #unhasdegel #nails",
+      "midias": [
+        "posts/2026-12-18-autozap-reel-voz/reel_final.mp4"
+      ],
+      "capa": "posts/2026-12-18-autozap-reel-voz/capa.jpg"
+    },
+    {
+      "id": "2026-12-18-1835-autozap-story-reel-voz",
+      "conta": "autozap",
+      "quando": "2026-12-18 18:35",
+      "tipo": "story",
+      "redes": [
+        "instagram",
+        "facebook"
+      ],
+      "titulo": "Story do reel (AutoZap)",
+      "legenda": "",
+      "midias": [
+        "posts/2026-12-18-autozap-reel-voz/story.jpg"
+      ]
     }
   ]
 }

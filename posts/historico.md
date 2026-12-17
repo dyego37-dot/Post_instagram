@@ -121,3 +121,4 @@
 2026-12-17 | carrossel 6 telas | Você para de postar quando fica doente? (tema novo fora da fila, que já acabou nas telas 1 a 8; o sistema posta 24h mesmo quando você não está no celular; 6h + story 6h05; teste 7 dias no link da bio; build_2026-12-17.py)
 2026-12-17 | carrossel autozap + story | terapeuta ocupacional (foto da fisioterapeuta de 05/12 e 15/12 reaproveitada: geração de imagem falhou) | pedido de primeira avaliação sem resposta (06:00 + story 06:05; teste 7 dias no link da bio)
 2026-12-18 | reel com voz (20h) + story (20h05) | Você posta a mesma oferta três vezes? (postar a mesma oferta à mão em WhatsApp, Telegram e Instagram; narração Piper, 23s; teste 7 dias no link da bio) | música VARIAÇÃO 4
+2026-12-18 | reel autozap com voz (18h30) + story (18h35) | manicure e nail designer: cliente manda foto da unha e pede horário sem resposta (narração Piper, 24s; teste 7 dias no link da bio) | música VARIAÇÃO 10
