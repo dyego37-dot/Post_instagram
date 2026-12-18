@@ -3341,6 +3341,41 @@
       "midias": [
         "posts/2026-12-18-autozap-reel-voz/story.jpg"
       ]
+    },
+    {
+      "id": "2026-12-18-0600-autozap-estetica-retorno",
+      "conta": "autozap",
+      "quando": "2026-12-18 06:00",
+      "tipo": "carrossel",
+      "redes": [
+        "instagram",
+        "facebook"
+      ],
+      "titulo": "Pedido de retorno sem resposta (estética)",
+      "legenda": "O pedido de retorno depois do procedimento fica sem resposta?\nA paciente quer saber como está a recuperação e espera sua mensagem.\nQuando a resposta demora, ela marca com outra clínica.\nO AutoZap responde na hora e mostra os horários livres do retorno.\nVocê acha que perde retornos por demorar no WhatsApp? Conta nos comentários.\n\n🔗 Teste 7 dias grátis: faça seu cadastro pelo link da bio\n💬 Ou mande QUERO no Direct que eu te explico\n\n#harmonizacaofacial #harmonizacao #esteticafacial #clinicaestetica #estetica",
+      "midias": [
+        "posts/2026-12-18-autozap-estetica/01.jpg",
+        "posts/2026-12-18-autozap-estetica/02.jpg",
+        "posts/2026-12-18-autozap-estetica/03.jpg",
+        "posts/2026-12-18-autozap-estetica/04.jpg",
+        "posts/2026-12-18-autozap-estetica/05.jpg",
+        "posts/2026-12-18-autozap-estetica/06.jpg"
+      ]
+    },
+    {
+      "id": "2026-12-18-0605-autozap-story-estetica-retorno",
+      "conta": "autozap",
+      "quando": "2026-12-18 06:05",
+      "tipo": "story",
+      "redes": [
+        "instagram",
+        "facebook"
+      ],
+      "titulo": "Story do carrossel (AutoZap)",
+      "legenda": "",
+      "midias": [
+        "posts/2026-12-18-autozap-estetica/story_autozap_20261218.jpg"
+      ]
     }
   ]
 }
