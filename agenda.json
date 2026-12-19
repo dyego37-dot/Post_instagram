@@ -3471,6 +3471,41 @@
         "midias": [
           "posts/2026-12-19-autozap-reel-voz/story.jpg"
         ]
-      }
+      },
+  {
+    "id": "2026-12-19-0600-autozap-salao-coloracao",
+    "conta": "autozap",
+    "quando": "2026-12-19 06:00",
+    "tipo": "carrossel",
+    "redes": [
+      "instagram",
+      "facebook"
+    ],
+    "titulo": "AutoZap: print de coloração pedindo vaga sem resposta (salão)",
+    "legenda": "A cliente manda o print do cabelo e pergunta se tem vaga hoje. Você responde em quanto tempo?\nEnquanto a tinta está na cabeça, o celular fica longe e a mensagem fica parada.\nQuando a resposta demora, ela já marcou em outro salão.\nO AutoZap responde na hora e mostra os horários livres do dia.\nVocê já perdeu cliente por demorar a responder? Conta nos comentários.\n\n🔗 Teste 7 dias grátis: faça seu cadastro pelo link da bio\n💬 Ou mande QUERO no Direct que eu te explico\n\n#salaodebeleza #cabeleireiro #cabelo #coloracao #beleza",
+    "midias": [
+      "posts/2026-12-19-autozap-salao/01.jpg",
+      "posts/2026-12-19-autozap-salao/02.jpg",
+      "posts/2026-12-19-autozap-salao/03.jpg",
+      "posts/2026-12-19-autozap-salao/04.jpg",
+      "posts/2026-12-19-autozap-salao/05.jpg",
+      "posts/2026-12-19-autozap-salao/06.jpg"
+    ]
+  },
+  {
+    "id": "2026-12-19-0605-autozap-story-salao-coloracao",
+    "conta": "autozap",
+    "quando": "2026-12-19 06:05",
+    "tipo": "story",
+    "redes": [
+      "instagram",
+      "facebook"
+    ],
+    "titulo": "Story do carrossel (AutoZap)",
+    "legenda": "",
+    "midias": [
+      "posts/2026-12-19-autozap-salao/story_autozap_20261219.jpg"
+    ]
+  }
   ]
 }
