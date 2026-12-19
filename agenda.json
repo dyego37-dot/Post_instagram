@@ -3506,6 +3506,35 @@
     "midias": [
       "posts/2026-12-19-autozap-salao/story_autozap_20261219.jpg"
     ]
+  },
+  {
+    "id": "2026-12-20-2000-reel-voz",
+    "quando": "2026-12-20 20:00",
+    "tipo": "reel",
+    "redes": [
+      "instagram",
+      "facebook"
+    ],
+    "titulo": "Você abre o celular e não sabe o que postar hoje?",
+    "legenda": "Você abre o celular e não sabe o que postar hoje?\nProcura oferta, confere se combina com o grupo e perde a manhã.\nO Sistema de Afiliados busca a oferta, gera o seu link e monta a mensagem.\nDepois posta nos seus grupos 24 horas, e você só confere o painel.\nVocê ainda escolhe a oferta na mão? Conta nos comentários.\n\n🔗 Teste 7 dias grátis: faça seu cadastro pelo link da bio\n💬 Ou mande QUERO no Direct que eu te explico\n\n#afiliado #afiliadoshopee #marketingdeafiliados #rendaextra #achadinhos",
+    "midias": [
+      "posts/2026-12-20-reel-voz/reel_final.mp4"
+    ],
+    "capa": "posts/2026-12-20-reel-voz/capa.jpg"
+  },
+  {
+    "id": "2026-12-20-2005-story-reel",
+    "quando": "2026-12-20 20:05",
+    "tipo": "story",
+    "redes": [
+      "instagram",
+      "facebook"
+    ],
+    "titulo": "Story do reel (Sistema)",
+    "legenda": "",
+    "midias": [
+      "posts/2026-12-20-reel-voz/story.jpg"
+    ]
   }
   ]
 }
