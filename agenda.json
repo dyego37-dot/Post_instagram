@@ -3153,6 +3153,39 @@
       "cancelado": false
     },
     {
+      "id": "2026-12-21-0600-trabalha-dia-todo",
+      "quando": "2026-12-21 06:00",
+      "tipo": "carrossel",
+      "redes": [
+        "instagram",
+        "facebook"
+      ],
+      "titulo": "Trabalha o dia todo e não tem tempo pro grupo?",
+      "legenda": "Você trabalha o dia todo e não tem tempo pro grupo?\n\nRenda extra não precisa virar mais um trabalho. Você configura o sistema uma vez, no computador, e depois acompanha tudo pelo celular. Ele busca a oferta, gera o seu link de afiliado e posta nos seus grupos 24h, mesmo enquanto você está no serviço.\n\nQuantas horas por dia você consegue dar pro seu grupo? Conta aqui 👇\n\n🔗 Teste 7 dias grátis: faça seu cadastro pelo link da bio\n💬 Ou mande QUERO no Direct que eu te explico\n\n#afiliado #afiliadoshopee #marketingdeafiliados #rendaextra #achadinhos",
+      "midias": [
+        "posts/2026-12-21/01.jpg",
+        "posts/2026-12-21/02.jpg",
+        "posts/2026-12-21/03.jpg",
+        "posts/2026-12-21/04.jpg",
+        "posts/2026-12-21/05.jpg",
+        "posts/2026-12-21/06.jpg"
+      ]
+    },
+    {
+      "id": "2026-12-21-0605-story",
+      "quando": "2026-12-21 06:05",
+      "tipo": "story",
+      "redes": [
+        "instagram",
+        "facebook"
+      ],
+      "titulo": "Story do post das 6h",
+      "legenda": "",
+      "midias": [
+        "posts/2026-12-21/story_1221.jpg"
+      ]
+    },
+    {
       "id": "2027-01-05-0600-autozap-atendendo",
       "conta": "autozap",
       "quando": "2027-01-05 06:00",
