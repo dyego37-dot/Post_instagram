@@ -31,6 +31,7 @@ Substitui o Metricool (o plano grátis só publica 20 por mês).
 - `id`: único e nunca reaproveitado (o plugin usa para não publicar duas vezes).
 - `quando`: hora de Brasília (`AAAA-MM-DD HH:MM`).
 - `tipo`: `imagem`, `carrossel`, `reel` ou `story` (story sem legenda; imagem ou vídeo).
+  REGRA (Dyego, 20/12/2026): o story de um REEL publica o PRÓPRIO VÍDEO do Reel (`midias`: o mesmo reel_final.mp4), nunca uma imagem de "post novo". Story com imagem só para carrossel/post de imagem.
 - `midias`: caminho dentro deste repositório ou endereço completo. Uma lista dentro da lista
   são alternativas: tenta a primeira, se não baixar usa a seguinte.
 - `capa`: só para Reels (opcional).
