@@ -3634,6 +3634,37 @@
       "midias": [
         "posts/2026-12-20-autozap-acupuntura/story_autozap_20261220.jpg"
       ]
+    },
+    {
+      "id": "2026-12-21-1830-autozap-reel-voz",
+      "conta": "autozap",
+      "quando": "2026-12-21 18:30",
+      "tipo": "reel",
+      "redes": [
+        "instagram",
+        "facebook"
+      ],
+      "titulo": "Seu paciente sumiu na 4ª sessão?",
+      "legenda": "Seu paciente fez três sessões e sumiu na quarta?\n\nNinguém lembrou ele do horário, e o tratamento parou no meio.\nCom o AutoZap, ele recebe o lembrete no WhatsApp antes de cada sessão, confirma com um toque e, se precisar, remarca sozinho pelo link. A vaga que sobrar vai direto para a fila de espera.\nQuantos pacientes já abandonaram o tratamento no meio aí na sua clínica? Conta aqui nos comentários.\n\n🔗 Teste 7 dias grátis: faça seu cadastro pelo link da bio\n💬 Ou mande QUERO no Direct que eu te explico\n\n#fisioterapia #fisioterapeuta #fisio #reabilitacao #clinicadefisioterapia",
+      "midias": [
+        "posts/2026-12-21-autozap-reel-voz/reel_final.mp4"
+      ],
+      "capa": "posts/2026-12-21-autozap-reel-voz/capa.jpg"
+    },
+    {
+      "id": "2026-12-21-1835-autozap-story-reel-voz",
+      "conta": "autozap",
+      "quando": "2026-12-21 18:35",
+      "tipo": "story",
+      "redes": [
+        "instagram",
+        "facebook"
+      ],
+      "titulo": "Story do reel (AutoZap)",
+      "legenda": "",
+      "midias": [
+        "posts/2026-12-21-autozap-reel-voz/story.jpg"
+      ]
     }
   ]
 }
