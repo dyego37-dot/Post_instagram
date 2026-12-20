@@ -81,7 +81,10 @@ partes = []
 for i, f in enumerate(FRASES, 1):
     w = f'{OUT}/frases/f{i}.wav'
     if not os.path.exists(w):  # reaproveita a voz já gerada
-        subprocess.run(['python3', '-m', 'piper', '-m', MODEL, '-f', w], input=f.encode('utf-8'), check=True, capture_output=True)
+        # pronúncia: o Piper lia "quiropraxia" como "quiro-prassia"; escrito assim ele fala "quiro-prak-sía"
+        fala = f.replace('quiropraxia', 'quiroprakssía')
+        extra = ['--length-scale', '1.12'] if fala != f else []
+        subprocess.run(['python3', '-m', 'piper', '-m', MODEL, '-f', w] + extra, input=fala.encode('utf-8'), check=True, capture_output=True)
     partes.append(w)
 # junta com pausa fixa e mede o início de cada frase
 segs = []
