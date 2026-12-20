@@ -3665,6 +3665,37 @@
       "midias": [
         "posts/2026-12-21-autozap-reel-voz/story.jpg"
       ]
+    },
+    {
+      "id": "2026-12-22-1830-autozap-boneca",
+      "conta": "autozap",
+      "quando": "2026-12-22 18:30",
+      "tipo": "reel",
+      "redes": [
+        "instagram",
+        "facebook"
+      ],
+      "titulo": "Bonequinha AutoZap: o paciente marca sozinho pelo link",
+      "legenda": "Seu paciente manda mensagem pedindo horário e você só vê horas depois? 😬\n\nCom o AutoZap Atendimento, ele recebe um link na hora, escolhe o dia e o horário livres da sua agenda e coloca nome, telefone e observação. Pronto: o horário fica marcado e ele ainda recebe lembrete antes da consulta.\nVocê atende tranquilo e a agenda se preenche sozinha.\n\n🔗 Teste 7 dias grátis: faça seu cadastro pelo link da bio\n💬 Ou mande QUERO no Direct que eu te explico\n\n#agendamentoonline #consultorio #clinica #atendimentoautomatico #whatsappbusiness",
+      "midias": [
+        "posts/2026-12-22-autozap-boneca/reel_final.mp4"
+      ],
+      "capa": "posts/2026-12-22-autozap-boneca/capa.jpg"
+    },
+    {
+      "id": "2026-12-22-1835-autozap-story-boneca",
+      "conta": "autozap",
+      "quando": "2026-12-22 18:35",
+      "tipo": "story",
+      "redes": [
+        "instagram",
+        "facebook"
+      ],
+      "titulo": "Story do reel da bonequinha (AutoZap)",
+      "legenda": "",
+      "midias": [
+        "posts/2026-12-22-autozap-boneca/story.jpg"
+      ]
     }
   ]
 }
