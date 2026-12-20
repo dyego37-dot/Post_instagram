@@ -1,5 +1,5 @@
 # Reel com voz do AutoZap — 20/12/2026 (quiropraxia: vaga aberta na agenda e a fila de espera não é avisada a tempo).
-# Narração Piper (pt_BR-faber-medium). Padrão novo (19/12): cores da logo, sem vermelho; fotos reais nítidas nas cenas 1 e 2.
+# Narração Piper (voz Cadu, pt_BR-cadu-medium). Padrão novo (19/12): cores da logo, sem vermelho; fotos reais nítidas nas cenas 1 e 2.
 import os, subprocess
 from autozap_padrao import MENTA, AGUA, PETROLEO, FUNDO, foto_b64, logo
 from playwright.sync_api import sync_playwright
@@ -65,7 +65,7 @@ def card(t):
 
 # ---------- narração: uma frase por vez, duração medida ----------
 import wave
-MODEL = '/home/claude/voz/pt/pt_BR/faber/medium/pt_BR-faber-medium.onnx'
+MODEL = '/home/claude/voz/pt/pt_BR/cadu/medium/pt_BR-cadu-medium.onnx'  # voz Cadu: aprovada pelo Dyego em 19/12 (fala 'quiropraxia' certo)
 FRASES = [
  'Abriu uma vaga na sua agenda de quiropraxia, mas ninguém avisou a fila de espera.',
  'Você só vê a mensagem depois do atendimento, e o paciente já marcou em outro lugar.',
@@ -113,10 +113,8 @@ partes = []
 for i, f in enumerate(FRASES, 1):
     w = f'{OUT}/frases/f{i}.wav'
     if not os.path.exists(w):  # reaproveita a voz já gerada
-        if 'quiropraxia' in f:
-            fala_lenta(f, w)
-        else:
-            subprocess.run(['python3', '-m', 'piper', '-m', MODEL, '-f', w], input=f.encode('utf-8'), check=True, capture_output=True)
+        fala = f.replace('quiropraxia', 'quiroprakssía')  # escrita que faz a voz falar 'quiro-prak-SÍ-a' em velocidade normal
+        subprocess.run(['python3', '-m', 'piper', '-m', MODEL, '-f', w], input=fala.encode('utf-8'), check=True, capture_output=True)
     partes.append(w)
 # junta com pausa fixa e mede o início de cada frase
 segs = []
