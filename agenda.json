@@ -3727,6 +3727,37 @@
       "midias": [
         "posts/2026-12-29-autozap-boneca/story.jpg"
       ]
+    },
+    {
+      "id": "2027-01-05-1830-autozap-boneca",
+      "conta": "autozap",
+      "quando": "2027-01-05 18:30",
+      "tipo": "reel",
+      "redes": [
+        "instagram",
+        "facebook"
+      ],
+      "titulo": "Bonequinha AutoZap: psicóloga em sessão",
+      "legenda": "Psicóloga não pode olhar o celular no meio da sessão. E aí, quem responde os pacientes? 🧠\n\nCom o AutoZap Atendimento, o paciente recebe o link, escolhe um horário livre e a sessão já fica marcada. Um dia antes chega o lembrete e ele confirma com um toque. Se precisar trocar, ele mesmo remarca pelo link.\nVocê só abre a agenda e está tudo organizado.\n\n🔗 Teste 7 dias grátis: faça seu cadastro pelo link da bio\n💬 Ou mande QUERO no Direct que eu te explico\n\n#psicologia #psicologa #psicoterapia #consultoriodepsicologia #agendamentoonline",
+      "midias": [
+        "posts/2027-01-05-autozap-boneca/reel_final.mp4"
+      ],
+      "capa": "posts/2027-01-05-autozap-boneca/capa.jpg"
+    },
+    {
+      "id": "2027-01-05-1835-autozap-story-boneca",
+      "conta": "autozap",
+      "quando": "2027-01-05 18:35",
+      "tipo": "story",
+      "redes": [
+        "instagram",
+        "facebook"
+      ],
+      "titulo": "Story do reel da bonequinha (AutoZap)",
+      "legenda": "",
+      "midias": [
+        "posts/2027-01-05-autozap-boneca/story.jpg"
+      ]
     }
   ]
 }
