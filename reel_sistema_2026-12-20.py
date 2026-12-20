@@ -23,12 +23,12 @@ h1{font-weight:800;font-size:124px;line-height:1.0;letter-spacing:-2px;margin-to
 h2{font-weight:800;font-size:84px;line-height:1.05;letter-spacing:-1px;margin-top:40px}
 .w{color:#fff;text-shadow:0 4px 18px rgba(0,0,0,.6)}
 .b{color:#3aa0ff;text-shadow:0 0 28px rgba(40,140,255,.7)}
-.r{color:#ff4d5e;text-shadow:0 0 26px rgba(255,60,80,.6)}
+.r{color:#8fd8ff;text-shadow:0 0 26px rgba(120,200,255,.55)}
 .stack{margin-top:56px;display:flex;flex-direction:column;gap:24px;width:100%}
 .card{display:flex;align-items:center;gap:26px;padding:28px 38px;border-radius:26px;font-size:50px;font-weight:700;text-align:left;border:2px solid rgba(60,150,255,.6);background:linear-gradient(90deg,rgba(25,80,190,.35),rgba(10,25,60,.3));box-shadow:0 0 30px rgba(40,130,255,.2)}
-.card.bad{border-color:rgba(255,77,94,.85);background:linear-gradient(90deg,rgba(120,20,30,.45),rgba(30,8,12,.4));box-shadow:0 0 30px rgba(255,60,80,.25)}
+.card.bad{border-color:rgba(143,216,255,.75);background:linear-gradient(90deg,rgba(20,60,120,.55),rgba(8,18,40,.45));box-shadow:0 0 30px rgba(120,200,255,.2)}
 .ic{flex:none;width:72px;height:72px;border-radius:50%;background:#1f7bff;display:flex;align-items:center;justify-content:center;font-size:38px;font-weight:800;box-shadow:0 0 22px rgba(40,140,255,.7)}
-.bad .ic{background:#ff4d5e;box-shadow:0 0 22px rgba(255,60,80,.7)}
+.bad .ic{background:#0e3a73;border:2px solid #8fd8ff;box-shadow:0 0 22px rgba(120,200,255,.5)}
 .phone{margin-top:50px;width:620px;height:800px;border-radius:56px;background:#0b0f19;border:3px solid rgba(90,170,255,.8);padding:16px;box-shadow:0 0 60px rgba(40,140,255,.45)}
 .phone .scr{width:100%;height:100%;border-radius:42px;background-size:cover;background-position:top center;background-color:#eef3fb}
 .tag{margin-top:22px;font-size:30px;font-weight:600;color:#9fb3d6;letter-spacing:1px;border:1px solid rgba(90,150,255,.4);padding:10px 20px;border-radius:14px;background:rgba(10,20,45,.7)}
@@ -95,7 +95,7 @@ with sync_playwright() as p:
     b.close()
 
 # capa = 1ª cena em 540x960
-subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', f'{TMP}/c1.png', '-vf', 'scale=540:960', '-q:v', '3', f'{OUT}/capa.jpg'], check=True)
+subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', f'{TMP}/c1.png', '-q:v', '2', f'{OUT}/capa.jpg'], check=True)
 
 ends = START[1:] + [END_NARR + TAIL]
 clips = []

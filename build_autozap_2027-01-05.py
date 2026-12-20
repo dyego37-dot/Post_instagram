@@ -1,16 +1,17 @@
 import base64
 from playwright.sync_api import sync_playwright
+from autozap_padrao import FUNDO_MARCA, foto_ok
 
 OUT = 'posts/2027-01-05-autozap-atendendo'
 def img(name):
-    return 'data:image/png;base64,' + base64.b64encode(open(f'{OUT}/fotos/{name}','rb').read()).decode()
+    return 'data:image/png;base64,' + base64.b64encode(open(foto_ok(f'{OUT}/fotos/{name}'),'rb').read()).decode()
 COVER = img('celular_cover.png')
 MACA = img('maca_maos.png')
 DENT = HAIR = PSI = MACA
 
 CSS = """
 *{margin:0;padding:0;box-sizing:border-box}
-body{width:1080px;height:1350px;position:relative;overflow:hidden;color:#fff;font-family:'Poppins',sans-serif;background:#0d1714}
+body{width:1080px;height:1350px;position:relative;overflow:hidden;color:#fff;font-family:'Poppins',sans-serif;background:#071512}
 .bg{position:absolute;inset:0;background-size:cover;background-position:center;filter:blur(14px) brightness(.42) saturate(.9);transform:scale(1.08)}
 .bg.sharp{filter:brightness(.55) saturate(1.05)}
 .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(6,14,12,.25),rgba(6,14,12,.55) 55%,rgba(6,14,12,.85))}
@@ -38,10 +39,10 @@ body{width:1080px;height:1350px;position:relative;overflow:hidden;color:#fff;fon
 .box{border-radius:24px;padding:34px 40px;background:rgba(10,30,26,.6);border:2px solid rgba(255,255,255,.12)}
 .box.ok{border-color:rgba(61,220,151,.7)}
 .box h3{font-family:'Roboto',sans-serif;font-stretch:75%;font-weight:800;font-size:36px;letter-spacing:2px}
-.box .bad{color:#ff6b6b}.box .good{color:#3ddc97}
+.box .bad{color:#5fe3d0}.box .good{color:#3ddc97}
 .box p{display:flex;gap:20px;align-items:center;font-size:36px;margin-top:16px;line-height:1.25;color:#f2f7f5}
 .box p i{flex:none;font-style:normal;font-weight:800;font-size:34px;width:46px;height:46px;border-radius:50%;display:flex;align-items:center;justify-content:center}
-.bx{background:#ff6b6b;color:#0d1714}.gk{background:#3ddc97;color:#0d1714}
+.bx{background:#0d7f7e;color:#fff}.gk{background:#3ddc97;color:#0d1714}
 .cta{margin-top:auto;align-self:flex-start;background:#0d1714;color:#fff;font-weight:700;font-size:44px;padding:28px 52px;border-radius:50px}
 .foot{position:absolute;left:80px;right:80px;bottom:56px;display:flex;justify-content:space-between;align-items:center;font-size:28px;font-weight:600;color:#c9d9d2}
 .foot.dk{color:#0d1714}
@@ -72,7 +73,7 @@ slides.append(page(f'<div class="bg sharp" style="background-image:url({COVER})"
   '<div class="h" style="margin-top:20px"><span class="w">NA MACA,</span><br><span class="w">O WHATSAPP</span><br><span class="g">NÃO PARA.</span></div>'
   '<div style="margin-top:56px;margin-bottom:120px" class="arrow">Arraste para o lado →</div>', 1))
 # 2
-slides.append(page(f'<div class="bg" style="background-image:url({MACA})"></div><div class="shade"></div>',
+slides.append(page(FUNDO_MARCA,
   num(2) + '<div class="h h2"><span class="w">POR QUE VOCÊ</span><br><span class="g">NÃO CONSEGUE</span><br><span class="w">RESPONDER</span></div>'
   '<div class="checks">'
   '<div class="ck"><i>✓</i>Mãos no paciente e celular na bandeja</div>'
@@ -81,13 +82,13 @@ slides.append(page(f'<div class="bg" style="background-image:url({MACA})"></div>
   '<div class="ck"><i>✓</i>Você responde só quando o paciente vai embora</div>'
   '<div class="ck"><i>✓</i>A conversa esfria e a vaga some</div></div>', 2))
 # 3
-slides.append(page(f'<div class="bg" style="background-image:url({COVER})"></div><div class="shade"></div>',
+slides.append(page(FUNDO_MARCA,
   num(3) + '<div class="h h2"><span class="w">QUANTO ISSO</span><br><span class="g">CUSTA POR DIA?</span></div>'
   '<div class="sub" style="font-size:40px">Conta de exemplo, só para visualizar:</div>'
   '<div class="card"><div class="lab">6 atendimentos por dia × 3 mensagens sem resposta</div>'
   '<div class="big">18 CLIENTES</div><div class="small">esperando resposta no fim do dia</div></div>', 3))
 # 4
-slides.append(page(f'<div class="bg" style="background-image:url({MACA})"></div><div class="shade"></div>',
+slides.append(page(FUNDO_MARCA,
   num(4) + '<div class="h h2"><span class="w">O QUE O AUTOZAP</span><br><span class="g">FAZ POR VOCÊ</span></div>'
   '<div class="lst">'
   '<div class="ln"><b>1</b>Paciente marca e remarca sozinho pelo link</div>'
@@ -96,7 +97,7 @@ slides.append(page(f'<div class="bg" style="background-image:url({MACA})"></div>
   '<div class="ln"><b>4</b>Responde o horário livre sem você abrir o celular</div>'
   '<div class="ln"><b>5</b>Fila de espera chama quem pode ocupar a vaga</div></div>', 4))
 # 5
-slides.append(page(f'<div class="bg" style="background-image:url({MACA})"></div><div class="shade"></div>',
+slides.append(page(FUNDO_MARCA,
   num(5) + '<div class="h h2"><span class="w">ANTES E</span><br><span class="g">DEPOIS</span></div>'
   '<div class="two">'
   '<div class="box"><h3 class="bad">ANTES</h3>'
@@ -112,7 +113,7 @@ slides.append(page('<div class="green"></div>',
   '<div class="cta">Link na bio ↗</div>', 6, dark=True))
 
 with sync_playwright() as p:
-    b = p.chromium.launch()
+    b = p.chromium.launch(args=['--no-sandbox'])
     pg = b.new_page(viewport={'width':1080,'height':1350})
     for i, html in enumerate(slides, 1):
         pg.set_content(html); pg.wait_for_timeout(400)
