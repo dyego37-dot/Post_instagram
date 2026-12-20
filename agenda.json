@@ -3758,6 +3758,35 @@
       "midias": [
         "posts/2027-01-05-autozap-boneca/reel_final.mp4"
       ]
+    },
+    {
+      "id": "2026-12-21-2000-reel-voz",
+      "quando": "2026-12-21 20:00",
+      "tipo": "reel",
+      "redes": [
+        "instagram",
+        "facebook"
+      ],
+      "titulo": "Seu link de afiliado está certo mesmo?",
+      "legenda": "Seu link de afiliado está certo mesmo?\nCopiar e colar o link na mão é fácil de errar. Uma letra trocada e a venda não vai para a sua conta.\nO Sistema de Afiliados gera o seu link sozinho, para cada oferta, e monta a mensagem pronta.\nVocê confere o seu link antes de mandar? Responde aqui nos comentários.\n\n🔗 Teste 7 dias grátis: faça seu cadastro pelo link da bio\n💬 Ou mande QUERO no Direct que eu te explico\n\n#afiliado #afiliadoshopee #marketingdeafiliados #rendaextra #achadinhos",
+      "midias": [
+        "posts/2026-12-21-reel-voz/reel_final.mp4"
+      ],
+      "capa": "posts/2026-12-21-reel-voz/capa.jpg"
+    },
+    {
+      "id": "2026-12-21-2005-story-reel",
+      "quando": "2026-12-21 20:05",
+      "tipo": "story",
+      "redes": [
+        "instagram",
+        "facebook"
+      ],
+      "titulo": "Story do reel (Sistema)",
+      "legenda": "",
+      "midias": [
+        "posts/2026-12-21-reel-voz/reel_final.mp4"
+      ]
     }
   ]
 }
