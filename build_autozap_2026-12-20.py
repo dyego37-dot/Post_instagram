@@ -1,9 +1,10 @@
 import base64
 from playwright.sync_api import sync_playwright
+from autozap_padrao import FUNDO_MARCA, foto_ok
 
 OUT = 'posts/2026-12-20-autozap-acupuntura'
 def img(name):
-    return 'data:image/png;base64,' + base64.b64encode(open(f'{OUT}/fotos/{name}','rb').read()).decode()
+    return 'data:image/png;base64,' + base64.b64encode(open(foto_ok(f'{OUT}/fotos/{name}'),'rb').read()).decode()
 PRO = img('profissional.png')
 
 CSS = """
@@ -37,10 +38,10 @@ body{width:1080px;height:1350px;position:relative;overflow:hidden;color:#fff;fon
 .box{border-radius:24px;padding:34px 40px;background:rgba(10,30,26,.6);border:2px solid rgba(255,255,255,.12)}
 .box.ok{border-color:rgba(61,220,151,.7)}
 .box h3{font-family:'Roboto',sans-serif;font-stretch:75%;font-weight:800;font-size:36px;letter-spacing:2px}
-.box .bad{color:#ff6b6b}.box .good{color:#3ddc97}
+.box .bad{color:#5fe3d0}.box .good{color:#3ddc97}
 .box p{display:flex;gap:20px;align-items:center;font-size:36px;margin-top:16px;line-height:1.25;color:#f2f7f5}
 .box p i{flex:none;font-style:normal;font-weight:800;font-size:34px;width:46px;height:46px;border-radius:50%;display:flex;align-items:center;justify-content:center}
-.bx{background:#ff6b6b;color:#0d1714}.gk{background:#3ddc97;color:#0d1714}
+.bx{background:#0d7f7e;color:#fff}.gk{background:#3ddc97;color:#0d1714}
 .cta{margin-top:auto;align-self:flex-start;background:#0d1714;color:#fff;font-weight:700;font-size:44px;padding:28px 52px;border-radius:50px}
 .foot{position:absolute;left:80px;right:80px;bottom:56px;display:flex;justify-content:space-between;align-items:center;font-size:28px;font-weight:600;color:#c9d9d2}
 .foot.dk{color:#0d1714}
@@ -63,7 +64,7 @@ def page(bg_html, inner, dark=False):
 def num(n): return f'<div class="num">{n:02d}/06</div>'
 
 slides = []
-PB = f'<div class="bg" style="background-image:url({PRO})"></div><div class="shade"></div>'
+PB = FUNDO_MARCA
 # 1 capa
 slides.append(page(f'<div class="bg sharp" style="background-image:url({PRO})"></div><div class="shade"></div>',
   '<div class="pill">Acupunturista &amp; Terapeuta Integrativo</div>'
@@ -112,7 +113,7 @@ slides.append(page('<div class="green"></div>',
   '<div class="cta" style="margin-bottom:110px">Link na bio ↗</div>', dark=True))
 
 with sync_playwright() as p:
-    b = p.chromium.launch()
+    b = p.chromium.launch(args=['--no-sandbox'])
     pg = b.new_page(viewport={'width':1080,'height':1350})
     for i, html in enumerate(slides, 1):
         pg.set_content(html); pg.wait_for_timeout(400)
