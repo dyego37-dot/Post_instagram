@@ -76,15 +76,47 @@ FRASES = [
  'Link na bio.',
 ]
 GAP = 0.28
+
+# Palavras que o Piper fala rápido/errado: gravadas sozinhas, devagar, e encaixadas na frase.
+# "quiropraxia" -> escrita "quiroprakssía" (som de K + S, força no "SÍ"), velocidade 1,8x mais lenta.
+PALAVRA_LENTA = {'quiropraxia': ('quiroprakssía', 1.8)}
+def _piper(texto, saida, ls=1.0):
+    subprocess.run(['python3', '-m', 'piper', '-m', MODEL, '-f', saida, '--length-scale', str(ls)], input=texto.encode('utf-8'), check=True, capture_output=True)
+def _apara(entra, sai):  # tira silêncio do começo e do fim
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', entra, '-af',
+        'silenceremove=start_periods=1:start_threshold=-45dB,areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse', sai], check=True)
+def fala_lenta(frase, saida):
+    import tempfile
+    tmp = tempfile.mkdtemp()
+    for palavra, (escrita, ls) in PALAVRA_LENTA.items():
+        if palavra in frase:
+            antes, depois = frase.split(palavra, 1)
+            break
+    pecas = []
+    for i, (txt, vel) in enumerate([(antes.strip(), 1.0), (escrita, ls), (depois.strip(' ,'), 1.0)]):
+        if not txt: continue
+        b = f'{tmp}/b{i}.wav'; c = f'{tmp}/c{i}.wav'
+        _piper(txt, b, vel); _apara(b, c); pecas.append(c)
+    with wave.open(pecas[0]) as wf: rate = wf.getframerate()
+    pausas = [0.12, 0.30]  # antes da palavra / depois da palavra (vírgula)
+    lista = ''
+    for i, c in enumerate(pecas):
+        lista += f"file '{c}'\n"
+        if i < len(pecas) - 1:
+            g = f'{tmp}/g{i}.wav'
+            subprocess.run(['ffmpeg','-v','error','-y','-f','lavfi','-i',f'anullsrc=r={rate}:cl=mono','-t',str(pausas[min(i,1)]),'-c:a','pcm_s16le',g],check=True)
+            lista += f"file '{g}'\n"
+    open(f'{tmp}/l.txt','w').write(lista)
+    subprocess.run(['ffmpeg','-v','error','-y','-f','concat','-safe','0','-i',f'{tmp}/l.txt','-af','apad=pad_dur=0.15','-c:a','pcm_s16le',saida],check=True)
 os.makedirs(f'{OUT}/frases', exist_ok=True)
 partes = []
 for i, f in enumerate(FRASES, 1):
     w = f'{OUT}/frases/f{i}.wav'
     if not os.path.exists(w):  # reaproveita a voz já gerada
-        # pronúncia: o Piper lia "quiropraxia" como "quiro-prassia"; escrito assim ele fala "quiro-prak-sía"
-        fala = f.replace('quiropraxia', 'quiroprakssía')
-        extra = ['--length-scale', '1.12'] if fala != f else []
-        subprocess.run(['python3', '-m', 'piper', '-m', MODEL, '-f', w] + extra, input=fala.encode('utf-8'), check=True, capture_output=True)
+        if 'quiropraxia' in f:
+            fala_lenta(f, w)
+        else:
+            subprocess.run(['python3', '-m', 'piper', '-m', MODEL, '-f', w], input=f.encode('utf-8'), check=True, capture_output=True)
     partes.append(w)
 # junta com pausa fixa e mede o início de cada frase
 segs = []
