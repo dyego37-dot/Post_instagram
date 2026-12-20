@@ -4,6 +4,12 @@ os.environ.setdefault('HF_HUB_DISABLE_XET', '1')
 import torchaudio as ta
 from chatterbox.mtl_tts import ChatterboxMultilingualTTS
 _m = None
+VOZES = ['vozes/voz1_alex_referencia.wav', 'vozes/voz2_feminina_referencia.wav', 'vozes/voz3_masculina_referencia.wav']
+def proxima_voz(data=None):
+    """Rodízio das 3 vozes aprovadas (19/12/2026): muda a cada dia, 1 -> 2 -> 3 -> 1."""
+    import datetime
+    d = data or datetime.date.today()
+    return VOZES[d.toordinal() % 3]
 def falar(texto, referencia, saida):
     global _m
     if _m is None:
