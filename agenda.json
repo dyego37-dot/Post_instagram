@@ -3886,6 +3886,35 @@
       "midias": [
         "posts/2026-12-24-autozap-boneca/reel_final.mp4"
       ]
+    },
+    {
+      "id": "2026-12-22-2000-reel-voz",
+      "quando": "2026-12-22 20:00",
+      "tipo": "reel",
+      "redes": [
+        "instagram",
+        "facebook"
+      ],
+      "titulo": "Sua página do Facebook fica sem oferta nova?",
+      "legenda": "Sua página do Facebook fica sem oferta nova?\n\nVocê posta no Instagram e esquece o Facebook. Publicar a mesma oferta em cada canal toma o seu dia.\n\nO Sistema de Afiliados busca a oferta, gera o seu link e publica no Instagram, no Facebook e nos grupos, 24 horas por dia.\n\nQual canal você mais deixa parado? Responde nos comentários.\n\n🔗 Teste 7 dias grátis: faça seu cadastro pelo link da bio\n💬 Ou mande QUERO no Direct que eu te explico\n\n#afiliado #afiliadoshopee #marketingdeafiliados #rendaextra #achadinhos",
+      "midias": [
+        "posts/2026-12-22-reel-voz/reel_final.mp4"
+      ],
+      "capa": "posts/2026-12-22-reel-voz/capa.jpg"
+    },
+    {
+      "id": "2026-12-22-2005-story-reel",
+      "quando": "2026-12-22 20:05",
+      "tipo": "story",
+      "redes": [
+        "instagram",
+        "facebook"
+      ],
+      "titulo": "Story do reel (Sistema)",
+      "legenda": "",
+      "midias": [
+        "posts/2026-12-22-reel-voz/reel_final.mp4"
+      ]
     }
   ]
 }
