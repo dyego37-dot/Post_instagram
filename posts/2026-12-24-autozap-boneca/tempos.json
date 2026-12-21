@@ -1,0 +1,53 @@
+{
+ "frases": [
+  {
+   "i": 0,
+   "texto": "Você tem um pet shop e o tutor pede horário de banho e tosa pelo WhatsApp?",
+   "inicio": 0.3,
+   "fim": 4.4
+  },
+  {
+   "i": 1,
+   "texto": "Você responde horas depois, e ele já levou o cachorro para outro lugar.",
+   "inicio": 4.85,
+   "fim": 8.77
+  },
+  {
+   "i": 2,
+   "texto": "Com o Auto Zap Atendimento,",
+   "inicio": 9.22,
+   "fim": 12.04
+  },
+  {
+   "i": 3,
+   "texto": "o tutor recebe um link, na hora.",
+   "inicio": 12.27,
+   "fim": 16.88
+  },
+  {
+   "i": 4,
+   "texto": "Ele escolhe o dia e o horário livres da sua agenda,",
+   "inicio": 17.33,
+   "fim": 20.43
+  },
+  {
+   "i": 5,
+   "texto": "e coloca o nome, o telefone e uma observação.",
+   "inicio": 20.66,
+   "fim": 24.09
+  },
+  {
+   "i": 6,
+   "texto": "Pronto! O horário fica marcado, e ele recebe um lembrete antes do banho.",
+   "inicio": 24.54,
+   "fim": 29.43
+  },
+  {
+   "i": 7,
+   "texto": "Teste grátis por sete dias. O link está na bio.",
+   "inicio": 29.88,
+   "fim": 34.02
+  }
+ ],
+ "total": 34.62
+}

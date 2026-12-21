@@ -3855,6 +3855,37 @@
       "midias": [
         "posts/2026-12-21-autozap-nutri/story_autozap_20261221.jpg"
       ]
+    },
+    {
+      "id": "2026-12-24-1830-autozap-boneca",
+      "conta": "autozap",
+      "quando": "2026-12-24 18:30",
+      "tipo": "reel",
+      "redes": [
+        "instagram",
+        "facebook"
+      ],
+      "titulo": "Bonequinha AutoZap: pet shop e banho e tosa",
+      "legenda": "Seu paciente pede horário de banho e tosa pelo WhatsApp e some?\n\nVocê responde horas depois e ele já levou o cachorro para outro pet shop.\nCom o autozap Atendimento, ele recebe um link na hora e escolhe o dia e o horário livres da sua agenda.\nEle coloca o nome, o telefone e uma observação, e o lembrete chega antes do banho.\n\n🔗 Teste 7 dias grátis: faça seu cadastro pelo link da bio\n💬 Ou mande QUERO no Direct que eu te explico\n\n#petshop #banhoetosa #agendamentoonline #atendimentoautomatico #whatsappbusiness",
+      "midias": [
+        "posts/2026-12-24-autozap-boneca/reel_final.mp4"
+      ],
+      "capa": "posts/2026-12-24-autozap-boneca/capa.jpg"
+    },
+    {
+      "id": "2026-12-24-1835-autozap-story-boneca",
+      "conta": "autozap",
+      "quando": "2026-12-24 18:35",
+      "tipo": "story",
+      "redes": [
+        "instagram",
+        "facebook"
+      ],
+      "titulo": "Story do reel da bonequinha (AutoZap)",
+      "legenda": "",
+      "midias": [
+        "posts/2026-12-24-autozap-boneca/reel_final.mp4"
+      ]
     }
   ]
 }
