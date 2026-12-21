@@ -3888,6 +3888,35 @@
       ]
     },
     {
+      "id": "2026-12-22-0600-reel-cansou",
+      "quando": "2026-12-22 06:00",
+      "tipo": "reel",
+      "redes": [
+        "instagram",
+        "facebook"
+      ],
+      "titulo": "Cansou de postar todo dia nos grupos?",
+      "legenda": "Cansou de postar todo dia nos grupos?\n\nVocê passa horas copiando link e postando na mão em cada grupo. O sistema busca a oferta, gera o seu link de afiliado, monta a mensagem e posta nos seus grupos 24h. Você configura uma vez e acompanha pelo celular.\n\nQuantas horas por dia você gasta nisso? Conta aqui 👇\n\n🔗 Teste 7 dias grátis: faça seu cadastro pelo link da bio\n💬 Ou mande QUERO no Direct que eu te explico\n\n#afiliado #afiliadoshopee #marketingdeafiliados #rendaextra #achadinhos",
+      "midias": [
+        "posts/2026-12-22/reel_final.mp4"
+      ],
+      "capa": "posts/2026-12-22/capa_1222.jpg"
+    },
+    {
+      "id": "2026-12-22-0605-story-reel",
+      "quando": "2026-12-22 06:05",
+      "tipo": "story",
+      "redes": [
+        "instagram",
+        "facebook"
+      ],
+      "titulo": "Story do post das 6h",
+      "legenda": "",
+      "midias": [
+        "posts/2026-12-22/reel_final.mp4"
+      ]
+    },
+    {
       "id": "2026-12-22-2000-reel-voz",
       "quando": "2026-12-22 20:00",
       "tipo": "reel",
