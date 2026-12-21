@@ -3820,6 +3820,41 @@
       "midias": [
         "posts/2026-12-21-reel-voz/reel_final.mp4"
       ]
+    },
+    {
+      "id": "2026-12-21-0600-autozap-nutri-retorno",
+      "conta": "autozap",
+      "quando": "2026-12-21 06:00",
+      "tipo": "carrossel",
+      "redes": [
+        "instagram",
+        "facebook"
+      ],
+      "titulo": "Nutricionista: paciente sai sem data do retorno (AutoZap)",
+      "legenda": "Seu paciente sai da primeira consulta sem data para o retorno?\n\nNovidade no AutoZap: ao marcar o retorno pelo painel, aparecem só os dias e horários livres do profissional nos próximos 45 dias. É só tocar e marcar. Menos retorno esquecido, menos horário vazio na agenda.\n\nQuantos dos seus pacientes voltam para o retorno no prazo?\n\n🔗 Teste 7 dias grátis: faça seu cadastro pelo link da bio\n💬 Ou mande QUERO no Direct que eu te explico\n\n#nutricionista #nutri #nutricao #consultorionutricional #alimentacaosaudavel",
+      "midias": [
+        "posts/2026-12-21-autozap-nutri/01.jpg",
+        "posts/2026-12-21-autozap-nutri/02.jpg",
+        "posts/2026-12-21-autozap-nutri/03.jpg",
+        "posts/2026-12-21-autozap-nutri/04.jpg",
+        "posts/2026-12-21-autozap-nutri/05.jpg",
+        "posts/2026-12-21-autozap-nutri/06.jpg"
+      ]
+    },
+    {
+      "id": "2026-12-21-0605-autozap-story-nutri-retorno",
+      "conta": "autozap",
+      "quando": "2026-12-21 06:05",
+      "tipo": "story",
+      "redes": [
+        "instagram",
+        "facebook"
+      ],
+      "titulo": "Story do carrossel (AutoZap)",
+      "legenda": "",
+      "midias": [
+        "posts/2026-12-21-autozap-nutri/story_autozap_20261221.jpg"
+      ]
     }
   ]
 }
