@@ -4012,6 +4012,39 @@
       ]
     },
     {
+      "id": "2026-12-23-0600-oferta-some",
+      "quando": "2026-12-23 06:00",
+      "tipo": "carrossel",
+      "redes": [
+        "instagram",
+        "facebook"
+      ],
+      "titulo": "Sua oferta some no meio da conversa?",
+      "legenda": "Sua oferta some no meio da conversa do grupo? 👀\nO grupo anda rápido: uma mensagem nova empurra a sua oferta, e quem chegou depois nem vê. O sistema posta nos seus grupos 24 horas, sem você precisar estar no celular na hora certa. Você já perdeu venda porque ninguém viu a oferta? Conta aqui 👇\n🔗 Teste 7 dias grátis: faça seu cadastro pelo link da bio\n💬 Ou mande QUERO no Direct que eu te explico\n#afiliado #afiliadoshopee #marketingdeafiliados #rendaextra #achadinhos",
+      "midias": [
+        "posts/2026-12-23/01.jpg",
+        "posts/2026-12-23/02.jpg",
+        "posts/2026-12-23/03.jpg",
+        "posts/2026-12-23/04.jpg",
+        "posts/2026-12-23/05.jpg",
+        "posts/2026-12-23/06.jpg"
+      ]
+    },
+    {
+      "id": "2026-12-23-0605-story",
+      "quando": "2026-12-23 06:05",
+      "tipo": "story",
+      "redes": [
+        "instagram",
+        "facebook"
+      ],
+      "titulo": "Story do post das 6h",
+      "legenda": "",
+      "midias": [
+        "posts/2026-12-23/story_1223.jpg"
+      ]
+    },
+    {
       "id": "2026-12-23-1830-autozap-historia-salao",
       "conta": "autozap",
       "quando": "2026-12-23 18:30",
