@@ -3975,6 +3975,41 @@
       "midias": [
         "posts/2026-12-26-autozap-boneca/reel_final.mp4"
       ]
+    },
+    {
+      "id": "2026-12-22-0600-autozap-personal-lapis",
+      "conta": "autozap",
+      "quando": "2026-12-22 06:00",
+      "tipo": "carrossel",
+      "redes": [
+        "instagram",
+        "facebook"
+      ],
+      "titulo": "Seu aluno pede troca de treino?",
+      "legenda": "Seu aluno pede para trocar o treino e você demora pra responder?\n\nNovidade no AutoZap: na agenda, o personal corrige o nome e o WhatsApp do aluno quando foi digitado errado, e troca o dia e o horário escolhendo só horários livres. Os lembretes se ajustam sozinhos e o aluno pode ser avisado do novo horário pelo WhatsApp.\n\nQuantas trocas de treino você ainda resolve apagando e remarcando na mão?\n\n🔗 Teste 7 dias grátis: faça seu cadastro pelo link da bio\n💬 Ou mande QUERO no Direct que eu te explico\n\n#personaltrainer #personal #treinofuncional #treino #personaltreinador",
+      "midias": [
+        "posts/2026-12-22-autozap-personal-lapis/01.jpg",
+        "posts/2026-12-22-autozap-personal-lapis/02.jpg",
+        "posts/2026-12-22-autozap-personal-lapis/03.jpg",
+        "posts/2026-12-22-autozap-personal-lapis/04.jpg",
+        "posts/2026-12-22-autozap-personal-lapis/05.jpg",
+        "posts/2026-12-22-autozap-personal-lapis/06.jpg"
+      ]
+    },
+    {
+      "id": "2026-12-22-0605-autozap-story-personal-lapis",
+      "conta": "autozap",
+      "quando": "2026-12-22 06:05",
+      "tipo": "story",
+      "redes": [
+        "instagram",
+        "facebook"
+      ],
+      "titulo": "Story do carrossel (AutoZap)",
+      "legenda": "",
+      "midias": [
+        "posts/2026-12-22-autozap-personal-lapis/story_autozap_20261222.jpg"
+      ]
     }
   ]
 }
