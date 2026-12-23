@@ -1,0 +1,42 @@
+{
+ "frases": [
+  {
+   "i": 0,
+   "ini": 0.3,
+   "fim": 5.484,
+   "texto": " Você é dentista e um paciente manda mensagem às 11 da noite com dor de dente?"
+  },
+  {
+   "i": 1,
+   "ini": 5.934,
+   "fim": 8.579,
+   "texto": " Se ninguém responde, ele procura outro consultório."
+  },
+  {
+   "i": 2,
+   "ini": 8.979,
+   "fim": 15.123,
+   "texto": " Com o AutoZap Atendimento, o paciente recebe um link na hora e escolhe um dia e horário  livres."
+  },
+  {
+   "i": 3,
+   "ini": 15.373,
+   "fim": 20.195,
+   "texto": " Ele coloca o nome, o telefone e uma observação, sem você precisar acordar."
+  },
+  {
+   "i": 4,
+   "ini": 20.495,
+   "fim": 25.743,
+   "texto": " Na agenda, tudo fica organizado e o Lembrete pede a confirmação antes da consulta."
+  },
+  {
+   "i": 5,
+   "ini": 26.093,
+   "fim": 30.018,
+   "texto": " teste grátis por sete dias. O link está na bio."
+  }
+ ],
+ "fim": 30.02,
+ "total": 30.62
+}

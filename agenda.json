@@ -4167,6 +4167,37 @@
       "midias": [
         "posts/2026-12-24-reel-voz/reel_final.mp4"
       ]
+    },
+    {
+      "id": "2026-12-31-1830-autozap-boneca",
+      "conta": "autozap",
+      "quando": "2026-12-31 18:30",
+      "tipo": "reel",
+      "redes": [
+        "instagram",
+        "facebook"
+      ],
+      "titulo": "Bonequinha AutoZap: dentista e paciente com dor de dente",
+      "legenda": "Dor de dente às 23h, e o paciente ainda não consegue marcar horário?\n\nCom o autozap, ele escolhe um dia e horário livres pelo link, na hora, e preenche o nome, o telefone e uma observação.\nVocê vê tudo organizado na agenda, e o lembrete pede a confirmação antes da consulta.\n\n🔗 Teste 7 dias grátis: faça seu cadastro pelo link da bio\n💬 Ou mande QUERO no Direct que eu te explico\n\n#dentista #cirurgiaodentista #odontologia #clinicaodontologica #dentistasdobrasil",
+      "midias": [
+        "posts/2026-12-31-autozap-boneca/reel_final.mp4"
+      ],
+      "capa": "posts/2026-12-31-autozap-boneca/capa.jpg"
+    },
+    {
+      "id": "2026-12-31-1835-autozap-story-boneca",
+      "conta": "autozap",
+      "quando": "2026-12-31 18:35",
+      "tipo": "story",
+      "redes": [
+        "instagram",
+        "facebook"
+      ],
+      "titulo": "Story do reel da bonequinha (AutoZap)",
+      "legenda": "",
+      "midias": [
+        "posts/2026-12-31-autozap-boneca/reel_final.mp4"
+      ]
     }
   ]
 }
