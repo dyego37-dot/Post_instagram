@@ -4138,6 +4138,35 @@
       "midias": [
         "posts/2026-12-23-autozap-esteticista/story_autozap_20261223.jpg"
       ]
+    },
+    {
+      "id": "2026-12-24-2000-reel-voz",
+      "quando": "2026-12-24 20:00",
+      "tipo": "reel",
+      "redes": [
+        "instagram",
+        "facebook"
+      ],
+      "titulo": "Seu grupo pergunta se o cupom ainda vale e você não sabe responder?",
+      "legenda": "Seu grupo pergunta se o cupom ainda vale e você não sabe responder?\n\nVocê abre a loja, procura o cupom e, quando acha, o grupo já esfriou. O Sistema de Afiliados busca a oferta, gera o seu link, monta a mensagem e confere se a oferta ainda está no ar antes de postar. Depois posta nos seus grupos, 24 horas por dia.\n\nVocê já perdeu venda por causa de cupom?\n\n🔗 Teste 7 dias grátis: faça seu cadastro pelo link da bio\n💬 Ou mande QUERO no Direct que eu te explico\n\n#afiliado #afiliadoshopee #marketingdeafiliados #rendaextra #achadinhos",
+      "midias": [
+        "posts/2026-12-24-reel-voz/reel_final.mp4"
+      ],
+      "capa": "posts/2026-12-24-reel-voz/capa.jpg"
+    },
+    {
+      "id": "2026-12-24-2005-story-reel",
+      "quando": "2026-12-24 20:05",
+      "tipo": "story",
+      "redes": [
+        "instagram",
+        "facebook"
+      ],
+      "titulo": "Story do reel (Sistema)",
+      "legenda": "",
+      "midias": [
+        "posts/2026-12-24-reel-voz/reel_final.mp4"
+      ]
     }
   ]
 }
