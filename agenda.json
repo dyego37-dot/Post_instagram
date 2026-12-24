@@ -3186,6 +3186,39 @@
       ]
     },
     {
+      "id": "2026-12-25-0600-ferramenta-gaveta",
+      "quando": "2026-12-25 06:00",
+      "tipo": "carrossel",
+      "redes": [
+        "instagram",
+        "facebook"
+      ],
+      "titulo": "Sua ferramenta ficou parada na gaveta?",
+      "legenda": "Sua ferramenta ficou parada na gaveta?\n\nVocê configurou, usou uma semana e largou. Quando você para, o grupo para junto e a oferta boa passa sem você ver.\n\nO sistema configura uma vez no computador e segue sozinho: busca a oferta, gera o seu link, monta a mensagem e posta nos grupos 24 horas. Você acompanha tudo pelo celular.\n\nQuantas ferramentas você já deixou paradas? Conta aqui 👇\n\n🔗 Teste 7 dias grátis: faça seu cadastro pelo link da bio\n💬 Ou mande QUERO no Direct que eu te explico\n\n#afiliado #afiliadoshopee #marketingdeafiliados #rendaextra #achadinhos",
+      "midias": [
+        "posts/2026-12-25/01.jpg",
+        "posts/2026-12-25/02.jpg",
+        "posts/2026-12-25/03.jpg",
+        "posts/2026-12-25/04.jpg",
+        "posts/2026-12-25/05.jpg",
+        "posts/2026-12-25/06.jpg"
+      ]
+    },
+    {
+      "id": "2026-12-25-0605-story",
+      "quando": "2026-12-25 06:05",
+      "tipo": "story",
+      "redes": [
+        "instagram",
+        "facebook"
+      ],
+      "titulo": "Story do post das 6h",
+      "legenda": "",
+      "midias": [
+        "posts/2026-12-25/story_1225.jpg"
+      ]
+    },
+    {
       "id": "2027-01-05-0600-autozap-atendendo",
       "conta": "autozap",
       "quando": "2027-01-05 06:00",
