@@ -4262,6 +4262,35 @@
       "midias": [
         "posts/2026-12-24-autozap-veterinario/story_autozap_20261224.jpg"
       ]
+    },
+    {
+      "id": "2026-12-25-2000-reel-voz",
+      "quando": "2026-12-25 20:00",
+      "tipo": "reel",
+      "redes": [
+        "instagram",
+        "facebook"
+      ],
+      "titulo": "Outro grupo posta antes de você?",
+      "legenda": "Outro grupo posta a oferta antes de você?\nEnquanto você procura o link, a concorrência já saiu na frente.\nO Sistema de Afiliados busca a oferta, gera o seu link, monta a mensagem e posta nos seus grupos 24 horas por dia.\nVocê só confere o painel.\n\nQuantas ofertas o seu grupo perdeu por chegar depois? Conta nos comentários.\n\n🔗 Teste 7 dias grátis: faça seu cadastro pelo link da bio\n💬 Ou mande QUERO no Direct que eu te explico\n\n#afiliado #afiliadoshopee #marketingdeafiliados #rendaextra #achadinhos",
+      "midias": [
+        "posts/2026-12-25-reel-voz/reel_final.mp4"
+      ],
+      "capa": "posts/2026-12-25-reel-voz/capa.jpg"
+    },
+    {
+      "id": "2026-12-25-2005-story-reel",
+      "quando": "2026-12-25 20:05",
+      "tipo": "story",
+      "redes": [
+        "instagram",
+        "facebook"
+      ],
+      "titulo": "Story do reel (Sistema)",
+      "legenda": "",
+      "midias": [
+        "posts/2026-12-25-reel-voz/reel_final.mp4"
+      ]
     }
   ]
 }
