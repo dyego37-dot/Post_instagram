@@ -4227,6 +4227,41 @@
       "midias": [
         "posts/2026-12-31-autozap-boneca/reel_final.mp4"
       ]
+    },
+    {
+      "id": "2026-12-24-0600-autozap-veterinario-reforco",
+      "conta": "autozap",
+      "quando": "2026-12-24 06:00",
+      "tipo": "carrossel",
+      "redes": [
+        "instagram",
+        "facebook"
+      ],
+      "titulo": "O reforço da vacina do pet some? (AutoZap)",
+      "legenda": "O reforço da vacina do pet ninguém marca e o tutor esquece?\n\nNovidade no AutoZap: ao marcar o retorno pelo painel, aparecem só os dias e horários livres do profissional nos próximos 45 dias. É só tocar e marcar.\n\nQuantos reforços de vacina você deixa para o tutor lembrar sozinho?\n\n🔗 Teste 7 dias grátis: faça seu cadastro pelo link da bio\n💬 Ou mande QUERO no Direct que eu te explico\n\n#veterinario #medicoveterinario #clinicaveterinaria #vacinacaopet #saudeanimal",
+      "midias": [
+        "posts/2026-12-24-autozap-veterinario/01.jpg",
+        "posts/2026-12-24-autozap-veterinario/02.jpg",
+        "posts/2026-12-24-autozap-veterinario/03.jpg",
+        "posts/2026-12-24-autozap-veterinario/04.jpg",
+        "posts/2026-12-24-autozap-veterinario/05.jpg",
+        "posts/2026-12-24-autozap-veterinario/06.jpg"
+      ]
+    },
+    {
+      "id": "2026-12-24-0605-autozap-story-veterinario-reforco",
+      "conta": "autozap",
+      "quando": "2026-12-24 06:05",
+      "tipo": "story",
+      "redes": [
+        "instagram",
+        "facebook"
+      ],
+      "titulo": "Story do carrossel (AutoZap)",
+      "legenda": "",
+      "midias": [
+        "posts/2026-12-24-autozap-veterinario/story_autozap_20261224.jpg"
+      ]
     }
   ]
 }
