@@ -4324,6 +4324,41 @@
       "midias": [
         "posts/2026-12-25-reel-voz/reel_final.mp4"
       ]
+    },
+    {
+      "id": "2026-12-25-0600-autozap-fonoaudiologia-lapis",
+      "conta": "autozap",
+      "quando": "2026-12-25 06:00",
+      "tipo": "carrossel",
+      "redes": [
+        "instagram",
+        "facebook"
+      ],
+      "titulo": "Lembrete não chega? (fonoaudiologia)",
+      "legenda": "O lembrete do seu paciente não chega? 😬\n\nMuitas vezes o problema é um número digitado errado. Agora dá para corrigir o nome e o WhatsApp direto na agenda, no lápis, em poucos segundos.\n\nNovidade no AutoZap: os lembretes se ajustam sozinhos quando você muda o horário, e dá para avisar o novo horário pelo WhatsApp.\n\nVocê já perdeu um horário por causa de um número errado?\n\n🔗 Teste 7 dias grátis: faça seu cadastro pelo link da bio\n💬 Ou mande QUERO no Direct que eu te explico\n\n#fonoaudiologia #fonoaudiologo #fonoaudiologa #fonoaudiologiaclinica #fonoterapia",
+      "midias": [
+        "posts/2026-12-25-autozap-fonoaudiologia/01.jpg",
+        "posts/2026-12-25-autozap-fonoaudiologia/02.jpg",
+        "posts/2026-12-25-autozap-fonoaudiologia/03.jpg",
+        "posts/2026-12-25-autozap-fonoaudiologia/04.jpg",
+        "posts/2026-12-25-autozap-fonoaudiologia/05.jpg",
+        "posts/2026-12-25-autozap-fonoaudiologia/06.jpg"
+      ]
+    },
+    {
+      "id": "2026-12-25-0605-autozap-story-fonoaudiologia-lapis",
+      "conta": "autozap",
+      "quando": "2026-12-25 06:05",
+      "tipo": "story",
+      "redes": [
+        "instagram",
+        "facebook"
+      ],
+      "titulo": "Story do carrossel (AutoZap)",
+      "legenda": "",
+      "midias": [
+        "posts/2026-12-25-autozap-fonoaudiologia/story_autozap_20261225.jpg"
+      ]
     }
   ]
 }
