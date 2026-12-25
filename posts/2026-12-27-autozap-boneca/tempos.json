@@ -1,0 +1,40 @@
+{
+ "segs": [
+  [
+   0.3,
+   5.164,
+   "você é médico clínico geral e perde paciente que pede consulta à noite?"
+  ],
+  [
+   5.564,
+   11.388,
+   "a mensagem fica esperando, e quando você responde, o paciente já marcou em outro lugar."
+  ],
+  [
+   11.738,
+   13.466,
+   "com o auto zap atendimento,"
+  ],
+  [
+   13.586,
+   18.365,
+   "o paciente recebe um link, na hora, e escolhe um dia e horário livres."
+  ],
+  [
+   18.715,
+   23.813,
+   "ele coloca o nome, o telefone e uma observação, tipo: dor de garganta."
+  ],
+  [
+   24.163,
+   30.518,
+   "a consulta cai direto na agenda, e antes dela o paciente recebe um lembrete para confirmar respondendo um."
+  ],
+  [
+   30.918,
+   34.395,
+   "teste grátis por sete dias. o link está na bio."
+  ]
+ ],
+ "total": 35.0
+}

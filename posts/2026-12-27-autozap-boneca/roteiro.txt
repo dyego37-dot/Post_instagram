@@ -1,0 +1,7 @@
+Você é médico clínico geral e perde paciente que pede consulta à noite?
+A mensagem fica esperando, e quando você responde, o paciente já marcou em outro lugar.
+Com o Auto Zap Atendimento,
+o paciente recebe um link, na hora, e escolhe um dia e horário livres.
+Ele coloca o nome, o telefone e uma observação, tipo: dor de garganta.
+A consulta cai direto na agenda, e antes dela o paciente recebe um lembrete para confirmar respondendo um.
+Teste grátis por sete dias. O link está na bio.
