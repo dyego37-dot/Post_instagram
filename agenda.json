@@ -4008,6 +4008,35 @@
       ]
     },
     {
+      "id": "2026-12-26-0600-spam-grupo",
+      "quando": "2026-12-26 06:00",
+      "tipo": "reel",
+      "redes": [
+        "instagram",
+        "facebook"
+      ],
+      "titulo": "Seu grupo já te chamou de spam?",
+      "legenda": "Seu grupo já te chamou de spam?\n\nColar a mesma oferta em todo grupo cansa você e cansa quem está lá dentro. O sistema escolhe a oferta do nicho de cada grupo, gera o seu link, monta a mensagem e posta 24h, sem você precisar ficar no grupo.\n\nQuantas vezes você já levou bronca por postar demais? Conta aqui 👇\n\n🔗 Teste 7 dias grátis: faça seu cadastro pelo link da bio\n💬 Ou mande QUERO no Direct que eu te explico\n\n#afiliado #afiliadoshopee #marketingdeafiliados #rendaextra #achadinhos",
+      "midias": [
+        "posts/2026-12-26/reel_final.mp4"
+      ],
+      "capa": "posts/2026-12-26/capa_1226.jpg"
+    },
+    {
+      "id": "2026-12-26-0605-story",
+      "quando": "2026-12-26 06:05",
+      "tipo": "story",
+      "redes": [
+        "instagram",
+        "facebook"
+      ],
+      "titulo": "Story do post das 6h",
+      "legenda": "",
+      "midias": [
+        "posts/2026-12-26/story_1226.mp4"
+      ]
+    },
+    {
       "id": "2026-12-26-1830-autozap-boneca",
       "conta": "autozap",
       "quando": "2026-12-26 18:30",
