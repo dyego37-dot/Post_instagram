@@ -3219,6 +3219,39 @@
       ]
     },
     {
+      "id": "2026-12-27-0600-folga-carrossel",
+      "quando": "2026-12-27 06:00",
+      "tipo": "carrossel",
+      "redes": [
+        "instagram",
+        "facebook"
+      ],
+      "titulo": "Você consegue tirar folga do seu grupo?",
+      "legenda": "Você consegue tirar folga do seu grupo?\n\nQuando você para, o grupo para junto. A oferta boa some, o pessoal esquece quem postava e, na volta, o trabalho dobra.\n\nCom o Sistema de Afiliados, a busca, a conferência do produto e a postagem nos seus grupos continuam rodando 24h, mesmo quando você não está olhando.\n\nQuanto tempo você conseguiria ficar sem postar nada? Conta aqui 👇\n\n🔗 Teste 7 dias grátis: faça seu cadastro pelo link da bio\n💬 Ou mande QUERO no Direct que eu te explico\n\n#afiliado #afiliadoshopee #marketingdeafiliados #rendaextra #achadinhos",
+      "midias": [
+        "posts/2026-12-27/01.jpg",
+        "posts/2026-12-27/02.jpg",
+        "posts/2026-12-27/03.jpg",
+        "posts/2026-12-27/04.jpg",
+        "posts/2026-12-27/05.jpg",
+        "posts/2026-12-27/06.jpg"
+      ]
+    },
+    {
+      "id": "2026-12-27-0605-story",
+      "quando": "2026-12-27 06:05",
+      "tipo": "story",
+      "redes": [
+        "instagram",
+        "facebook"
+      ],
+      "titulo": "Story do post das 6h",
+      "legenda": "",
+      "midias": [
+        "posts/2026-12-27/story_1227.jpg"
+      ]
+    },
+    {
       "id": "2027-01-05-0600-autozap-atendendo",
       "conta": "autozap",
       "quando": "2027-01-05 06:00",
