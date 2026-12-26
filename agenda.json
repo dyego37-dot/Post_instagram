@@ -4448,6 +4448,41 @@
       "midias": [
         "posts/2026-12-27-autozap-boneca/reel_final.mp4"
       ]
+    },
+    {
+      "id": "2026-12-26-0600-autozap-cilios",
+      "conta": "autozap",
+      "quando": "2026-12-26 06:00",
+      "tipo": "carrossel",
+      "redes": [
+        "instagram",
+        "facebook"
+      ],
+      "titulo": "Lash designer: dúvida sem resposta depois do procedimento",
+      "legenda": "Sua cliente pergunta se pode molhar os cílios e a resposta demora?\n\nEnquanto você está atendendo, a mensagem fica parada e a dúvida vira insegurança. Com o AutoZap Atendimento, a cliente recebe o link na hora da conversa e escolhe o dia e o horário sozinha.\n\nDepois, ela confirma e recebe o lembrete, e você vê tudo organizado na agenda.\n\nQual é a dúvida que mais chega para você depois do procedimento? Conta nos comentários.\n\n🔗 Teste 7 dias grátis: faça seu cadastro pelo link da bio\n💬 Ou mande QUERO no Direct que eu te explico\n\n#extensaodecilios #lashdesigner #cilios #designerdecilios #beleza",
+      "midias": [
+        "posts/2026-12-26-autozap-cilios/01.jpg",
+        "posts/2026-12-26-autozap-cilios/02.jpg",
+        "posts/2026-12-26-autozap-cilios/03.jpg",
+        "posts/2026-12-26-autozap-cilios/04.jpg",
+        "posts/2026-12-26-autozap-cilios/05.jpg",
+        "posts/2026-12-26-autozap-cilios/06.jpg"
+      ]
+    },
+    {
+      "id": "2026-12-26-0605-autozap-story-cilios",
+      "conta": "autozap",
+      "quando": "2026-12-26 06:05",
+      "tipo": "story",
+      "redes": [
+        "instagram",
+        "facebook"
+      ],
+      "titulo": "Story do carrossel (AutoZap)",
+      "legenda": "",
+      "midias": [
+        "posts/2026-12-26-autozap-cilios/story_autozap_20261226.jpg"
+      ]
     }
   ]
 }
