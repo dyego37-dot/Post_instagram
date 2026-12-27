@@ -4580,6 +4580,35 @@
       "midias": [
         "posts/2026-12-27-autozap-quiro/story_autozap_20261227.jpg"
       ]
+    },
+    {
+      "id": "2026-12-28-2000-reel-voz",
+      "quando": "2026-12-28 20:00",
+      "tipo": "reel",
+      "redes": [
+        "instagram",
+        "facebook"
+      ],
+      "titulo": "Fim de ano: você some do celular e o grupo para?",
+      "legenda": "Fim de ano: você some do celular e o grupo para?\n\nFim de ano é época de festa, e o grupo continua querendo oferta. Quando você some, a venda vai pra quem continua postando. O sistema posta por você, 24 horas, e você aproveita a festa.\n\nVocê deixa o grupo parado nas festas? Me conta nos comentários.\n\n🔗 Teste 7 dias grátis: faça seu cadastro pelo link da bio\n💬 Ou mande QUERO no Direct que eu te explico\n\n#afiliado #afiliadoshopee #marketingdeafiliados #rendaextra #achadinhos",
+      "midias": [
+        "posts/2026-12-28-reel-voz/reel_final.mp4"
+      ],
+      "capa": "posts/2026-12-28-reel-voz/capa.jpg"
+    },
+    {
+      "id": "2026-12-28-2005-story-reel",
+      "quando": "2026-12-28 20:05",
+      "tipo": "story",
+      "redes": [
+        "instagram",
+        "facebook"
+      ],
+      "titulo": "Story do reel (Sistema)",
+      "legenda": "",
+      "midias": [
+        "posts/2026-12-28-reel-voz/reel_final.mp4"
+      ]
     }
   ]
 }
