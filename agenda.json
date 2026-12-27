@@ -3252,6 +3252,35 @@
       ]
     },
     {
+      "id": "2026-12-28-0600-grupo-perde-gente",
+      "quando": "2026-12-28 06:00",
+      "tipo": "reel",
+      "redes": [
+        "instagram",
+        "facebook"
+      ],
+      "titulo": "Seu grupo perde gente e você não percebe?",
+      "legenda": "Seu grupo perde gente e você não percebe?\n\nQuando a oferta nova para, o membro esfria e vai embora em silêncio. O sistema escolhe a oferta do nicho de cada grupo, gera o seu link, monta a mensagem e posta 24h, sem você precisar ficar no grupo.\n\nQuantos membros você acha que saíram do seu grupo sem avisar? Conta aqui 👇\n\n🔗 Teste 7 dias grátis: faça seu cadastro pelo link da bio\n💬 Ou mande QUERO no Direct que eu te explico\n\n#afiliado #afiliadoshopee #marketingdeafiliados #rendaextra #achadinhos",
+      "midias": [
+        "posts/2026-12-28/reel_final.mp4"
+      ],
+      "capa": "posts/2026-12-28/capa_1228.jpg"
+    },
+    {
+      "id": "2026-12-28-0605-story",
+      "quando": "2026-12-28 06:05",
+      "tipo": "story",
+      "redes": [
+        "instagram",
+        "facebook"
+      ],
+      "titulo": "Story do post das 6h",
+      "legenda": "",
+      "midias": [
+        "posts/2026-12-28/story_1228.mp4"
+      ]
+    },
+    {
       "id": "2027-01-05-0600-autozap-atendendo",
       "conta": "autozap",
       "quando": "2027-01-05 06:00",
