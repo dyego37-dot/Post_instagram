@@ -12,7 +12,7 @@
 #     desfocada/escurecida por trás (era o que deixava os posts com cara "suja").
 #   - Reels: foto real nítida no topo da cena (até 1080 de largura, sem esticar), escurecendo
 #     para o fundo da marca embaixo, onde ficam os textos.
-import base64
+import base64, hashlib
 from PIL import Image
 
 MENTA = '#3ddc97'
@@ -22,7 +22,12 @@ PETROLEO_ESC = '#0a4f4c'
 FUNDO = '#071512'
 TEXTO_SUAVE = '#cfe7df'
 
+# Fotos PROIBIDAS pelo Dyego em 28/12/2026 (a moça da fisioterapia, ao telefone e com o celular na mão)
+PROIBIDAS = {'326b2511aeb430a2895f9dbdd20068ac', '3ac13487d84d86a745a60a1df7c97830'}
+
 def foto_ok(caminho, largura_min=1080):
+    if hashlib.md5(open(caminho, 'rb').read()).hexdigest() in PROIBIDAS:
+        raise SystemExit(f'FOTO PROIBIDA PELO DYEGO: {caminho}. Use fotos_autozap/escolher.py -> foto_da_vez().')
     w, h = Image.open(caminho).size
     if w < largura_min:
         raise SystemExit(f'FOTO PEQUENA DEMAIS ({w}x{h}): {caminho} — precisa de pelo menos {largura_min}px de largura. '

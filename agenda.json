@@ -3325,12 +3325,12 @@
       "titulo": "AutoZap: atender sem abrir o celular",
       "legenda": "Você está com a mão no paciente e o celular não para de tocar?\n\nEnquanto suas mãos estão no atendimento, cada mensagem sem resposta vira um horário perdido. O cliente que não recebe retorno marca com outro profissional.\n\nCom o AutoZap Atendimento, o paciente marca e remarca sozinho pelo link, e o lembrete chega no WhatsApp sem você abrir o celular.\n\nQuantas mensagens você deixa sem resposta por dia? Conta nos comentários. 👇\n\n🔗 Teste 7 dias grátis: faça seu cadastro pelo link da bio\n💬 Ou mande QUERO no Direct que eu te explico\n\n#fisioterapia #fisioterapeuta #clinicadefisioterapia #reabilitacao #fisioterapiabrasil",
       "midias": [
-        "posts/2027-01-05-autozap-atendendo/01.jpg",
-        "posts/2027-01-05-autozap-atendendo/02.jpg",
-        "posts/2027-01-05-autozap-atendendo/03.jpg",
-        "posts/2027-01-05-autozap-atendendo/04.jpg",
-        "posts/2027-01-05-autozap-atendendo/05.jpg",
-        "posts/2027-01-05-autozap-atendendo/06.jpg"
+        "posts/2027-01-05-autozap-atendendo-capa-nova/01.jpg",
+        "posts/2027-01-05-autozap-atendendo-capa-nova/02.jpg",
+        "posts/2027-01-05-autozap-atendendo-capa-nova/03.jpg",
+        "posts/2027-01-05-autozap-atendendo-capa-nova/04.jpg",
+        "posts/2027-01-05-autozap-atendendo-capa-nova/05.jpg",
+        "posts/2027-01-05-autozap-atendendo-capa-nova/06.jpg"
       ]
     },
     {
@@ -3345,7 +3345,7 @@
       "titulo": "Story do carrossel 'atender' (AutoZap)",
       "legenda": "",
       "midias": [
-        "posts/2027-01-05-autozap-atendendo/story_autozap_20270105.jpg"
+        "posts/2027-01-05-autozap-atendendo-capa-nova/story_autozap_20270105.jpg"
       ]
     },
     {
@@ -4827,6 +4827,41 @@
       "legenda": "",
       "midias": [
         "posts/2026-12-29-reel-voz/reel_final.mp4"
+      ]
+    },
+    {
+      "id": "2026-12-29-1200-autozap-dentista-capa-nova",
+      "conta": "autozap",
+      "quando": "2026-12-29 12:00",
+      "tipo": "carrossel",
+      "redes": [
+        "instagram",
+        "facebook"
+      ],
+      "titulo": "Paciente pede orçamento e some? (Cirurgião-Dentista)",
+      "legenda": "Paciente pede orçamento e some? 🤔\n\nQuem pergunta o valor de um tratamento já está decidindo. Se a resposta só sai depois do atendimento, ele procura outro consultório. Com o AutoZap, a resposta sai na hora, mesmo com você atendendo.\n\nQual foi a última vez que um paciente pediu orçamento e você só respondeu depois?\n\n🔗 Teste 7 dias grátis: faça seu cadastro pelo link da bio\n💬 Ou mande QUERO no Direct que eu te explico\n\n#dentista #odontologia #consultorioodontologico #sorriso #dentistas",
+      "midias": [
+        "posts/2026-12-28-autozap-dentista-capa-nova/01.jpg",
+        "posts/2026-12-28-autozap-dentista-capa-nova/02.jpg",
+        "posts/2026-12-28-autozap-dentista-capa-nova/03.jpg",
+        "posts/2026-12-28-autozap-dentista-capa-nova/04.jpg",
+        "posts/2026-12-28-autozap-dentista-capa-nova/05.jpg",
+        "posts/2026-12-28-autozap-dentista-capa-nova/06.jpg"
+      ]
+    },
+    {
+      "id": "2026-12-29-1205-autozap-story-dentista-capa-nova",
+      "conta": "autozap",
+      "quando": "2026-12-29 12:05",
+      "tipo": "story",
+      "redes": [
+        "instagram",
+        "facebook"
+      ],
+      "titulo": "Story do carrossel (AutoZap)",
+      "legenda": "",
+      "midias": [
+        "posts/2026-12-28-autozap-dentista-capa-nova/story_autozap_20261229.jpg"
       ]
     }
   ]

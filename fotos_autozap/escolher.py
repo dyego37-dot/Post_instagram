@@ -3,7 +3,7 @@
 # Uso no build:  from fotos_autozap.escolher import foto_da_vez
 #                PRO = foto(foto_da_vez('dentista', '2026-12-29'))   # a data é a do post
 # Escolhe a foto daquela profissão usada há mais tempo e anota o uso em usadas.json (vai no commit).
-import json, os, re
+import datetime, json, os, re
 AQUI = os.path.dirname(os.path.abspath(__file__))
 REG = os.path.join(AQUI, 'usadas.json')
 PROFISSOES = ['dentista', 'clinico-geral', 'veterinario', 'fisioterapeuta', 'quiroprata', 'terapeuta-ocupacional',
@@ -22,9 +22,9 @@ def foto_da_vez(prof, data):
         if d == data and f in fotos(prof):
             return os.path.join(AQUI, f)
     f = min(fotos(prof), key=lambda x: reg.get(x, ''))
-    recentes = [x for x, d in sorted(reg.items(), key=lambda i: i[1]) if d < data][-10:]
-    if f in recentes:
-        raise SystemExit(f'FOTO REPETIDA: {f} saiu num dos últimos 10 carrosséis. Escolha OUTRA PROFISSÃO.')
+    perto = lambda d: abs((datetime.date.fromisoformat(d) - datetime.date.fromisoformat(data)).days) <= 10
+    if f in reg and perto(reg[f]):                # vale para trás e para posts já agendados à frente
+        raise SystemExit(f'FOTO REPETIDA: {f} sai em {reg[f]}, a menos de 10 dias deste post. Escolha OUTRA PROFISSÃO.')
     reg[f] = data
     json.dump(reg, open(REG, 'w'), ensure_ascii=False, indent=2)
     return os.path.join(AQUI, f)
