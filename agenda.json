@@ -4669,6 +4669,41 @@
       "midias": [
         "posts/2026-12-28-autozap-boneca/reel_final.mp4"
       ]
+    },
+    {
+      "id": "2026-12-28-0600-autozap-dentista-orcamento",
+      "conta": "autozap",
+      "quando": "2026-12-28 06:00",
+      "tipo": "carrossel",
+      "redes": [
+        "instagram",
+        "facebook"
+      ],
+      "titulo": "Paciente pede orçamento e some? (Cirurgião-Dentista)",
+      "legenda": "Paciente pede orçamento e some? 🤔\n\nQuem pergunta o valor de um tratamento já está decidindo. Se a resposta só sai depois do atendimento, ele procura outro consultório. Com o AutoZap, a resposta sai na hora, mesmo com você atendendo.\n\nQual foi a última vez que um paciente pediu orçamento e você só respondeu depois?\n\n🔗 Teste 7 dias grátis: faça seu cadastro pelo link da bio\n💬 Ou mande QUERO no Direct que eu te explico\n\n#dentista #odontologia #consultorioodontologico #sorriso #dentistas",
+      "midias": [
+        "posts/2026-12-28-autozap-dentista/01.jpg",
+        "posts/2026-12-28-autozap-dentista/02.jpg",
+        "posts/2026-12-28-autozap-dentista/03.jpg",
+        "posts/2026-12-28-autozap-dentista/04.jpg",
+        "posts/2026-12-28-autozap-dentista/05.jpg",
+        "posts/2026-12-28-autozap-dentista/06.jpg"
+      ]
+    },
+    {
+      "id": "2026-12-28-0605-autozap-story-dentista-orcamento",
+      "conta": "autozap",
+      "quando": "2026-12-28 06:05",
+      "tipo": "story",
+      "redes": [
+        "instagram",
+        "facebook"
+      ],
+      "titulo": "Story do carrossel (AutoZap)",
+      "legenda": "",
+      "midias": [
+        "posts/2026-12-28-autozap-dentista/story_autozap_20261228.jpg"
+      ]
     }
   ]
 }
