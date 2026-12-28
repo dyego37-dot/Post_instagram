@@ -49,3 +49,7 @@ LOGO_SVG = (f'<svg width="{{s}}" height="{{s}}" viewBox="0 0 70 70"><defs><linea
 
 def logo(tamanho=70):
     return f'<div class="brand">{LOGO_SVG.format(s=tamanho)}<div class="t">AutoZap<small>ATENDIMENTO</small></div></div>'
+
+# FOTOS (regra do Dyego de 28/12/2026): nunca repetir a mesma pessoa em todas as capas e a foto tem
+# que ser da profissão do post. Use SEMPRE fotos_autozap/escolher.py -> foto_da_vez('dentista', 'AAAA-MM-DD').
+# PROIBIDO reaproveitar a foto da fisioterapeuta ao telefone (saiu em quase todos os posts de 13 a 28/12).
