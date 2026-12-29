@@ -169,3 +169,4 @@
 2026-12-29 | carrossel 6 telas + story 06:05 | Você posta na hora errada e ninguém vê? (fila esgotada nos últimos 30 dias: tema novo fora da fila, horário de postagem; o sistema posta no horário escolhido, 24h; build_2026-12-29.py; teste 7 dias no link da bio)
 2026-12-29 | carrossel autozap + story (12:00 e 12:05) | Cirurgião-Dentista: republicação do carrossel de 28/12 (orçamento do clareamento) com a capa corrigida, a pedido do Dyego | novidade: nenhuma | foto: dentista.jpg
 2027-01-05 | carrossel autozap + story | fisioterapia: capa trocada em 28/12 a pedido do Dyego (tirada a foto da moça com o celular) | foto: fisioterapeuta.jpg
+2026-12-29 | carrossel autozap + story (06:00 e 06:05) | Barbeiro (barbearia) e tema novo: cliente pergunta corte + barba no mesmo horário e a resposta demora (sem novidade; 06:00 + story 06:05; teste 7 dias no link da bio; build_autozap_2026-12-29.py) | novidade: nenhuma | foto: barbeiro.jpg

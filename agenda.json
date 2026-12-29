@@ -4863,6 +4863,41 @@
       "midias": [
         "posts/2026-12-28-autozap-dentista-capa-nova/story_autozap_20261229.jpg"
       ]
+    },
+    {
+      "id": "2026-12-29-0600-autozap-barbeiro-combo",
+      "conta": "autozap",
+      "quando": "2026-12-29 06:00",
+      "tipo": "carrossel",
+      "redes": [
+        "instagram",
+        "facebook"
+      ],
+      "titulo": "Cliente pergunta corte e barba e você responde depois?",
+      "legenda": "Cliente pergunta se dá pra fazer corte e barba no mesmo horário e você só responde depois?\n\nEnquanto você está com a máquina na mão, a pergunta fica parada no WhatsApp. O cliente não espera: marca em outra barbearia.\n\nO AutoZap Atendimento responde na hora e mostra os horários livres, mesmo com você atendendo.\n\nVocê já perdeu cliente por demorar pra responder o WhatsApp? Conta nos comentários.\n\n🔗 Teste 7 dias grátis: faça seu cadastro pelo link da bio\n💬 Ou mande QUERO no Direct que eu te explico\n\n#barbeiro #barbearia #cortemasculino #barba #barbeiros",
+      "midias": [
+        "posts/2026-12-29-autozap-barbeiro-combo/01.jpg",
+        "posts/2026-12-29-autozap-barbeiro-combo/02.jpg",
+        "posts/2026-12-29-autozap-barbeiro-combo/03.jpg",
+        "posts/2026-12-29-autozap-barbeiro-combo/04.jpg",
+        "posts/2026-12-29-autozap-barbeiro-combo/05.jpg",
+        "posts/2026-12-29-autozap-barbeiro-combo/06.jpg"
+      ]
+    },
+    {
+      "id": "2026-12-29-0605-autozap-story-barbeiro-combo",
+      "conta": "autozap",
+      "quando": "2026-12-29 06:05",
+      "tipo": "story",
+      "redes": [
+        "instagram",
+        "facebook"
+      ],
+      "titulo": "Story do carrossel (AutoZap)",
+      "legenda": "",
+      "midias": [
+        "posts/2026-12-29-autozap-barbeiro-combo/story_autozap_20261229.jpg"
+      ]
     }
   ]
 }
