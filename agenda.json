@@ -4384,6 +4384,39 @@
       ]
     },
     {
+      "id": "2026-12-31-0600-jantar-celular",
+      "quando": "2026-12-31 06:00",
+      "tipo": "carrossel",
+      "redes": [
+        "instagram",
+        "facebook"
+      ],
+      "titulo": "Você posta até na hora do jantar?",
+      "legenda": "Você posta até na hora do jantar?\n\nEnquanto a família come, o grupo fica sem oferta. Você copia o link, cola em cada grupo e o jantar vira plantão.\nO sistema busca a oferta, gera o seu link e posta nos grupos 24 horas, no horário que você escolher.\n\nQuanto tempo do seu dia vai pro grupo? Conta aqui 👇\n\n🔗 Teste 7 dias grátis: faça seu cadastro pelo link da bio\n💬 Ou mande QUERO no Direct que eu te explico\n\n#afiliado #afiliadoshopee #marketingdeafiliados #rendaextra #achadinhos",
+      "midias": [
+        "posts/2026-12-31/01.jpg",
+        "posts/2026-12-31/02.jpg",
+        "posts/2026-12-31/03.jpg",
+        "posts/2026-12-31/04.jpg",
+        "posts/2026-12-31/05.jpg",
+        "posts/2026-12-31/06.jpg"
+      ]
+    },
+    {
+      "id": "2026-12-31-0605-story",
+      "quando": "2026-12-31 06:05",
+      "tipo": "story",
+      "redes": [
+        "instagram",
+        "facebook"
+      ],
+      "titulo": "Story do post das 6h",
+      "legenda": "",
+      "midias": [
+        "posts/2026-12-31/story_3112.jpg"
+      ]
+    },
+    {
       "id": "2026-12-31-1830-autozap-boneca",
       "conta": "autozap",
       "quando": "2026-12-31 18:30",
