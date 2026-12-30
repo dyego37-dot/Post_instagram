@@ -4956,6 +4956,41 @@
       "midias": [
         "posts/2026-12-30-reel-voz/reel_final.mp4"
       ]
+    },
+    {
+      "id": "2026-12-30-0600-autozap-nutri-esportivo-retorno",
+      "conta": "autozap",
+      "quando": "2026-12-30 06:00",
+      "tipo": "carrossel",
+      "redes": [
+        "instagram",
+        "facebook"
+      ],
+      "titulo": "Atleta pede o retorno e a agenda demora?",
+      "legenda": "Você demora pra achar horário livre quando o atleta pede o retorno?\n\nNovidade no AutoZap: ao marcar o retorno pelo painel, aparecem só os dias e horários livres dos próximos 45 dias. É só tocar e marcar.\n\nQuantos retornos você deixa para depois porque a agenda demora a abrir? Me conta nos comentários.\n\n🔗 Teste 7 dias grátis: faça seu cadastro pelo link da bio\n💬 Ou mande QUERO no Direct que eu te explico\n\n#nutricionistaesportivo #nutricionista #nutri #nutricao #consultorionutricional",
+      "midias": [
+        "posts/2026-12-30-autozap-nutri-esportivo-retorno/01.jpg",
+        "posts/2026-12-30-autozap-nutri-esportivo-retorno/02.jpg",
+        "posts/2026-12-30-autozap-nutri-esportivo-retorno/03.jpg",
+        "posts/2026-12-30-autozap-nutri-esportivo-retorno/04.jpg",
+        "posts/2026-12-30-autozap-nutri-esportivo-retorno/05.jpg",
+        "posts/2026-12-30-autozap-nutri-esportivo-retorno/06.jpg"
+      ]
+    },
+    {
+      "id": "2026-12-30-0605-autozap-story-nutri-esportivo-retorno",
+      "conta": "autozap",
+      "quando": "2026-12-30 06:05",
+      "tipo": "story",
+      "redes": [
+        "instagram",
+        "facebook"
+      ],
+      "titulo": "Story do carrossel (AutoZap)",
+      "legenda": "",
+      "midias": [
+        "posts/2026-12-30-autozap-nutri-esportivo-retorno/story_autozap_20261230.jpg"
+      ]
     }
   ]
 }
