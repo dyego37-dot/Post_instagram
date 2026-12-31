@@ -5119,6 +5119,35 @@
       "midias": [
         "posts/2026-12-31-autozap-podologo-vaga-parada/story_autozap_20261231.jpg"
       ]
+    },
+    {
+      "id": "2027-01-01-2000-reel-voz",
+      "quando": "2027-01-01 20:00",
+      "tipo": "reel",
+      "redes": [
+        "instagram",
+        "facebook"
+      ],
+      "titulo": "Você passou o preço errado pro grupo?",
+      "legenda": "Você passou o preço errado pro grupo?\nAlguém compra achando outro valor e vem reclamar. Na correria a gente copia a oferta de ontem e nem confere.\nO sistema busca a oferta na hora, gera o seu link e monta a mensagem.\nQual foi a última vez que você teve que pedir desculpa no grupo?\n\n🔗 Teste 7 dias grátis: faça seu cadastro pelo link da bio\n💬 Ou mande QUERO no Direct que eu te explico\n\n#afiliado #afiliadoshopee #marketingdeafiliados #rendaextra #achadinhos",
+      "midias": [
+        "posts/2027-01-01-reel-voz/reel_final.mp4"
+      ],
+      "capa": "posts/2027-01-01-reel-voz/capa.jpg"
+    },
+    {
+      "id": "2027-01-01-2005-story-reel",
+      "quando": "2027-01-01 20:05",
+      "tipo": "story",
+      "redes": [
+        "instagram",
+        "facebook"
+      ],
+      "titulo": "Story do reel (Sistema)",
+      "legenda": "",
+      "midias": [
+        "posts/2027-01-01-reel-voz/reel_final.mp4"
+      ]
     }
   ]
 }
