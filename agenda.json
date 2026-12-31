@@ -5084,6 +5084,41 @@
       "midias": [
         "posts/2027-01-02-autozap-boneca/reel_final.mp4"
       ]
+    },
+    {
+      "id": "2026-12-31-0600-autozap-podologo-vaga-parada",
+      "conta": "autozap",
+      "quando": "2026-12-31 06:00",
+      "tipo": "carrossel",
+      "redes": [
+        "instagram",
+        "facebook"
+      ],
+      "titulo": "Podólogo(a): cliente cancela em cima da hora e a vaga fica parada?",
+      "legenda": "O cliente cancela em cima da hora e a vaga fica parada?\n\nQuando o horário vago passa o dia sem ninguém, o prejuízo é seu. Com o AutoZap Atendimento, o cliente vê só os horários livres pelo link e remarca sozinho, sem esperar você responder.\n\nQuantas vagas você já perdeu por demorar pra responder? Me conta nos comentários.\n\n🔗 Teste 7 dias grátis: faça seu cadastro pelo link da bio\n💬 Ou mande QUERO no Direct que eu te explico\n\n#podologo #podologia #podologiaclinica #consultoriopodologico #saudedospes",
+      "midias": [
+        "posts/2026-12-31-autozap-podologo-vaga-parada/01.jpg",
+        "posts/2026-12-31-autozap-podologo-vaga-parada/02.jpg",
+        "posts/2026-12-31-autozap-podologo-vaga-parada/03.jpg",
+        "posts/2026-12-31-autozap-podologo-vaga-parada/04.jpg",
+        "posts/2026-12-31-autozap-podologo-vaga-parada/05.jpg",
+        "posts/2026-12-31-autozap-podologo-vaga-parada/06.jpg"
+      ]
+    },
+    {
+      "id": "2026-12-31-0605-autozap-story-podologo-vaga-parada",
+      "conta": "autozap",
+      "quando": "2026-12-31 06:05",
+      "tipo": "story",
+      "redes": [
+        "instagram",
+        "facebook"
+      ],
+      "titulo": "Story do carrossel (AutoZap)",
+      "legenda": "",
+      "midias": [
+        "posts/2026-12-31-autozap-podologo-vaga-parada/story_autozap_20261231.jpg"
+      ]
     }
   ]
 }
