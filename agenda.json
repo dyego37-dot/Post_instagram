@@ -5183,6 +5183,37 @@
       "midias": [
         "posts/2027-01-01-autozap-maquiador-prova/story_autozap_20270101.jpg"
       ]
+    },
+    {
+      "id": "2027-01-04-1830-autozap-boneca",
+      "conta": "autozap",
+      "quando": "2027-01-04 18:30",
+      "tipo": "reel",
+      "redes": [
+        "instagram",
+        "facebook"
+      ],
+      "titulo": "Bonequinha AutoZap: retorno sem data",
+      "legenda": "Seu paciente some depois da consulta e o retorno nunca acontece?\n\nSem data marcada, a agenda fica com buraco. Com o AutoZap Atendimento, ele mesmo marca o retorno pelo link, só nos horários livres, em até 45 dias.\nAntes da data, chega o lembrete no WhatsApp e ele confirma respondendo 1.\n\n🔗 Teste 7 dias grátis: faça seu cadastro pelo link da bio\n💬 Ou mande QUERO no Direct que eu te explico\n\n#fisioterapeuta #esteticista #nutricionista #clinicadeestetica #personaltrainer",
+      "midias": [
+        "posts/2027-01-04-autozap-boneca/reel_final.mp4"
+      ],
+      "capa": "posts/2027-01-04-autozap-boneca/capa.jpg"
+    },
+    {
+      "id": "2027-01-04-1835-autozap-story-boneca",
+      "conta": "autozap",
+      "quando": "2027-01-04 18:35",
+      "tipo": "story",
+      "redes": [
+        "instagram",
+        "facebook"
+      ],
+      "titulo": "Story do reel da bonequinha (AutoZap)",
+      "legenda": "",
+      "midias": [
+        "posts/2027-01-04-autozap-boneca/reel_final.mp4"
+      ]
     }
   ]
 }
