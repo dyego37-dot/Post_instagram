@@ -1,0 +1,39 @@
+{
+ "starts": [
+  0.3,
+  3.5873242630385485,
+  8.140136054421768,
+  12.216938775510203,
+  18.16294784580499,
+  22.18170068027211,
+  27.347210884353746
+ ],
+ "ends": [
+  3.2373242630385484,
+  7.790136054421769,
+  11.866938775510203,
+  17.812947845804988,
+  21.83170068027211,
+  26.997210884353745,
+  33.163809523809526
+ ],
+ "total": 33.76,
+ "texts": [
+  "O Rafa é barbeiro, e passa o dia com a máquina na mão.",
+  "Quando o cliente manda mensagem pedindo horário, ele precisa parar pra responder.",
+  "O Auto Zap Atendimento responde por ele, no WhatsApp.",
+  "O cliente escolhe um dia e um horário livres no link, e deixa o nome, o telefone e a observação.",
+  "Um dia antes, ele recebe o lembrete, e confirma respondendo um.",
+  "O Rafa só abre a agenda, e está tudo organizado.",
+  "Teste grátis por sete dias. O link está na bio."
+ ],
+ "files": {
+  "0": "audio/f0_t1.wav",
+  "1": "audio/f1_t0.wav",
+  "2": "audio/f2_t0.wav",
+  "3": "audio/f3_t1.wav",
+  "4": "audio/f4_t1.wav",
+  "5": "audio/f5_t1.wav",
+  "6": "audio/f6_t1.wav"
+ }
+}
