@@ -5214,6 +5214,35 @@
       "midias": [
         "posts/2027-01-04-autozap-boneca/reel_final.mp4"
       ]
+    },
+    {
+      "id": "2027-01-02-2000-reel-voz",
+      "quando": "2027-01-02 20:00",
+      "tipo": "reel",
+      "redes": [
+        "instagram",
+        "facebook"
+      ],
+      "titulo": "Você tira print da oferta e manda no grupo?",
+      "legenda": "Você tira print da oferta e manda no grupo?\n\nCorta a imagem, copia o preço e cola no WhatsApp. Quando alguém clica, o preço já mudou.\n\nO sistema busca a oferta na hora, gera o seu link e monta a mensagem pronta. Você não tira print de nada.\n\nQual foi a última vez que você mandou um preço errado pro seu grupo? Conta nos comentários.\n\n🔗 Teste 7 dias grátis: faça seu cadastro pelo link da bio\n💬 Ou mande QUERO no Direct que eu te explico\n\n#afiliado #afiliadoshopee #marketingdeafiliados #rendaextra #achadinhos",
+      "midias": [
+        "posts/2027-01-02-reel-voz/reel_final.mp4"
+      ],
+      "capa": "posts/2027-01-02-reel-voz/capa.jpg"
+    },
+    {
+      "id": "2027-01-02-2005-story-reel",
+      "quando": "2027-01-02 20:05",
+      "tipo": "story",
+      "redes": [
+        "instagram",
+        "facebook"
+      ],
+      "titulo": "Story do reel (Sistema)",
+      "legenda": "",
+      "midias": [
+        "posts/2027-01-02-reel-voz/reel_final.mp4"
+      ]
     }
   ]
 }
