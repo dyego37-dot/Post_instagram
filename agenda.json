@@ -5305,6 +5305,41 @@
       "midias": [
         "posts/2027-01-03-autozap-boneca/reel_final.mp4"
       ]
+    },
+    {
+      "id": "2027-01-02-0600-autozap-petshop-retorno",
+      "conta": "autozap",
+      "quando": "2027-01-02 06:00",
+      "tipo": "carrossel",
+      "redes": [
+        "instagram",
+        "facebook"
+      ],
+      "titulo": "Pet Shop: o tutor esquece a tosa de 30 dias?",
+      "legenda": "O banho de 30 em 30 dias fica para depois?\n\nQuando o retorno depende só da memória do tutor, a tosa atrasa e o pelo embola. Ao marcar o retorno pelo painel, só aparecem os dias e horários livres dos próximos 45 dias.\n\nNovidade no AutoZap: retorno em até 45 dias só com horário livre. É só tocar e marcar.\n\nQuando foi a última tosa do seu cliente? Conta nos comentários.\n\n🔗 Teste 7 dias grátis: faça seu cadastro pelo link da bio\n💬 Ou mande QUERO no Direct que eu te explico\n\n#petshop #banhoetosa #tosa #pet #cachorro",
+      "midias": [
+        "posts/2027-01-02-autozap-petshop-retorno/01.jpg",
+        "posts/2027-01-02-autozap-petshop-retorno/02.jpg",
+        "posts/2027-01-02-autozap-petshop-retorno/03.jpg",
+        "posts/2027-01-02-autozap-petshop-retorno/04.jpg",
+        "posts/2027-01-02-autozap-petshop-retorno/05.jpg",
+        "posts/2027-01-02-autozap-petshop-retorno/06.jpg"
+      ]
+    },
+    {
+      "id": "2027-01-02-0605-autozap-story-petshop-retorno",
+      "conta": "autozap",
+      "quando": "2027-01-02 06:05",
+      "tipo": "story",
+      "redes": [
+        "instagram",
+        "facebook"
+      ],
+      "titulo": "Story do carrossel (AutoZap)",
+      "legenda": "",
+      "midias": [
+        "posts/2027-01-02-autozap-petshop-retorno/story_autozap_20270102.jpg"
+      ]
     }
   ]
 }
